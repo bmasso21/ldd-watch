@@ -2,7 +2,7 @@
   "meta": {
     "name": "LDD Watch",
     "description": "Limited-distribution drug directory: which specialty pharmacies can dispense each drug.",
-    "last_updated": "2026-10-31",
+    "last_updated": "2026-11-30",
     "disclaimer": "Public information compiled from manufacturer, pharmacy, and FDA sources. Verify with the manufacturer or pharmacy before relying on it for a patient."
   },
   "drugs": [
@@ -68904,6 +68904,246 @@
       "verified_date": null,
       "next_review_date": "2027-01-27",
       "notes": "Bulk-loaded from 7 public LDD list row(s) on 2026-10-29. Pharmacy list = union of lists that carry it; confirm exclusivity and current network on the manufacturer HCP page. Cross-ref 2026-10-30: TRICARE Mar 2024 list names seven pharmacies; not on the Oct 2026 list. Broad network (generic abiraterone available).",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "doxorubicin-oxderys",
+      "brand": "OXDERYS",
+      "generic": "doxorubicin hydrochloride",
+      "manufacturer": "AVYXA Pharma, LLC (AVYXA Holdings, LLC)",
+      "approval_date": "2026-11-09",
+      "indication": "Doxorubicin HCl injection 2 mg/mL (ready-to-dilute): adjuvant breast cancer with axillary node involvement; ALL, AML, Hodgkin and non-Hodgkin lymphoma; metastatic breast, Wilms tumor, neuroblastoma, soft tissue/bone sarcoma, ovarian, bladder, thyroid, gastric and bronchogenic carcinoma",
+      "dosage_forms": [
+        "injection, intravenous (solution, multiple-dose vial 40 mg/20 mL and 160 mg/80 mL)"
+      ],
+      "ndcs": [],
+      "distribution_type": "open",
+      "pharmacies": [],
+      "hub_program": {
+        "name": "AVYXASSIST Patient Support Program (copay assistance)",
+        "phone": "866-939-8927",
+        "url": "avyxassist.com/copay-assistance-program"
+      },
+      "rems": false,
+      "cold_chain": true,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://avyxaproducts.com/wp-content/uploads/2026/11/OXD-002_Ordering_Sheet_v3-2.pdf",
+          "type": "manufacturer",
+          "date_checked": "2026-11-30",
+          "note": "OXDERYS ordering sheet (Nov 2026): 'please contact one of the authorized specialty distributors below' - ASD Healthcare (Cencora), Cardinal Health Specialty, McKesson Plasma & Biologics (institutions/hospitals); BioCare, Cardinal Health Specialty, McKesson Specialty, Oncology Supply (Cencora) (physician offices). No specialty pharmacy, limited-distribution or REMS language."
+        },
+        {
+          "url": "https://avyxaproducts.com/wp-content/uploads/2026/11/OXD-001_Oxderys_BC_v10-1.pdf",
+          "type": "manufacturer",
+          "date_checked": "2026-11-30",
+          "note": "Billing & coding guide: buy-and-bill, J9999 ('Unique J-Code Expected July 2027'); prints NDCs 83831-0161-20 (40 mg/20 mL) and 83831-0162-80 (160 mg/80 mL); AVYXASSIST phone 866-939-8927, enrollment fax 833-852-3420."
+        },
+        {
+          "url": "https://avyxaproducts.com/",
+          "type": "manufacturer",
+          "date_checked": "2026-11-30",
+          "note": "Avyxa product portal listing OXDERYS with links to ordering sheet, billing guide and PI."
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?ApplNo=221093&event=overview.process",
+          "type": "fda",
+          "date_checked": "2026-11-30",
+          "note": "Drugs@FDA NDA221093: Avyxa Holdings, two multidose-vial strengths, approved 2026-11-09, 505(b)(2) Type 5."
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/221093s000lbl.pdf",
+          "type": "fda",
+          "date_checked": "2026-11-30",
+          "note": "Label: store vials refrigerated 2-8 C; boxed warnings (cardiomyopathy, secondary malignancies, extravasation, myelosuppression); no REMS."
+        }
+      ],
+      "confidence": "medium",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-05-29",
+      "notes": "Hospital/clinic-administered IV chemotherapy (505(b)(2) ready-to-dilute doxorubicin) sold buy-and-bill through authorized specialty distributors (Cencora ASD/Oncology Supply, Cardinal Health Specialty, McKesson Specialty/Plasma & Biologics, BioCare); no specialty pharmacy named anywhere, so classified open. Same distribution model as Avyxa's Axycis and Kyxata. ndcs left empty: openFDA unreachable from the research run; manufacturer documents and FDA label print 83831-0161-20 / 83831-0162-80 (label format 83831-161-20 / 83831-162-80) - confirm against the NDC directory before adding. No Avyxa approval press release found.",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "asundexian-sunharbo",
+      "brand": "SUNHARBO",
+      "generic": "asundexian",
+      "manufacturer": "Bayer HealthCare Pharmaceuticals Inc.",
+      "approval_date": "2026-11-09",
+      "indication": "In combination with antiplatelet therapy to reduce the risk of stroke in adults with a recent non-cardioembolic ischemic stroke or high-risk TIA (oral factor XIa inhibitor)",
+      "dosage_forms": [
+        "tablet, film coated, oral (50 mg once daily)"
+      ],
+      "ndcs": [],
+      "distribution_type": "open",
+      "pharmacies": [],
+      "hub_program": {
+        "name": "SUNHARBO Co-Pay Program / 30-Day Free Trial (844-4-SUNHARBO); Bayer US Patient Assistance Foundation",
+        "phone": "844-478-6427",
+        "url": "https://www.sunharbohcp.com/access-and-support/patient-access"
+      },
+      "rems": false,
+      "cold_chain": false,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/bayer-sunharbo-asundexian-now-available-140000139.html",
+          "type": "press_release",
+          "date_checked": "2026-11-30",
+          "note": "Bayer availability release (Business Wire, 2026-11-20): 'now available to order in the United States'; 'Hospitals, health systems and pharmacies have immediate access to order the product for inventory.' List price $748.50/30 days."
+        },
+        {
+          "url": "https://www.drugs.com/newdrugs/fda-approves-sunharbo-asundexian-combination-antiplatelet-therapy-secondary-stroke-prevention-6930.html",
+          "type": "press_release",
+          "date_checked": "2026-11-30",
+          "note": "Bayer approval release (republished): shipping mid-to-late November 2026 to hospitals and pharmacies across the U.S.; Bayer US Patient Assistance Foundation 1-866-228-7723."
+        },
+        {
+          "url": "https://www.sunharbohcp.com/access-and-support/patient-access",
+          "type": "manufacturer",
+          "date_checked": "2026-11-30",
+          "note": "HCP site Access & Support: co-pay program (as little as $15/month, commercial only, 844-478-6427), 30-day free trial, 7-day sample program, CoverMyMeds ePA. Names no specialty pharmacy, hub or limited network."
+        },
+        {
+          "url": "https://www.sunharbohcp.com/SUNHARBO_Access_Guide.pdf",
+          "type": "manufacturer",
+          "date_checked": "2026-11-30",
+          "note": "Access Guide PDF: sample, co-pay and PAF details; no wholesaler or specialty-pharmacy restrictions."
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?ApplNo=221291&event=overview.process",
+          "type": "fda",
+          "date_checked": "2026-11-30",
+          "note": "Drugs@FDA NDA221291: SUNHARBO (asundexian) 50 mg tablet, Bayer HealthCare, approved 2026-11-09, NME, priority review."
+        },
+        {
+          "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f48aee87-69a8-45a6-afa5-0917807efb70",
+          "type": "fda",
+          "date_checked": "2026-11-30",
+          "note": "DailyMed SPL: store 20-25 C; DEA schedule none; no REMS; NDCs 50419-399-01 (30 ct), 50419-399-10 (100-ct hospital pack), 50419-399-05 (10 ct), 50419-399-71 (7 ct)."
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-05-29",
+      "notes": "Issue listed brand/generic as '(unknown)'; Drugs@FDA identifies NDA221291 as SUNHARBO (asundexian). Ordinary oral tablet in normal retail/hospital trade: Bayer states hospitals, health systems and pharmacies can order for inventory; no specialty pharmacy, hub or LDD language on the HCP site or Access Guide. ndcs left empty: openFDA unreachable; NDCs above are from the DailyMed SPL - confirm against the NDC directory before adding. FDA approval letter/label PDFs could not be fetched this run.",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "multibic",
+      "brand": "MULTIBIC",
+      "generic": "bicarbonate-buffered electrolyte solution (sodium chloride, potassium chloride, magnesium chloride, sodium bicarbonate, glucose; +/- calcium chloride)",
+      "manufacturer": "Fresenius Medical Care Renal Therapies Group, LLC",
+      "approval_date": "2026-11-09",
+      "indication": "Kidney replacement (CKRT/CRRT) replacement solution in adult and pediatric patients to replace plasma volume removed by ultrafiltration and to correct electrolyte and acid-base imbalances",
+      "dosage_forms": [
+        "solution, extracorporeal (CRRT replacement solution; two-compartment bag, used with multiFiltratePRO)"
+      ],
+      "ndcs": [],
+      "distribution_type": "open",
+      "pharmacies": [],
+      "hub_program": null,
+      "rems": false,
+      "cold_chain": false,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?ApplNo=219457&event=overview.process",
+          "type": "fda",
+          "date_checked": "2026-11-30",
+          "note": "Drugs@FDA NDA219457: MULTIBIC, solution, Fresenius Medical Care Renal Therapies Group LLC, approved 2026-11-09, Type 2; label not yet posted."
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/219457Orig1s000ltr.pdf",
+          "type": "fda",
+          "date_checked": "2026-11-30",
+          "note": "Approval letter (2026-11-09): 'Multibic kidney replacement solution', CKRT replacement indication adults and pediatrics; no REMS; 24-month expiry at 20-25 C; combination product."
+        },
+        {
+          "url": "https://www.fda.gov/media/185338/download",
+          "type": "fda",
+          "date_checked": "2026-11-30",
+          "note": "FDA EUA 048 revocation letter (2025-01-16): multiBic previously marketed under EUA and as pureFLOW dialysate (510(k) K233159); replacement-solution use not approved under 505 until this NDA."
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/fresenius-medical-care-brings-kidney-care-innovation-to-critical-care-patients-with-us-launch-of-multifiltratepro-302916083.html",
+          "type": "press_release",
+          "date_checked": "2026-11-30",
+          "note": "Fresenius multiFiltratePRO US launch (2026-10-21): controlled rollout to full availability; multiBic not mentioned; hospital critical-care product."
+        }
+      ],
+      "confidence": "medium",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-05-29",
+      "notes": "Hospital CRRT/dialysis replacement solution sold by Fresenius Medical Care's critical-care organization; plainly non-specialty, no pharmacy or distributor language exists. Exact formulations/strengths/bag sizes and NDCs unknown (label not yet on Drugs@FDA; openFDA unreachable). No Fresenius press release for the NDA approval found.",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "ranibizumab-blrz-lucamzi",
+      "brand": "LUCAMZI",
+      "generic": "ranibizumab-blrz",
+      "manufacturer": "Xbrane Biopharma AB (BLA holder; co-developed with STADA; US commercialization licensed to Valorum Biologics)",
+      "approval_date": "2026-10-27",
+      "indication": "Biosimilar to Lucentis (ranibizumab): neovascular (wet) age-related macular degeneration, macular edema following retinal vein occlusion, myopic choroidal neovascularization",
+      "dosage_forms": [
+        "injection, intravitreal (single-dose vial, 10 mg/mL, 0.5 mg/0.05 mL)"
+      ],
+      "ndcs": [],
+      "distribution_type": "open",
+      "pharmacies": [],
+      "hub_program": null,
+      "rems": false,
+      "cold_chain": null,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://www.inderes.fi/en/releases/fda-approves-lucamzitm-biosimilar-to-lucentisr",
+          "type": "press_release",
+          "date_checked": "2026-11-30",
+          "note": "Xbrane approval release: FDA approval of LUCAMZI; launch preparation 'during 2027 together with its partners'; no pharmacy or distributor named."
+        },
+        {
+          "url": "https://www.inderes.fi/en/transcripts?transcript=xbrane-biopharma-webcast-q326",
+          "type": "other",
+          "date_checked": "2026-11-30",
+          "note": "Xbrane Q3 2026 call: Valorum Biologics partnership for US commercialization; Q-code needed for reimbursement 'upon administration'; launch not before mid-2027; prefilled-syringe program paused."
+        },
+        {
+          "url": "https://www.stada.com/blog/posts/2024/may/xbrane-and-stada-partner-with-valorum-biologics-for-ximluci-commercialization-in-the-us",
+          "type": "press_release",
+          "date_checked": "2026-11-30",
+          "note": "STADA/Xbrane 2024-05-10: Valorum Biologics exclusive US license; Valorum responsible for sales, marketing and commercialization; to be sold as Lucamzi."
+        },
+        {
+          "url": "https://www.drugs.com/history/lucamzi.html",
+          "type": "other",
+          "date_checked": "2026-11-30",
+          "note": "Approval history: approved 2026-10-27; Xbrane; wet AMD/RVO/mCNV; single-dose vial 10 mg/mL."
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?ApplNo=761187&event=overview.process",
+          "type": "fda",
+          "date_checked": "2026-11-30",
+          "note": "Drugs@FDA BLA761187 (Xbrane Biopharma AB, approved 2026-10-27 per the weekly FDA check). Page returned a stale/wrong cached record this run; application number taken from the research issue."
+        }
+      ],
+      "confidence": "medium",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-05-29",
+      "notes": "Physician-administered intravitreal anti-VEGF biosimilar (Medicare Part B buy-and-bill); classified open by product type. NOT YET LAUNCHED in the US - Xbrane says launch not before mid-2027 pending a Q-code; Valorum licence terms under renegotiation. No product/HCP site, hub, specialty pharmacy or distributor announcement exists yet. Cold chain left null (label not fetched; reference product is refrigerated). ndcs empty (openFDA unreachable; product not launched). Re-check at launch for distributor/hub details.",
       "inactive": false,
       "inactive_reason": null
     }
