@@ -2,7 +2,7 @@
   "meta": {
     "name": "LDD Watch",
     "description": "Limited-distribution drug directory: which specialty pharmacies can dispense each drug.",
-    "last_updated": "2026-10-31",
+    "last_updated": "2026-11-30",
     "disclaimer": "Public information compiled from manufacturer, pharmacy, and FDA sources. Verify with the manufacturer or pharmacy before relying on it for a patient."
   },
   "drugs": [
@@ -68904,6 +68904,564 @@
       "verified_date": null,
       "next_review_date": "2027-01-27",
       "notes": "Bulk-loaded from 7 public LDD list row(s) on 2026-10-29. Pharmacy list = union of lists that carry it; confirm exclusivity and current network on the manufacturer HCP page. Cross-ref 2026-10-30: TRICARE Mar 2024 list names seven pharmacies; not on the Oct 2026 list. Broad network (generic abiraterone available).",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "venglustat-infilbray",
+      "brand": "INFILBRAY",
+      "generic": "venglustat",
+      "manufacturer": "Genzyme Corporation (Sanofi)",
+      "approval_date": "2026-11-18",
+      "indication": "Treatment of neurological manifestations of Type 3 Gaucher disease (GD3) in adults and pediatric patients weighing at least 15 kg (oral glucosylceramide synthase inhibitor)",
+      "dosage_forms": [
+        "tablet, oral (once daily; strength not confirmed - label not fetched)"
+      ],
+      "ndcs": [],
+      "distribution_type": "unknown",
+      "pharmacies": [],
+      "hub_program": null,
+      "rems": false,
+      "cold_chain": null,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://www.news.sanofi.us/2026-11-18-Sanofis-Infilbray-approved-in-the-US-as-the-first-medicine-to-treat-neurological-manifestations-of-Type-3-Gaucher-disease",
+          "type": "press_release",
+          "date_checked": "2026-11-30",
+          "note": "Sanofi US approval release: indication, MOA, warnings (suicidal ideation, pediatric lens opacification, embryo-fetal toxicity); links PI at products.sanofi.us; no launch timing, specialty pharmacy, CareConnect or patient-support language."
+        },
+        {
+          "url": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-11-18-22-19-06-3406209",
+          "type": "press_release",
+          "date_checked": "2026-11-30",
+          "note": "Sanofi global approval release; same content; no distribution language."
+        },
+        {
+          "url": "https://www.careconnectpss.com/about-rare-diseases/gaucher-disease/support-and-resources",
+          "type": "manufacturer",
+          "date_checked": "2026-11-30",
+          "note": "Sanofi CareConnect PSS Gaucher page: phone 1-800-745-4447, info@CareConnectPSS.com, enrollment careconnectpss.patient.iassist.com; does NOT mention Infilbray/venglustat as of 2026-11-30."
+        },
+        {
+          "url": "https://business.optum.com/en/pharmacy-services/specialty/pharmaceutical-manufacturer-support/new-drug-approvals.html",
+          "type": "pharmacy",
+          "date_checked": "2026-11-30",
+          "note": "Optum Specialty new-drug-approvals/LDD page: Infilbray not listed."
+        },
+        {
+          "url": "https://www.drugs.com/history/infilbray.html",
+          "type": "other",
+          "date_checked": "2026-11-30",
+          "note": "Approval 2026-11-18; tablets once daily."
+        }
+      ],
+      "confidence": "low",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-02-28",
+      "notes": "Approved 12 days before research; no INFILBRAY product/HCP site, access page, pharmacy press release or LDD-list entry exists yet. Orphan oral rare-disease drug from Sanofi Genzyme - a limited specialty network via CareConnect PSS is the likely model (as with Cerdelga/Cerezyme) but nothing published supports it for INFILBRAY, so left unknown with no hub recorded. FDA letter/label and Sanofi PI PDF could not be fetched (strength, storage, NDCs, REMS status unverified from primary sources; REMS not mentioned in any secondary source). openFDA unreachable. Re-check for an HCP 'how to get' page and CareConnect update.",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "cemdisiran-livsayis",
+      "brand": "LIVSAYIS",
+      "generic": "cemdisiran",
+      "manufacturer": "Regeneron Pharmaceuticals, Inc.",
+      "approval_date": "2026-11-18",
+      "indication": "Treatment of generalized myasthenia gravis in adult patients who are anti-acetylcholine receptor (AChR) antibody-positive (subcutaneous siRNA targeting complement C5; HCP-administered every 3 months)",
+      "dosage_forms": [
+        "injection, subcutaneous (single-dose vial 189 mg/mL, 1 mL; carton of 3; must be administered by a healthcare provider)"
+      ],
+      "ndcs": [],
+      "distribution_type": "unknown",
+      "pharmacies": [],
+      "hub_program": {
+        "name": "myRARE (Regeneron)",
+        "phone": "1-833-469-7273",
+        "url": "myRARE.com"
+      },
+      "rems": true,
+      "cold_chain": true,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://investor.regeneron.com/news-releases/news-release-details/livsayistm-cemdisiran-approved-fda-first-and-only-sirna-therapy",
+          "type": "press_release",
+          "date_checked": "2026-11-30",
+          "note": "Regeneron approval release (2026-11-18): indication, 567 mg SC q3 months by HCP, REMS; myRARE program 1-833-4my-RARE (1-833-469-7273), myRARE.com; no specialty pharmacy, launch date or distribution language."
+        },
+        {
+          "url": "https://www.rxreasoner.com/monographs/livsayis",
+          "type": "other",
+          "date_checked": "2026-11-30",
+          "note": "Label reproduction: LIVSAYIS REMS - 'Healthcare settings and pharmacies that dispense LIVSAYIS must be certified in the REMS'; prescribers must enroll; meningococcal vaccination; store 2-8 C; REMS 1-833-626-7968 / www.LIVSAYISREMS.com; NDC 61755-070-03."
+        },
+        {
+          "url": "https://www.drugs.com/history/livsayis.html",
+          "type": "other",
+          "date_checked": "2026-11-30",
+          "note": "Approval 2026-11-18; 'available only through a restricted program called the Livsayis REMS'; boxed warning serious meningococcal infections."
+        },
+        {
+          "url": "https://www.regeneron.com/medicines/our-medicines/us-approved",
+          "type": "manufacturer",
+          "date_checked": "2026-11-30",
+          "note": "Regeneron US-approved medicines page: LIVSAYIS not yet listed; no product/HCP URL."
+        },
+        {
+          "url": "https://www.orsini.com/?p=391",
+          "type": "pharmacy",
+          "date_checked": "2026-11-30",
+          "note": "Orsini exclusive-SP announcement for Regeneron's Veopoz; does not mention LIVSAYIS (context only)."
+        }
+      ],
+      "confidence": "low",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-02-28",
+      "notes": "REMS with certified healthcare settings and pharmacies (meningococcal infection risk), so not open, but no pharmacy network is named on any public source and no HCP/access site exists yet. HCP-administered q3-month SC injection - likely certified healthcare settings (buy-and-bill) and/or certified specialty pharmacies. Regeneron used Orsini as exclusive SP for Veopoz - inference only. ndcs empty: openFDA unreachable; NDC 61755-070-03 seen on a third-party label reproduction only. FDA letter/label, myRARE.com and LIVSAYISREMS.com could not be fetched. List price ~$410,000/yr per press. Re-check REMS certified-pharmacy list and pharmacy press releases.",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "dalbavancin-lupin",
+      "brand": "(unknown - probably Dalbavancin Injection, Lupin)",
+      "generic": "dalbavancin",
+      "manufacturer": "Lupin Limited",
+      "approval_date": "2026-11-18",
+      "indication": "Single-dose regimen for acute bacterial skin and skin structure infections (ABSSSI) in adult and pediatric patients (reference product Dalvance) - identity of NDA221313 inferred, not FDA-confirmed",
+      "dosage_forms": [
+        "injection, intravenous (ready-to-dilute solution, 500 mg/5 mL single-dose vial) - unconfirmed"
+      ],
+      "ndcs": [],
+      "distribution_type": "open",
+      "pharmacies": [],
+      "hub_program": null,
+      "rems": false,
+      "cold_chain": null,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://www.securities.io/fda-approves-lupins-ready-to-dilute-dalbavancin-injection/",
+          "type": "other",
+          "date_checked": "2026-11-30",
+          "note": "Lupin exchange filing coverage (2026-11-25): 505(b)(2) NDA approval for Dalbavancin Injection 500 mg/5 mL (100 mg/mL) single-dose vial, ABSSSI, single-dose regimen only; no distribution statements."
+        },
+        {
+          "url": "https://gsmglobalnews.com/article/d20261125-sub6420-lupindalb1.html",
+          "type": "other",
+          "date_checked": "2026-11-30",
+          "note": "Same announcement: ready-to-dilute, IV over 30 min; Dalvance reference; no pharmacy/distribution language."
+        },
+        {
+          "url": "https://www.lupin.com/media/press-releases/lupin-receives-u-s-fda-approval-for-amifampridine-tablets",
+          "type": "manufacturer",
+          "date_checked": "2026-11-30",
+          "note": "Lupin's other Nov 2026 US approval (amifampridine) is an ANDA, so it is not NDA221313."
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?ApplNo=221313&event=overview.process",
+          "type": "fda",
+          "date_checked": "2026-11-30",
+          "note": "Drugs@FDA NDA221313 (Lupin Ltd, approved 2026-11-18 per the weekly FDA check). Page returned a stale/wrong cached record this run; identity could not be confirmed from FDA."
+        }
+      ],
+      "confidence": "low",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-05-29",
+      "notes": "Issue listed brand/generic as '(unknown)'. Lupin's only Nov 2026 NDA-pathway US approval reported in press is a 505(b)(2) ready-to-dilute Dalbavancin Injection announced 2026-11-25; the NDA number could not be tied to it because Drugs@FDA returned a wrong cached page and the approval letter/label were blocked. CONFIRM NDA221313 identity on Drugs@FDA before merging. If dalbavancin: hospital/infusion-center IV antibiotic sold via wholesalers, plainly non-specialty -> open. No brand name, NDC, storage or Lupin.com release found.",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "adrabetadex-lembaz",
+      "brand": "LEMBAZ",
+      "generic": "adrabetadex (hydroxypropyl-beta-cyclodextrin)",
+      "manufacturer": "Mandos LLC (a subsidiary of Beren Therapeutics P.B.C.)",
+      "approval_date": "2026-11-17",
+      "indication": "To reduce the risk of mortality in adult and pediatric patients weighing 7 kg or more with Niemann-Pick disease type C with neurological manifestations that started at less than 6 years of age (intrathecal, every 2 weeks)",
+      "dosage_forms": [
+        "injection, intrathecal (solution, single-dose vial 900 mg/4.5 mL, 200 mg/mL)"
+      ],
+      "ndcs": [],
+      "distribution_type": "unknown",
+      "pharmacies": [],
+      "hub_program": {
+        "name": "Lembaz Family Support (Beren)",
+        "phone": "844-237-3600",
+        "url": "https://lembazrx.com/hcp/"
+      },
+      "rems": false,
+      "cold_chain": false,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://lembazrx.com/patient-enrollment-form/",
+          "type": "manufacturer",
+          "date_checked": "2026-11-30",
+          "note": "HCP Patient Enrollment Form: prescriber authorizes Lembaz Family Support 'to transmit the above prescription to the appropriate Specialty Pharmacy for my patient'; site-of-care fields; hub phone 844-237-3600, fax 855-595-2575, LembazFamilySupport@berentx.com; NDC 87230-101-01. No pharmacy named."
+        },
+        {
+          "url": "https://lembazrx.com/hcp/",
+          "type": "manufacturer",
+          "date_checked": "2026-11-30",
+          "note": "HCP site 'Accessing Lembaz starts here': enrollment form, LMN template, PA checklist, billing guide, dosing guide; no specialty pharmacy or distributor named."
+        },
+        {
+          "url": "https://lembazrx.com/billing-coding-guide/",
+          "type": "manufacturer",
+          "date_checked": "2026-11-30",
+          "note": "Billing & coding guide for 'medical buy-and-bill settings'; no product-specific HCPCS yet (C9399/J3490/J3590); NDCs 87230-101-01 / 87230-0101-01; no distributor named."
+        },
+        {
+          "url": "https://www.berentx.com/lembaz_pi_current",
+          "type": "manufacturer",
+          "date_checked": "2026-11-30",
+          "note": "Prescribing information: indication, 900 mg/4.5 mL SDV intrathecal; boxed warning hearing impairment incl. permanent hearing loss; store 20-25 C, do not refrigerate; no REMS; NDCs 87230-101-01 (carton) / 87230-101-02 (vial)."
+        },
+        {
+          "url": "https://www.businesswire.com/news/home/20261116327767/en/",
+          "type": "press_release",
+          "date_checked": "2026-11-30",
+          "note": "Beren/Mandos approval release: 'LEMBAZ will be available at commercial sites nationwide in early December' (2026); Lembaz Family Support 1-844-237-3600; rare pediatric disease PRV; no pharmacy named."
+        },
+        {
+          "url": "https://www.orsini.com/?p=130",
+          "type": "pharmacy",
+          "date_checked": "2026-11-30",
+          "note": "Orsini news: no LEMBAZ (Orsini's NPC exclusive is MIPLYFFA, 2024)."
+        },
+        {
+          "url": "https://business.optum.com/en/pharmacy-services/specialty/pharmaceutical-manufacturer-support/new-drug-approvals.html",
+          "type": "pharmacy",
+          "date_checked": "2026-11-30",
+          "note": "Optum Specialty new-drug-approvals/LDD page: LEMBAZ not listed."
+        }
+      ],
+      "confidence": "low",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-02-28",
+      "notes": "Ultra-rare intrathecal product routed through the manufacturer hub: the enrollment form sends the prescription to 'the appropriate Specialty Pharmacy' and the billing guide covers buy-and-bill, so distribution is hub-mediated/specialty rather than open, but NO pharmacy or distributor is named publicly as of 2026-11-30 (launch 'early December'). Left unknown per the named-list rule; expect limited_network or exclusive once a pharmacy is announced. Hub fax 855-595-2575 (schema has no hub fax field). ndcs empty: openFDA unreachable; manufacturer PI prints 87230-101-01 / 87230-101-02 - confirm before adding. FDA letter and berentx.com news page could not be fetched. Re-check mid-December 2026.",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "neladalkib-nelkarmi",
+      "brand": "NELKARMI",
+      "generic": "neladalkib",
+      "manufacturer": "Nuvalent, Inc. (a GSK company)",
+      "approval_date": "2026-11-17",
+      "indication": "Accelerated approval: adults with locally advanced or metastatic ALK-positive non-small cell lung cancer previously treated with one or more ALK TKIs (per label; see GSK release)",
+      "dosage_forms": [
+        "tablet, film coated, oral (50 mg and 150 mg; 150 mg once daily; bottles of 30)"
+      ],
+      "ndcs": [],
+      "distribution_type": "unknown",
+      "pharmacies": [],
+      "hub_program": {
+        "name": "Nuvalent Patient Support",
+        "phone": "844-688-5333",
+        "url": "https://www.nuvalentpatientsupport.com/"
+      },
+      "rems": false,
+      "cold_chain": false,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://www.nelkarmihcp.com/",
+          "type": "manufacturer",
+          "date_checked": "2026-11-30",
+          "note": "NELKARMI HCP site: links a 'How to order' guide (https://nelkarmihcp.com/how-to-order.pdf - could not be fetched this run) and Nuvalent Patient Support; the page itself names no specialty pharmacy or distributor."
+        },
+        {
+          "url": "https://nuvalent.com/our-medicines",
+          "type": "manufacturer",
+          "date_checked": "2026-11-30",
+          "note": "Nuvalent medicines page: NELKARMI and JIDEYTRO; Nuvalent Patient Support (844) 688-5333; links nuvalentpatientsupport.com."
+        },
+        {
+          "url": "https://provider.nuvalentpatientsupport.mckesson.com/patient/index.html",
+          "type": "manufacturer",
+          "date_checked": "2026-11-30",
+          "note": "McKesson-hosted Nuvalent Patient Support eEnrollment portal: benefits verification, copay/Quick Start/Bridge/PAP, shipment coordination; Mon-Fri 8am-8pm ET; enroll@nuvalentpatientsupport.com."
+        },
+        {
+          "url": "https://us.gsk.com/en-us/media/press-releases/nelkarmi-neladalkib-approved-in-the-us-for-previously-treated-advanced-alk-positive-non-small-cell-lung-cancer/",
+          "type": "press_release",
+          "date_checked": "2026-11-30",
+          "note": "GSK US approval release (2026-11-17): indication; nothing on distribution, hub or pricing."
+        },
+        {
+          "url": "https://www.jideytrohcp.com/patient-support/",
+          "type": "manufacturer",
+          "date_checked": "2026-11-30",
+          "note": "CONTEXT ONLY (sister product JIDEYTRO, same manufacturer/template): 'Biologics by McKesson, the exclusive specialty pharmacy'; in-office dispensing via Cardinal Specialty, Cencora/Oncology Supply, McKesson Specialty Health. Not evidence for NELKARMI."
+        },
+        {
+          "url": "https://www.drugs.com/nelkarmi.html",
+          "type": "other",
+          "date_checked": "2026-11-30",
+          "note": "Strengths 50/150 mg, bottles of 30, store 20-25 C, 'Distributed by Nuvalent, Inc.', PI revised 11/2026."
+        },
+        {
+          "url": "https://business.optum.com/en/pharmacy-services/specialty/pharmaceutical-manufacturer-support/new-drug-approvals.html",
+          "type": "pharmacy",
+          "date_checked": "2026-11-30",
+          "note": "Optum Specialty new-drug-approvals/LDD page: NELKARMI not listed."
+        },
+        {
+          "url": "https://www.bcbsfl.com/DocumentLibrary/Providers/Content/Rx_LimitedDistributionDrugs.pdf",
+          "type": "pbm",
+          "date_checked": "2026-11-30",
+          "note": "Florida Blue LDD list 10/1/2026: NELKARMI not listed."
+        }
+      ],
+      "confidence": "low",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-02-28",
+      "notes": "Oral oncology TKI from a manufacturer whose other 2026 product (JIDEYTRO/zidesamtinib) is dispensed exclusively through Biologics by McKesson plus in-office specialty distributors; the NELKARMI 'How to order' PDF on the HCP site is the decisive source but was blocked from this run, and no pharmacy press release names NELKARMI. Strong inference limited_network/exclusive (Biologics by McKesson) - left unknown until the ordering guide is read. GSK completed the Nuvalent acquisition 2026-07-15; commercial infrastructure is still Nuvalent-branded. ndcs empty: openFDA unreachable; third-party source lists product codes 85001-203/-204. FDA letter/label and PI PDF could not be fetched. ACTION: open https://nelkarmihcp.com/how-to-order.pdf and record the named pharmacy/distributors.",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "giredestrant-wilserdly",
+      "brand": "WILSERDLY",
+      "generic": "giredestrant",
+      "manufacturer": "Genentech, Inc. (Roche)",
+      "approval_date": "2026-11-16",
+      "indication": "(1) Single agent for adjuvant treatment of adults with ER-positive, HER2-negative stage I-III breast cancer at intermediate-to-high risk of recurrence (approved 2026-11-23); (2) with everolimus for ER-positive, HER2-negative, ESR1-mutated locally advanced or metastatic breast cancer after endocrine therapy (approved 2026-11-16). Oral SERD.",
+      "dosage_forms": [
+        "capsule, oral (30 mg once daily; bottles of 28 and 84)"
+      ],
+      "ndcs": [],
+      "distribution_type": "limited_network",
+      "pharmacies": [
+        {
+          "name": "AcariaHealth",
+          "phone": "800-511-5144",
+          "fax": "877-541-1503",
+          "enrollment_url": null,
+          "notes": "Listed on Genentech Pro WILSERDLY 'Specialty Pharmacies' table"
+        },
+        {
+          "name": "Accredo",
+          "phone": "888-608-9010",
+          "fax": "877-329-4605",
+          "enrollment_url": null,
+          "notes": "Listed on Genentech Pro WILSERDLY 'Specialty Pharmacies' table"
+        },
+        {
+          "name": "Biologics by McKesson",
+          "phone": "800-850-4306",
+          "fax": "800-823-4506",
+          "enrollment_url": null,
+          "notes": "Listed as 'Biologics' on Genentech Pro WILSERDLY 'Specialty Pharmacies' table"
+        },
+        {
+          "name": "BioPlus Specialty Pharmacy",
+          "phone": "866-514-8082",
+          "fax": "800-269-5493",
+          "enrollment_url": null,
+          "notes": "Listed on Genentech Pro WILSERDLY 'Specialty Pharmacies' table"
+        },
+        {
+          "name": "CenterWell Specialty Pharmacy",
+          "phone": "800-486-2668",
+          "fax": null,
+          "enrollment_url": null,
+          "notes": "Formerly Humana Specialty Pharmacy; fax printed as N/A"
+        },
+        {
+          "name": "CVS Specialty",
+          "phone": "800-237-2767",
+          "fax": "800-323-2445",
+          "enrollment_url": null,
+          "notes": "Listed on Genentech Pro WILSERDLY 'Specialty Pharmacies' table"
+        },
+        {
+          "name": "Onco360",
+          "phone": "877-662-6633",
+          "fax": "877-662-6355",
+          "enrollment_url": null,
+          "notes": "Listed as 'Onco360 (OncoMed Specialty)'"
+        },
+        {
+          "name": "Optum Specialty Pharmacy",
+          "phone": "855-427-4682",
+          "fax": "877-342-4596",
+          "enrollment_url": null,
+          "notes": "Listed on Genentech Pro WILSERDLY 'Specialty Pharmacies' table"
+        },
+        {
+          "name": "Walgreens Specialty Pharmacy",
+          "phone": "888-782-8443",
+          "fax": null,
+          "enrollment_url": null,
+          "notes": "Fax printed as N/A"
+        },
+        {
+          "name": "Alivia Specialty Pharmacy",
+          "phone": "787-979-2023",
+          "fax": null,
+          "enrollment_url": null,
+          "notes": "Puerto Rico; fax printed as N/A"
+        },
+        {
+          "name": "Special Care Pharmacy",
+          "phone": "787-783-8579",
+          "fax": "787-783-2951",
+          "enrollment_url": null,
+          "notes": "Puerto Rico only"
+        }
+      ],
+      "hub_program": {
+        "name": "WILSERDLY Access Solutions (Genentech Access Solutions)",
+        "phone": "888-249-4918",
+        "url": "https://www.genentech-pro.com/our-products/wilserdly.html"
+      },
+      "rems": false,
+      "cold_chain": false,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://www.genentech-pro.com/our-products/wilserdly.html",
+          "type": "manufacturer",
+          "date_checked": "2026-11-30",
+          "note": "Genentech Pro WILSERDLY HCP page, 'Distribution' > 'Authorized Specialty Distributors and Specialty Pharmacies': 'WILSERDLY Access Solutions works with specialty pharmacies (SPs) to help patients receive their medicines'; 'You can work with your preferred SP or contact WILSERDLY Access Solutions to learn which SP the patient's health insurance plan requires.' Specialty Pharmacies table names 11 pharmacies (AcariaHealth, Accredo, Biologics, BioPlus, CenterWell, CVS Specialty, Onco360, Optum Specialty, Walgreens Specialty, Alivia (PR), Special Care (PR)) with phones/faxes; authorized distributors ASD Healthcare, Besse, BioCareSD, Cardinal Health Specialty, CuraScript SD, DMS, McKesson Plasma & Biologics, McKesson Specialty Health, Morris & Dickson, Oncology Supply; no 'exclusive'/'limited'/'only through' language. Access Solutions (888) 249-4918."
+        },
+        {
+          "url": "https://www.gene.com/download/pdf/wilserdly_prescribing.pdf",
+          "type": "manufacturer",
+          "date_checked": "2026-11-30",
+          "note": "Prescribing information (rev. 11/2026): indications, 30 mg capsules, NDCs 50242-083-01 (28 ct) / 50242-083-03 (84 ct), store 20-25 C, no REMS."
+        },
+        {
+          "url": "https://www.gene.com/media/press-releases/15145/2026-11-23/fda-approves-genentechs-wilserdly-girede",
+          "type": "press_release",
+          "date_checked": "2026-11-30",
+          "note": "Genentech 2026-11-23 release (adjuvant approval): available in the U.S. 'in the coming days'; Access Solutions 866-422-2377, co-pay program, Bridge Program, 1-844-WILSERDLY; no SP named."
+        },
+        {
+          "url": "https://www.roche.com/media/releases/med-cor-2026-11-16b",
+          "type": "press_release",
+          "date_checked": "2026-11-30",
+          "note": "Roche 2026-11-16 release: FDA approval with everolimus for ER+/HER2-/ESR1-mutated advanced breast cancer."
+        },
+        {
+          "url": "https://www.gene.com/contact-us/customer-service/product-distribution",
+          "type": "manufacturer",
+          "date_checked": "2026-11-30",
+          "note": "Genentech product-distribution index (genentech-access.com brand pages): WILSERDLY not yet listed (Itovebi, Alecensa etc. are); Customer Service (800) 551-2231."
+        },
+        {
+          "url": "https://www.drugs.com/history/wilserdly.html",
+          "type": "other",
+          "date_checked": "2026-11-30",
+          "note": "Approval history: first approved 2026-11-16; both indications; oral capsules."
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-02-28",
+      "notes": "Genentech's WILSERDLY-specific HCP page publishes a named list of 11 specialty pharmacies (8 national + 3 Puerto Rico) under 'Authorized Specialty Distributors and Specialty Pharmacies' with no exclusivity language -> limited_network, high (manufacturer source). Caveat: Genentech uses a common page template across brands and the SP table has no WILSERDLY-specific intro sentence; the separate genentech-access.com product-distribution page for WILSERDLY is not yet published - confirm there once live. No pharmacy press release names WILSERDLY yet (launched late Nov 2026). Genentech Patient Foundation free-drug channel dispenses via MedVantx (833-888-4363). Bridge Program: free drug during coverage delays. ndcs empty: openFDA unreachable; PI prints 50242-083-01 / 50242-083-03 - confirm before adding. FDA approval letter blocked this run.",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "gefurulimab-gaks-klygefa",
+      "brand": "KLYGEFA",
+      "generic": "gefurulimab-gaks",
+      "manufacturer": "Alexion Pharmaceuticals, Inc. (AstraZeneca Rare Disease)",
+      "approval_date": "2026-11-13",
+      "indication": "Treatment of generalized myasthenia gravis in adult patients who are anti-acetylcholine receptor (AChR) antibody positive (bispecific C5 inhibitor; once-weekly subcutaneous self-injection)",
+      "dosage_forms": [
+        "injection, subcutaneous (300 mg/2 mL single-dose prefilled autoinjector and prefilled syringe)"
+      ],
+      "ndcs": [],
+      "distribution_type": "unknown",
+      "pharmacies": [],
+      "hub_program": {
+        "name": "Alexion OneSource",
+        "phone": "1-888-765-4747",
+        "url": "https://alexiononesource.com/klygefa"
+      },
+      "rems": true,
+      "cold_chain": true,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/761488s000lbl.pdf",
+          "type": "fda",
+          "date_checked": "2026-11-30",
+          "note": "Label: KLYGEFA REMS - 'Healthcare settings and pharmacies that dispense KLYGEFA must be certified in the REMS'; prescribers must enroll; REMS 1-888-765-4747, fax 1-866-750-9513, www.klygefarems.com; store 2-8 C; NDCs 25682-067-01/-02 (autoinjector), 25682-070-01/-02 (syringe)."
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761488Orig1s000ltr.pdf",
+          "type": "fda",
+          "date_checked": "2026-11-30",
+          "note": "Approval letter (2026-11-13): REMS required for serious meningococcal infections; 'Pharmacies, practitioners, or health care settings that dispense the drug are specially certified'."
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?ApplNo=761488&event=overview.process",
+          "type": "fda",
+          "date_checked": "2026-11-30",
+          "note": "Drugs@FDA BLA761488: Alexion, 300 mg solution/injection, approved 2026-11-13, orphan."
+        },
+        {
+          "url": "https://alexiononesource.com/klygefa/about",
+          "type": "manufacturer",
+          "date_checked": "2026-11-30",
+          "note": "Alexion OneSource KLYGEFA: 1-888-765-4747, OneSource@Alexion.com; 'Work with your healthcare provider and specialty pharmacy to ensure you keep receiving your medicine'; no pharmacy named."
+        },
+        {
+          "url": "https://alexiononesource.com/klygefa/get-started",
+          "type": "manufacturer",
+          "date_checked": "2026-11-30",
+          "note": "OneSource enrollment: fax 1-800-420-5150; patient enrollment form; no pharmacy named."
+        },
+        {
+          "url": "https://alexiononesource.com/-/media/alexiononesource_com/brochures/klygefa/klygefa-onesource-brochure.pdf?rev=-1",
+          "type": "manufacturer",
+          "date_checked": "2026-11-30",
+          "note": "OneSource brochure: 'Your Specialty Pharmacy will continue to work with you in setting up medication shipments' - specialty-pharmacy shipment model; no pharmacy named."
+        },
+        {
+          "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/klygefa-gefurulimab-approved-in-the-US.html",
+          "type": "press_release",
+          "date_checked": "2026-11-30",
+          "note": "AstraZeneca 2026-11-16 US approval release; no distribution, OneSource or REMS detail."
+        },
+        {
+          "url": "https://accredo.com/prescribers/referral-forms",
+          "type": "pharmacy",
+          "date_checked": "2026-11-30",
+          "note": "Accredo referral forms: Soliris and Ultomiris forms listed under myasthenia gravis; no KLYGEFA form yet (context only)."
+        },
+        {
+          "url": "https://business.optum.com/en/pharmacy-services/specialty/pharmaceutical-manufacturer-support/new-drug-approvals.html",
+          "type": "pharmacy",
+          "date_checked": "2026-11-30",
+          "note": "Optum Specialty new-drug-approvals/LDD page: KLYGEFA not listed."
+        }
+      ],
+      "confidence": "low",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-02-28",
+      "notes": "Dispensing restricted to KLYGEFA REMS-certified pharmacies/healthcare settings (meningococcal risk) and Alexion's OneSource material describes a specialty-pharmacy shipment model, so not open - but no pharmacy is named on any manufacturer, hub, pharmacy or press source as of 2026-11-30 and there is no exclusivity language, so left unknown per the named-list rule (expect limited_network; Alexion's Soliris/Ultomiris use Accredo among others). klygefahcp.com, alexionaccessnavigator.com and klygefarems.com (certified-pharmacy enrollment) could not be fetched. OneSource fax 1-800-420-5150; REMS fax 1-866-750-9513. ndcs empty: openFDA unreachable; FDA label prints 25682-067-01/-02 and 25682-070-01/-02 - confirm before adding.",
       "inactive": false,
       "inactive_reason": null
     }
