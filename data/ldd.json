@@ -2,7 +2,7 @@
   "meta": {
     "name": "LDD Watch",
     "description": "Limited-distribution drug directory: which specialty pharmacies can dispense each drug.",
-    "last_updated": "2026-10-31",
+    "last_updated": "2026-12-02",
     "disclaimer": "Public information compiled from manufacturer, pharmacy, and FDA sources. Verify with the manufacturer or pharmacy before relying on it for a patient."
   },
   "drugs": [
@@ -333,9 +333,11 @@
       "brand": "Acthar",
       "generic": "repository corticotropin injection",
       "manufacturer": "Keenova ARD LLC",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "1952-04-29",
+      "indication": "Acthar Gel is indicated as monotherapy for the treatment of infantile spasms in infants and children under 2 years of age.",
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [
         "63004-8710-1",
         "63004-8710-2",
@@ -365,7 +367,7 @@
         "url": "https://www.acthar.com/insurance-process"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -391,6 +393,12 @@
           "type": "pharmacy",
           "date_checked": "2026-10-29",
           "note": "CVS Specialty"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=008372",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA008372"
         }
       ],
       "confidence": "high",
@@ -585,10 +593,12 @@
       "id": "adalimumab-aaty",
       "brand": "ADALIMUMAB-AATY",
       "generic": "adalimumab-aaty",
-      "manufacturer": "unknown",
-      "approval_date": null,
+      "manufacturer": "Celltrion",
+      "approval_date": "2023-05-23",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [],
       "distribution_type": "limited_network",
       "pharmacies": [
@@ -616,6 +626,12 @@
           "type": "pharmacy",
           "date_checked": "2026-10-29",
           "note": "CVS Specialty"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761219",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761219"
         }
       ],
       "confidence": "medium",
@@ -631,10 +647,12 @@
       "id": "adalimumab-adaz",
       "brand": "ADALIMUMAB-ADAZ",
       "generic": "adalimumab-adaz",
-      "manufacturer": "unknown",
-      "approval_date": null,
+      "manufacturer": "Sandoz Inc",
+      "approval_date": "2018-10-30",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [],
       "distribution_type": "limited_network",
       "pharmacies": [
@@ -662,6 +680,12 @@
           "type": "pharmacy",
           "date_checked": "2026-10-29",
           "note": "CVS Specialty"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761071",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761071"
         }
       ],
       "confidence": "medium",
@@ -677,10 +701,12 @@
       "id": "adalimumab-fkjp",
       "brand": "ADALIMUMAB-FKJP",
       "generic": "adalimumab-fkjp",
-      "manufacturer": "unknown",
-      "approval_date": null,
+      "manufacturer": "Mylan Pharms Inc",
+      "approval_date": "2020-07-06",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [],
       "distribution_type": "limited_network",
       "pharmacies": [
@@ -708,6 +734,12 @@
           "type": "pharmacy",
           "date_checked": "2026-10-29",
           "note": "CVS Specialty"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761154",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761154"
         }
       ],
       "confidence": "medium",
@@ -722,19 +754,21 @@
     {
       "id": "adasuve",
       "brand": "ADASUVE",
-      "generic": "ADASUVE",
+      "generic": "loxapine",
       "manufacturer": "Alexza Pharmaceuticals, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2012-12-21",
+      "indication": "ADASUVE is indicated for the acute treatment of agitation associated with schizophrenia or bipolar I disorder in adults [see Clinical Studies (14) ] .",
+      "dosage_forms": [
+        "powder inhalation"
+      ],
       "ndcs": [
         "51097-001-02"
       ],
       "distribution_type": "open",
       "pharmacies": [],
       "hub_program": null,
-      "rems": false,
-      "cold_chain": null,
+      "rems": true,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -742,6 +776,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Florida Blue"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=022549",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA022549"
         }
       ],
       "confidence": "medium",
@@ -1133,7 +1173,7 @@
       "generic": "ADVATE",
       "manufacturer": "Takeda Pharmaceuticals America, Inc.",
       "approval_date": null,
-      "indication": null,
+      "indication": "ADVATE \u00ae [Antihemophilic Factor (Recombinant)] is a recombinant antihemophilic factor indicated for use in children and adults with hemophilia A (congenital factor VIII deficiency) for: Control and prevention of bleeding episodes.",
       "dosage_forms": [],
       "ndcs": [
         "0944-3045-10",
@@ -1163,7 +1203,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -1200,7 +1240,7 @@
       "generic": "Antihemophilic Factor (Recombinant) PEGylated",
       "manufacturer": "Takeda Pharmaceuticals Amercia, Inc.",
       "approval_date": null,
-      "indication": null,
+      "indication": "ADYNOVATE \u00ae is indicated in adult and pediatric patients with hemophilia A (congenital factor VIII deficiency) for: On-demand treatment and control of bleeding episodes.",
       "dosage_forms": [],
       "ndcs": [
         "0944-4622-01",
@@ -1230,7 +1270,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -1267,7 +1307,7 @@
       "generic": "ADAMTS13, recombinant-krhn",
       "manufacturer": "Takeda Pharmaceuticals U.S.A., Inc.",
       "approval_date": null,
-      "indication": null,
+      "indication": "ADZYNMA is indicated for prophylactic or on demand enzyme replacement therapy (ERT) in adult and pediatric patients with congenital thrombotic thrombocytopenic purpura (cTTP) [see Use in Specific Populations (8.4) , Clinical Studies (14) ].",
       "dosage_forms": [],
       "ndcs": [
         "64764-140-05",
@@ -1292,7 +1332,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -1524,7 +1564,7 @@
       "generic": "Antihemophilic Factor (Recombinant), Single Chain",
       "manufacturer": "CSL Behring Lengnau AG",
       "approval_date": null,
-      "indication": null,
+      "indication": "AFSTYLA, Antihemophilic Factor (Recombinant), Single Chain is a recombinant, antihemophilic factor indicated in adults and children with hemophilia A (congenital Factor VIII deficiency) for: On-demand treatment and control of bleeding episodes, Routine prophylaxis to reduce the frequency of bleeding episodes, Perioperative management of bleeding.",
       "dosage_forms": [],
       "ndcs": [
         "69911-474-02",
@@ -1554,7 +1594,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -1694,6 +1734,12 @@
           "type": "other",
           "date_checked": "2026-10-29",
           "note": "Approval coverage (2024); no launch, distribution, or pharmacy details."
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761378",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761378"
         }
       ],
       "confidence": "low",
@@ -1803,7 +1849,7 @@
       "brand": "Aldurazyme",
       "generic": "laronidase",
       "manufacturer": "Genzyme Corporation",
-      "approval_date": null,
+      "approval_date": "2003-04-30",
       "indication": null,
       "dosage_forms": [],
       "ndcs": [
@@ -2021,7 +2067,7 @@
       "generic": "antihemophilic factor/von Willebrand factor complex (human)",
       "manufacturer": "GRIFOLS USA, LLC",
       "approval_date": null,
-      "indication": null,
+      "indication": "ALPHANATE is indicated for: Treatment and prevention of bleeding episodes and perioperative management in adult and pediatric patients with Factor VIII (FVIII) deficiency due to hemophilia A.",
       "dosage_forms": [],
       "ndcs": [
         "68516-4616-1",
@@ -2119,7 +2165,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -2168,7 +2214,7 @@
       "generic": "coagulation factor IX (human)",
       "manufacturer": "GRIFOLS USA, LLC",
       "approval_date": null,
-      "indication": null,
+      "indication": "AlphaNine SD is indicated for the prevention and control of bleeding in patients with Factor IX deficiency due to hemophilia B.",
       "dosage_forms": [],
       "ndcs": [
         "68516-3607-2",
@@ -2197,7 +2243,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -2234,7 +2280,7 @@
       "generic": "ALPROLIX",
       "manufacturer": "Bioverativ Therapeutics Inc.",
       "approval_date": null,
-      "indication": null,
+      "indication": "ALPROLIX, Coagulation Factor IX (Recombinant), Fc Fusion Protein, is a recombinant DNA derived coagulation Factor IX concentrate indicated in adults and children with hemophilia B (congenital Factor IX deficiency) for: On-demand treatment and control of bleeding episodes, Perioperative management of bleeding, Routine prophylaxis to reduce the frequency of bleeding episodes.",
       "dosage_forms": [],
       "ndcs": [
         "71104-911-01",
@@ -2270,7 +2316,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -2313,7 +2359,7 @@
       "generic": "Antihemophilic Factor (Recombinant), Fc-VWF-XTEN Fusion Protein-ehtl (efanesoctocog alfa)",
       "manufacturer": "Bioverativ Therapeutics Inc.",
       "approval_date": null,
-      "indication": null,
+      "indication": "ALTUVIIIO is indicated for use in adults and pediatric patients with hemophilia A (congenital factor VIII deficiency) for: Routine prophylaxis to reduce the frequency of bleeding episodes On-demand treatment and control of bleeding episodes Perioperative management of bleeding ALTUVIIIO [antihemophilic factor (recombinant), Fc-VWF-XTEN fusion protein-ehtl] is a recombinant DNA-derived, Factor VIII",
       "dosage_forms": [],
       "ndcs": [
         "71104-978-01",
@@ -2346,7 +2392,7 @@
         "url": null
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -3479,9 +3525,11 @@
       "brand": "AQNEURSA",
       "generic": "levacetylleucine",
       "manufacturer": "IntraBio Inc",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2024-09-24",
+      "indication": "AQNEURSA is indicated for the treatment of: \u2022 neurological manifestations of Niemann-Pick disease type C (NPC) in adults and pediatric patients weighing \u226515 kg.",
+      "dosage_forms": [
+        "for suspension oral"
+      ],
       "ndcs": [
         "83853-101-01"
       ],
@@ -3497,7 +3545,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -3517,6 +3565,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Prime Therapeutics"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219132",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA219132"
         }
       ],
       "confidence": "medium",
@@ -3608,7 +3662,7 @@
       "generic": "Alpha1-Proteinase Inhibitor (Human)",
       "manufacturer": "Takeda Pharmaceuticals America, Inc.",
       "approval_date": null,
-      "indication": null,
+      "indication": "ARALAST NP is an Alpha 1 -Proteinase Inhibitor (Alpha 1 -PI) indicated for chronic augmentation therapy in adults with clinically evident emphysema due to severe congenital deficiency of Alpha 1 -PI (alpha 1 -antitrypsin deficiency).",
       "dosage_forms": [],
       "ndcs": [
         "0944-2814-01",
@@ -3633,7 +3687,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -4032,9 +4086,12 @@
       "brand": "Arzerra",
       "generic": "ofatumumab",
       "manufacturer": "Novartis",
-      "approval_date": null,
+      "approval_date": "2009-10-26",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "injectable injection",
+        "solution subcutaneous"
+      ],
       "ndcs": [],
       "distribution_type": "limited_network",
       "pharmacies": [
@@ -4066,6 +4123,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Health Alliance"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125326",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA125326"
         }
       ],
       "confidence": "medium",
@@ -4083,7 +4146,7 @@
       "generic": "immune globulin intravenous, human-slra",
       "manufacturer": "ADMA Biologics, Inc.",
       "approval_date": null,
-      "indication": null,
+      "indication": "ASCENIV is indicated for the treatment of primary humoral immunodeficiency (PI) in adults and pediatric patients 2 years of age and older.",
       "dosage_forms": [],
       "ndcs": [
         "69800-0250-1"
@@ -4111,7 +4174,7 @@
         "url": null
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -4516,9 +4579,11 @@
       "brand": "Austedo",
       "generic": "deutetrabenazine",
       "manufacturer": "Teva Pharmaceuticals USA, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2017-04-03",
+      "indication": "AUSTEDO XR \u00ae and AUSTEDO \u00ae are indicated in adults for the treatment of: chorea associated with Huntington\u2019s disease [see Clinical Studies ( 14.1 )] tardive dyskinesia [see Clinical Studies ( 14.2 )] AUSTEDO XR and AUSTEDO are vesicular monoamine transporter 2 (VMAT2) inhibitors indicated in adults for the treatment of: Chorea associated with Huntington\u2019s disease ( 1 ) Tardive dyskinesia ( 1 )",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "68546-170-60",
         "68546-171-60",
@@ -4684,7 +4749,7 @@
         "url": "https://www.austedo.com/hcp/shared-solutions-overview"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -4716,6 +4781,12 @@
           "type": "manufacturer",
           "date_checked": "2026-10-31",
           "note": "verification: Lumicera Health Services"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208082",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA208082"
         }
       ],
       "confidence": "high",
@@ -4732,9 +4803,11 @@
       "brand": "AUSTEDO XR",
       "generic": "deutetrabenazine",
       "manufacturer": "Teva Neuroscience, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2023-02-17",
+      "indication": "AUSTEDO XR \u00ae and AUSTEDO \u00ae are indicated in adults for the treatment of: chorea associated with Huntington\u2019s disease [see Clinical Studies ( 14.1 )] tardive dyskinesia [see Clinical Studies ( 14.2 )] AUSTEDO XR and AUSTEDO are vesicular monoamine transporter 2 (VMAT2) inhibitors indicated in adults for the treatment of: Chorea associated with Huntington\u2019s disease ( 1 ) Tardive dyskinesia ( 1 )",
+      "dosage_forms": [
+        "tablet, extended release oral"
+      ],
       "ndcs": [
         "68546-470-56",
         "68546-471-56",
@@ -4840,7 +4913,7 @@
         "url": "https://www.austedo.com/hcp/shared-solutions-overview"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -4860,6 +4933,12 @@
           "type": "manufacturer",
           "date_checked": "2026-10-31",
           "note": "verification: Lumicera Health Services"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216354",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA216354"
         }
       ],
       "confidence": "high",
@@ -5231,9 +5310,11 @@
       "brand": "Ayvakit",
       "generic": "avapritinib",
       "manufacturer": "Blueprint Medicines",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2020-01-09",
+      "indication": "AYVAKIT is a kinase inhibitor indicated for: Gastrointestinal Stromal Tumor (GIST) the treatment of adults with unresectable or metastatic GIST harboring a platelet-derived growth factor receptor alpha (PDGFRA) exon 18 mutation, including PDGFRA D842V mutations.",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "72064-110-30",
         "72064-120-30",
@@ -5267,7 +5348,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -5335,6 +5416,12 @@
           "type": "pbm",
           "date_checked": "2026-10-30",
           "note": "cross-reference: PANTHERx Rare"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212608",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA212608"
         }
       ],
       "confidence": "medium",
@@ -5425,7 +5512,7 @@
       "generic": "BALFAXAR",
       "manufacturer": "Octapharma USA Inc",
       "approval_date": null,
-      "indication": null,
+      "indication": "BALFAXAR (prothrombin complex concentrate, human-lans) is a blood coagulation factor replacement product indicated for the urgent reversal of acquired coagulation factor deficiency induced by Vitamin K antagonist (VKA, e.g., warfarin) therapy in adult patients with need for an urgent surgery/invasive procedure.",
       "dosage_forms": [],
       "ndcs": [
         "68982-261-01",
@@ -5435,7 +5522,7 @@
       "pharmacies": [],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -5563,9 +5650,11 @@
       "brand": "Bavencio",
       "generic": "avelumab",
       "manufacturer": "EMD Serono, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2017-03-23",
+      "indication": "BAVENCIO is a programmed death ligand-1 (PD-L1) blocking antibody indicated for: Merkel Cell Carcinoma (MCC) Adults and pediatric patients 12 years and older with metastatic MCC.",
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [
         "44087-3535-1"
       ],
@@ -5577,7 +5666,7 @@
         "url": "www.coverone.com"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -5603,6 +5692,12 @@
           "type": "press_release",
           "date_checked": "2026-10-31",
           "note": "verification: Biologics by McKesson"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761049",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761049"
         }
       ],
       "confidence": "medium",
@@ -5673,9 +5768,11 @@
       "brand": "Beqalzi",
       "generic": "Belqalzi",
       "manufacturer": "BeOne",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2026-05-13",
+      "indication": "BEQALZI is indicated for the treatment of adult patients with relapsed or refractory mantle cell lymphoma (MCL) after at least two lines of systemic therapy, including a Bruton's tyrosine kinase (BTK) inhibitor.",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "72579-015-04",
         "72579-017-01",
@@ -5697,7 +5794,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -5711,6 +5808,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Onco360 (BrightSpring)"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220711",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA220711"
         }
       ],
       "confidence": "medium",
@@ -6005,9 +6108,11 @@
       "brand": "Beovu",
       "generic": "brolucizumab-dbll",
       "manufacturer": "Novartis Pharmaceuticals Corporation",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2019-10-07",
+      "indication": "BEOVU \u00ae is indicated for the treatment of: BEOVU is a human vascular endothelial growth factor (VEGF) inhibitor indicated for the treatment of: Neovascular (Wet) Age-Related Macular Degeneration (AMD) ( 1.1 ) Diabetic Macular Edema (DME) ( 1.2 ) 1.1 Neovascular (Wet) Age-related Macular Degeneration (AMD) 1.2 Diabetic Macular Edema (DME)",
+      "dosage_forms": [
+        "injectable intravitreal"
+      ],
       "ndcs": [
         "0078-0827-60",
         "0078-0827-98"
@@ -6016,7 +6121,7 @@
       "pharmacies": [],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -6036,6 +6141,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Health Alliance"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761125",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761125"
         }
       ],
       "confidence": "medium",
@@ -6085,7 +6196,7 @@
       "generic": "C1 esterase inhibitor (human)",
       "manufacturer": "CSL Behring",
       "approval_date": null,
-      "indication": null,
+      "indication": "BERINERT is a plasma-derived concentrate of C1 Esterase Inhibitor (Human) indicated for the treatment of acute abdominal, facial, or laryngeal hereditary angioedema (HAE) attacks in adult and pediatric patients.",
       "dosage_forms": [],
       "ndcs": [
         "63833-825-02"
@@ -6120,7 +6231,7 @@
         "url": "https://berinert-review1.cslbehring.com/patients/support-resources"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -6649,7 +6760,7 @@
       "generic": "immune globulin intravenous (human), 10%",
       "manufacturer": "ADMA Biologics, Inc.",
       "approval_date": null,
-      "indication": null,
+      "indication": "BIVIGAM is an Immune Globulin Intravenous (Human), 10% Liquid, indicated for the treatment of adults and pediatric patients 2 years of age and older with primary humoral immunodeficiency (PI).",
       "dosage_forms": [],
       "ndcs": [
         "69800-6502-1",
@@ -6674,7 +6785,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -6708,19 +6819,21 @@
     {
       "id": "blenrep",
       "brand": "BLENREP",
-      "generic": "BLENREP",
+      "generic": "belantamab mafodotin-blmf",
       "manufacturer": "GlaxoSmithKline LLC",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2025-10-23",
+      "indication": "BLENREP is indicated in combination with bortezomib and dexamethasone for the treatment of adult patients with relapsed or refractory multiple myeloma who have received at least two prior lines of therapy, including a proteasome inhibitor and an immunomodulatory agent.",
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [
         "0173-0913-01"
       ],
       "distribution_type": "open",
       "pharmacies": [],
       "hub_program": null,
-      "rems": false,
-      "cold_chain": null,
+      "rems": true,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -6728,6 +6841,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Florida Blue"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761440",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761440"
         }
       ],
       "confidence": "medium",
@@ -7663,9 +7782,12 @@
       "brand": "Brukinsa",
       "generic": "zanubrutinib",
       "manufacturer": "BeOne",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2025-06-10",
+      "indication": "BRUKINSA is a kinase inhibitor indicated for the treatment of adult patients with: Mantle cell lymphoma (MCL) who have received at least one prior therapy.",
+      "dosage_forms": [
+        "capsule oral",
+        "tablet oral"
+      ],
       "ndcs": [
         "72579-011-02",
         "72579-122-01"
@@ -7703,7 +7825,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -7771,6 +7893,12 @@
           "type": "pbm",
           "date_checked": "2026-10-30",
           "note": "cross-reference: Biologics by McKesson"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218785",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA218785"
         }
       ],
       "confidence": "medium",
@@ -9075,9 +9203,11 @@
       "brand": "Cavhanza",
       "generic": "nilotinib (orally disintegrating tablets)",
       "manufacturer": "Cycle Pharmaceuticals",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2026-05-29",
+      "indication": "CAVHANZA is a kinase inhibitor indicated for the treatment of: Adult patients with newly diagnosed Philadelphia chromosome positive chronic myeloid leukemia (Ph+ CML) in chronic phase.",
+      "dosage_forms": [
+        "tablet, orally disintegrating oral"
+      ],
       "ndcs": [
         "70709-191-12",
         "70709-192-12"
@@ -9101,7 +9231,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -9133,6 +9263,12 @@
           "type": "pbm",
           "date_checked": "2026-10-30",
           "note": "cross-reference: Biologics by McKesson"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217379",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA217379"
         }
       ],
       "confidence": "medium",
@@ -9269,7 +9405,7 @@
       "generic": "protein C concentrate (human)",
       "manufacturer": "Takeda Pharmaceuticals America, Inc.",
       "approval_date": null,
-      "indication": null,
+      "indication": "CEPROTIN \u00ae , Protein C Concentrate (Human), is an anticoagulant indicated for neonates, pediatric and adult patients with severe congenital Protein C deficiency for the prevention and treatment of venous thrombosis and purpura fulminans.",
       "dosage_forms": [],
       "ndcs": [
         "0944-4177-05",
@@ -9287,7 +9423,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -9841,7 +9977,7 @@
       "generic": "C1 esterase inhibitor (human)",
       "manufacturer": "Takeda Pharmaceuticals U.S.A., Inc.",
       "approval_date": null,
-      "indication": null,
+      "indication": "CINRYZE is a C1 esterase inhibitor indicated for routine prophylaxis against angioedema attacks in adults, adolescents, and pediatric patients (6 years old and above) with Hereditary Angioedema (HAE).",
       "dosage_forms": [],
       "ndcs": [
         "42227-081-01",
@@ -9887,7 +10023,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -10413,7 +10549,7 @@
       "generic": "factor XIII concentrate (human)",
       "manufacturer": "CSL Behring GmbH",
       "approval_date": null,
-      "indication": null,
+      "indication": "CORIFACT is a Factor XIII Concentrate indicated for routine prophylactic treatment and peri-operative management of surgical bleeding in adult and pediatric patients with congenital FXIII deficiency.",
       "dosage_forms": [],
       "ndcs": [
         "63833-518-02"
@@ -10437,7 +10573,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -10544,9 +10680,11 @@
       "brand": "CORTROPHIN",
       "generic": "repository corticotropin injection (Purified Cortrophin Gel)",
       "manufacturer": "ANI Pharmaceuticals, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "1954-06-16",
+      "indication": "Purified Cortrophin Gel is indicated in the following disorders: 1.",
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [
         "62559-860-11",
         "62559-860-15",
@@ -10604,7 +10742,7 @@
         "url": "https://www.cortrophin.com"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -10624,6 +10762,12 @@
           "type": "other",
           "date_checked": "2026-10-31",
           "note": "verification: AllianceRx Walgreens Pharmacy"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=008975",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA008975"
         }
       ],
       "confidence": "medium",
@@ -10640,9 +10784,11 @@
       "brand": "Cortrophin Gel",
       "generic": "repository corticotropin injection",
       "manufacturer": "ANI Pharmaceuticals, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "1954-06-16",
+      "indication": "Purified Cortrophin Gel is indicated in the following disorders: 1.",
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [
         "62559-860-11",
         "62559-860-15",
@@ -10707,7 +10853,7 @@
         "url": "https://www.cortrophin.com"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -10733,6 +10879,12 @@
           "type": "other",
           "date_checked": "2026-10-31",
           "note": "verification: AllianceRx Walgreens Pharmacy"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=008975",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA008975"
         }
       ],
       "confidence": "medium",
@@ -11213,7 +11365,7 @@
       "generic": "immune globulin subcutaneous (human)-hipp 16.5%",
       "manufacturer": "Pfizer Laboratories Div Pfizer Inc",
       "approval_date": null,
-      "indication": null,
+      "indication": "CUTAQUIG (Immune Globulin Subcutaneous (Human) - hipp) is a 16.5% immune globulin solution for subcutaneous infusion (IGSC), indicated as replacement therapy for primary humoral immunodeficiency (PI) in adults and pediatric patients 2 years of age and older.",
       "dosage_forms": [],
       "ndcs": [
         "0069-1061-02",
@@ -11255,7 +11407,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -11310,7 +11462,7 @@
       "generic": "immune globulin subcutaneous (human) 20%",
       "manufacturer": "Takeda Pharmaceuticals America, Inc.",
       "approval_date": null,
-      "indication": null,
+      "indication": "CUVITRU is an Immune Globulin Subcutaneous (Human) (IGSC), 20% Solution indicated as replacement therapy for primary humoral immunodeficiency (PI) in adult and pediatric patients two years of age and older.",
       "dosage_forms": [],
       "ndcs": [
         "0944-2850-01",
@@ -11401,7 +11553,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -11907,9 +12059,11 @@
       "brand": "Cystaran",
       "generic": "cysteamine ophthalmic solution",
       "manufacturer": "Leadiant Biosciences, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2012-10-02",
+      "indication": "CYSTARAN \u00ae is a cystine-depleting agent indicated for the treatment of corneal cystine crystal accumulation in patients with cystinosis.",
+      "dosage_forms": [
+        "solution/drops ophthalmic"
+      ],
       "ndcs": [
         "54482-020-02",
         "54482-035-02"
@@ -11937,7 +12091,7 @@
         "url": null
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -11981,6 +12135,12 @@
           "type": "other",
           "date_checked": "2026-10-31",
           "note": "verification: Walgreens Specialty Pharmacy (exclusive)"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=200740",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA200740"
         }
       ],
       "confidence": "medium",
@@ -12246,9 +12406,11 @@
       "brand": "Darzalex",
       "generic": "daratumumab (Darzalex Faspro: daratumumab and hyaluronidase-fihj)",
       "manufacturer": "Johnson & Johnson",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2020-05-01",
+      "indication": "DARZALEX FASPRO is a combination of daratumumab, a CD38-directed cytolytic antibody, and hyaluronidase, an endoglycosidase, indicated for the treatment of adult patients with: multiple myeloma in combination with bortezomib, lenalidomide, and dexamethasone for induction and consolidation in newly diagnosed patients who are eligible for autologous stem cell transplant multiple myeloma in combinatio",
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [
         "57894-503-01",
         "57894-505-05",
@@ -12279,8 +12441,8 @@
         }
       ],
       "hub_program": null,
-      "rems": false,
-      "cold_chain": null,
+      "rems": true,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -12312,6 +12474,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Health Alliance"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761145",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761145"
         }
       ],
       "confidence": "medium",
@@ -12436,9 +12604,11 @@
       "brand": "Dawnzera",
       "generic": "donidalorsen",
       "manufacturer": "Ionis Pharmaceuticals",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2025-08-21",
+      "indication": "DAWNZERA\u2122 is indicated for prophylaxis to prevent attacks of hereditary angioedema (HAE) in adult and pediatric patients 12 years of age and older.",
+      "dosage_forms": [
+        "solution subcutaneous"
+      ],
       "ndcs": [
         "71860-103-01"
       ],
@@ -12486,6 +12656,12 @@
           "type": "press_release",
           "date_checked": "2026-10-31",
           "note": "verification: Orsini Specialty Pharmacy (exclusive)"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219407",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA219407"
         }
       ],
       "confidence": "medium",
@@ -12911,10 +13087,12 @@
       "id": "depen-titratabs",
       "brand": "DEPEN TITRATABS",
       "generic": "penicillamine",
-      "manufacturer": "unknown",
-      "approval_date": null,
+      "manufacturer": "Invagen Pharms",
+      "approval_date": "2021-08-19",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "capsule oral"
+      ],
       "ndcs": [],
       "distribution_type": "unknown",
       "pharmacies": [],
@@ -12928,6 +13106,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Prime Therapeutics"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213293",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA ANDA213293"
         }
       ],
       "confidence": "low",
@@ -13828,9 +14012,11 @@
       "brand": "EBGLYSS",
       "generic": "lebrikizumab-lbkz",
       "manufacturer": "Eli Lilly and Company",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2024-09-13",
+      "indication": "EBGLYSS is indicated for the treatment of moderate-to-severe atopic dermatitis in adults and pediatric patients 12 years of age and older who weigh at least 40 kg whose disease is not adequately controlled with topical prescription therapies or when those therapies are not advisable.",
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [
         "0002-7772-11",
         "0002-7772-62",
@@ -13853,7 +14039,7 @@
         "url": "https://enrollment.ebglyss.lilly.com"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -13867,6 +14053,12 @@
           "type": "pharmacy",
           "date_checked": "2026-10-29",
           "note": "CVS Specialty"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761306",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761306"
         }
       ],
       "confidence": "high",
@@ -14604,7 +14796,7 @@
       "generic": "Antihemophilic Factor (Recombinant), Fc Fusion Protein",
       "manufacturer": "Bioverativ Therapeutics Inc.",
       "approval_date": null,
-      "indication": null,
+      "indication": "ELOCTATE, Antihemophilic Factor (Recombinant), Fc Fusion Protein, is a recombinant DNA derived, antihemophilic factor indicated in adults and children with Hemophilia A (congenital Factor VIII deficiency) for: On-demand treatment and control of bleeding episodes, Perioperative management of bleeding, Routine prophylaxis to reduce the frequency of bleeding episodes.",
       "dosage_forms": [],
       "ndcs": [
         "71104-801-01",
@@ -14641,7 +14833,7 @@
         "url": "https://pro.campus.sanofi/us/products/hemassist"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -14836,7 +15028,7 @@
       "generic": "deflazacort",
       "manufacturer": "PTC Therapeutics, Inc.",
       "approval_date": "2025-03-18",
-      "indication": null,
+      "indication": "EMFLAZA is indicated for the treatment of Duchenne muscular dystrophy (DMD) in patients 2 years of age and older.",
       "dosage_forms": [
         "tablet oral"
       ],
@@ -14884,7 +15076,7 @@
         "url": null
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -15582,9 +15774,11 @@
       "brand": "Enspryng",
       "generic": "satralizumab",
       "manufacturer": "Genentech, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2020-08-14",
+      "indication": "ENSPRYNG is an interleukin-6 (IL-6) receptor antagonist indicated for: the treatment of neuromyelitis optica spectrum disorder (NMOSD) in adult patients who are anti-aquaporin-4 (AQP4) antibody positive.",
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [
         "50242-005-01",
         "50242-005-86",
@@ -15633,7 +15827,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -15677,6 +15871,12 @@
           "type": "other",
           "date_checked": "2026-10-31",
           "note": "verification: Amber Specialty Pharmacy"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761149",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761149"
         }
       ],
       "confidence": "medium",
@@ -15693,9 +15893,12 @@
       "brand": "ENTYVIO IV",
       "generic": "vedolizumab",
       "manufacturer": "Takeda",
-      "approval_date": null,
+      "approval_date": "2023-09-27",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "injectable injection",
+        "injectable intravenous"
+      ],
       "ndcs": [],
       "distribution_type": "open",
       "pharmacies": [],
@@ -15713,6 +15916,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Florida Blue"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761133",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761133"
         }
       ],
       "confidence": "high",
@@ -15729,9 +15938,12 @@
       "brand": "Entyvio Sc",
       "generic": "vedolizumab",
       "manufacturer": "Takeda",
-      "approval_date": null,
+      "approval_date": "2023-09-27",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "injectable injection",
+        "injectable intravenous"
+      ],
       "ndcs": [],
       "distribution_type": "limited_network",
       "pharmacies": [
@@ -15792,6 +16004,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Express Scripts (TRICARE Pharmacy Program)"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761133",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761133"
         }
       ],
       "confidence": "high",
@@ -15860,9 +16078,12 @@
       "brand": "ENYVIO PEN SC",
       "generic": "vedolizumab",
       "manufacturer": "Takeda",
-      "approval_date": null,
+      "approval_date": "2023-09-27",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "injectable injection",
+        "injectable intravenous"
+      ],
       "ndcs": [],
       "distribution_type": "unknown",
       "pharmacies": [],
@@ -15880,6 +16101,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Florida Blue"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761133",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761133"
         }
       ],
       "confidence": "high",
@@ -15922,6 +16149,12 @@
           "type": "other",
           "date_checked": "2026-10-29",
           "note": "Enzeevu expected to launch Q4 2026; provider-administered ophthalmology channel."
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761382",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761382"
         }
       ],
       "confidence": "low",
@@ -17151,9 +17384,11 @@
       "brand": "EVOMELA",
       "generic": "melphalan hydrochloride for injection",
       "manufacturer": "Acrotech Biopharma Inc",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2016-03-10",
+      "indication": "Evomela is an alkylating drug indicated for use as a high-dose conditioning treatment prior to hematopoietic progenitor (stem) cell transplantation in patients with multiple myeloma.",
+      "dosage_forms": [
+        "powder intravenous"
+      ],
       "ndcs": [
         "72893-001-01"
       ],
@@ -17161,7 +17396,7 @@
       "pharmacies": [],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -17181,6 +17416,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Health Alliance"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=207155",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA207155"
         }
       ],
       "confidence": "medium",
@@ -17243,9 +17484,11 @@
       "brand": "Evrysdi",
       "generic": "risdiplam",
       "manufacturer": "Genentech, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2025-02-11",
+      "indication": "EVRYSDI is indicated for the treatment of spinal muscular atrophy (SMA) in pediatric and adult patients.",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "50242-175-07",
         "50242-202-01"
@@ -17262,7 +17505,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -17300,6 +17543,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Prime Therapeutics"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219285",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA219285"
         }
       ],
       "confidence": "medium",
@@ -18546,9 +18795,11 @@
       "brand": "Fintepla",
       "generic": "fenfluramine oral solution",
       "manufacturer": "UCB, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2020-06-25",
+      "indication": "FINTEPLA is indicated for the treatment of seizures associated with Dravet syndrome (DS) and Lennox-Gastaut syndrome (LGS) in patients 2 years of age and older.",
+      "dosage_forms": [
+        "solution oral"
+      ],
       "ndcs": [
         "43376-322-30",
         "43376-322-36"
@@ -18565,7 +18816,7 @@
       ],
       "hub_program": null,
       "rems": true,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -18597,6 +18848,12 @@
           "type": "pbm",
           "date_checked": "2026-10-31",
           "note": "verification: AnovoRx"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212102",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA212102"
         }
       ],
       "confidence": "medium",
@@ -19078,9 +19335,11 @@
       "brand": "Fotivda",
       "generic": "tivozanib",
       "manufacturer": "Aveo Oncology",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2021-03-10",
+      "indication": "FOTIVDA is indicated for the treatment of adult patients with relapsed or refractory advanced renal cell carcinoma (RCC) following two or more prior systemic therapies.",
+      "dosage_forms": [
+        "capsule oral"
+      ],
       "ndcs": [
         "45629-089-02",
         "45629-134-02"
@@ -19104,7 +19363,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -19160,6 +19419,12 @@
           "type": "pbm",
           "date_checked": "2026-10-30",
           "note": "cross-reference: Biologics by McKesson"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212904",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA212904"
         }
       ],
       "confidence": "medium",
@@ -19377,9 +19642,11 @@
       "brand": "Fyarro",
       "generic": "sirolimus protein-bound particles for injectable suspension (albumin-bound)",
       "manufacturer": "Aadi Bioscience",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2021-11-22",
+      "indication": "FYARRO \u00ae is indicated for the treatment of adult patients with locally advanced unresectable or metastatic malignant perivascular epithelioid cell tumor (PEComa).",
+      "dosage_forms": [
+        "powder intravenous"
+      ],
       "ndcs": [
         "80803-153-50"
       ],
@@ -19391,7 +19658,7 @@
         "url": null
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -19423,6 +19690,12 @@
           "type": "press_release",
           "date_checked": "2026-10-31",
           "note": "verification: Biologics by McKesson"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213312",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA213312"
         }
       ],
       "confidence": "medium",
@@ -19487,9 +19760,11 @@
       "brand": "fyremadel",
       "generic": "fyremadel (ganirelix acetate)",
       "manufacturer": "Ferring Pharmaceuticals Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2018-11-30",
+      "indication": "Ganirelix acetate injection is indicated for the inhibition of premature LH surges in women undergoing controlled ovarian hyperstimulation.",
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [
         "55566-1010-1"
       ],
@@ -19505,7 +19780,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -19519,6 +19794,12 @@
           "type": "pharmacy",
           "date_checked": "2026-10-29",
           "note": "CVS Specialty"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=204246",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA ANDA204246"
         }
       ],
       "confidence": "medium",
@@ -20057,9 +20338,11 @@
       "brand": "Gazyva",
       "generic": "obinutuzumab",
       "manufacturer": "Genentech",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2013-11-01",
+      "indication": "GAZYVA is a CD20-directed cytolytic antibody indicated: in combination with chlorambucil, for the treatment of patients with previously untreated chronic lymphocytic leukemia (CLL).",
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [
         "50242-070-01"
       ],
@@ -20096,7 +20379,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -20140,6 +20423,12 @@
           "type": "other",
           "date_checked": "2026-10-30",
           "note": "cross-reference: Biologics by McKesson"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125486",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA125486"
         }
       ],
       "confidence": "medium",
@@ -20156,9 +20445,11 @@
       "brand": "GEODON",
       "generic": "ziprasidone (oral; Geodon for injection IM)",
       "manufacturer": "ROERIG",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2002-06-21",
+      "indication": "GEODON is indicated for the treatment of schizophrenia, as monotherapy for the acute treatment of bipolar manic or mixed episodes, and as an adjunct to lithium or valproate for the maintenance treatment of bipolar disorder.",
+      "dosage_forms": [
+        "powder intramuscular"
+      ],
       "ndcs": [
         "0049-0352-60",
         "0049-0354-60",
@@ -20180,7 +20471,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -20194,6 +20485,12 @@
           "type": "pbm",
           "date_checked": "2026-10-31",
           "note": "verification: Genoa Healthcare"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020919",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA020919"
         }
       ],
       "confidence": "medium",
@@ -20346,7 +20643,7 @@
       "generic": "alpha1-proteinase inhibitor (human)",
       "manufacturer": "Takeda Pharmaceuticals America, Inc.",
       "approval_date": null,
-      "indication": null,
+      "indication": "GLASSIA is an Alpha 1 -Proteinase Inhibitor (Human), indicated for chronic augmentation and maintenance therapy in individuals with clinically evident emphysema due to severe hereditary deficiency of Alpha 1 -PI, also known as alpha 1 -antitrypsin (AAT) deficiency.",
       "dosage_forms": [],
       "ndcs": [
         "0944-2884-01",
@@ -20372,7 +20669,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -20492,9 +20789,11 @@
       "brand": "Gocovri",
       "generic": "amantadine extended-release capsules",
       "manufacturer": "Supernus Pharmaceuticals, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2017-08-24",
+      "indication": "GOCOVRI \u00ae is indicated: For the treatment of dyskinesia in patients with Parkinson's disease receiving levodopa-based therapy, with or without concomitant dopaminergic medications As adjunctive treatment to levodopa/carbidopa in patients with Parkinson's disease experiencing \"off\" episodes GOCOVRI \u00ae is indicated: For the treatment of dyskinesia in patients with Parkinson's disease receiving levodo",
+      "dosage_forms": [
+        "capsule, extended release oral"
+      ],
       "ndcs": [
         "17772-085-21",
         "17772-085-60",
@@ -20519,7 +20818,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -20545,6 +20844,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Prime Therapeutics"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208944",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA208944"
         }
       ],
       "confidence": "medium",
@@ -20760,7 +21065,7 @@
       "generic": "C1 esterase inhibitor subcutaneous (human)",
       "manufacturer": "CSL Behring",
       "approval_date": null,
-      "indication": null,
+      "indication": "HAEGARDA is a plasma-derived concentrate of C1 Esterase Inhibitor (Human) (C1-INH) indicated for routine prophylaxis to prevent Hereditary Angioedema (HAE) attacks in patients 6 years of age and older.",
       "dosage_forms": [],
       "ndcs": [
         "63833-828-02",
@@ -20824,7 +21129,7 @@
         "url": "https://www.haegarda.com"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -20884,9 +21189,11 @@
       "brand": "HALDOL DECANOATE 100 OR 50",
       "generic": "haloperidol decanoate",
       "manufacturer": "Janssen",
-      "approval_date": null,
+      "approval_date": "2018-07-03",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [],
       "distribution_type": "limited_network",
       "pharmacies": [
@@ -20914,6 +21221,12 @@
           "type": "pbm",
           "date_checked": "2026-10-31",
           "note": "verification: Genoa Healthcare"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209101",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA ANDA209101"
         }
       ],
       "confidence": "medium",
@@ -21816,9 +22129,11 @@
       "brand": "Hetlioz Suspension",
       "generic": "tasimelteon",
       "manufacturer": "Vanda Pharmaceuticals Inc.",
-      "approval_date": null,
+      "approval_date": "2020-12-01",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "suspension oral"
+      ],
       "ndcs": [],
       "distribution_type": "limited_network",
       "pharmacies": [
@@ -21884,6 +22199,12 @@
           "type": "other",
           "date_checked": "2026-10-31",
           "note": "verification: Accredo"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214517",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA214517"
         }
       ],
       "confidence": "high",
@@ -21917,7 +22238,7 @@
         "url": "https://www.togetherwithgsk.com/hibsago/hibsago/"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -21943,6 +22264,12 @@
           "type": "other",
           "date_checked": "2026-10-29",
           "note": "Notes specialty pharmacy teams will need to add companion diagnostic step to PA/referral workflows; trial dose 300 mg weekly x 24 weeks. No pharmacy network named."
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221276",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA221276"
         }
       ],
       "confidence": "low",
@@ -21960,7 +22287,7 @@
       "generic": "immune globulin subcutaneous (human) 20% liquid",
       "manufacturer": "CSL Behring AG",
       "approval_date": null,
-      "indication": null,
+      "indication": "HIZENTRA is an Immune Globulin Subcutaneous (Human) (IGSC), 20% Liquid indicated for the treatment of the following conditions: HIZENTRA is an Immune Globulin Subcutaneous (Human) (IGSC), 20% Liquid indicated for the treatment of: Primary immunodeficiency (PI) in adults and pediatric patients 2 years of age and older.",
       "dosage_forms": [],
       "ndcs": [
         "44206-451-01",
@@ -21995,7 +22322,7 @@
         "url": "https://www.hizentra.com/hizentra-connect-enrollment/"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -22453,7 +22780,7 @@
       "generic": "immune globulin infusion 10% (human) with recombinant human hyaluronidase",
       "manufacturer": "Takeda Pharmaceuticals America, Inc.",
       "approval_date": null,
-      "indication": null,
+      "indication": "HYQVIA is an Immune Globulin Infusion (Human), 10% with a Recombinant Human Hyaluronidase (rHuPH20) indicated for the treatment of Primary Immunodeficiency (PI) in adults and pediatric patients two years of age and older.",
       "dosage_forms": [],
       "ndcs": [
         "0944-2510-02",
@@ -22758,7 +23085,7 @@
         "url": "https://www.takedapatientsupport.com/s/"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -22806,9 +23133,11 @@
       "brand": "Hyrnuo",
       "generic": "sevabertinib",
       "manufacturer": "Bayer",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2025-11-19",
+      "indication": "HYRNUO is indicated for the treatment of adult patients with locally advanced or metastatic non-squamous non-small cell lung cancer (NSCLC) whose tumors have HER2 ( ERBB2 ) tyrosine kinase domain (TKD) activating mutations, as detected by an FDA-authorized test [see Dosage and Administration (2.1) ] .",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "50419-397-01"
       ],
@@ -22824,7 +23153,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -22868,6 +23197,12 @@
           "type": "pbm",
           "date_checked": "2026-10-30",
           "note": "cross-reference: Onco360"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219972",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA219972"
         }
       ],
       "confidence": "medium",
@@ -23043,9 +23378,11 @@
       "brand": "Ibtrozi",
       "generic": "taletrectinib",
       "manufacturer": "Nuvation Bio",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2025-06-11",
+      "indication": "IBTROZI \u00ae (taletrectinib) is indicated for the treatment of adult patients with locally advanced or metastatic ROS1 -positive non-small cell lung cancer (NSCLC) [see Dosage and Administration ( 2.1 )] .",
+      "dosage_forms": [
+        "capsule oral"
+      ],
       "ndcs": [
         "84651-200-90",
         "84651-200-93"
@@ -23069,7 +23406,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -23125,6 +23462,12 @@
           "type": "pbm",
           "date_checked": "2026-10-30",
           "note": "cross-reference: Biologics by McKesson"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219713",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA219713"
         }
       ],
       "confidence": "medium",
@@ -23944,9 +24287,11 @@
       "brand": "IMDELLTRA",
       "generic": "tarlatamab-dlle",
       "manufacturer": "Amgen, Inc",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2024-05-16",
+      "indication": "IMDELLTRA is indicated for the treatment of adult patients with extensive stage small cell lung cancer (ES-SCLC) with disease progression on or after platinum-based chemotherapy.",
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [
         "55513-059-01",
         "55513-077-01"
@@ -23959,7 +24304,7 @@
         "url": "https://www.amgensupportplus.com/hcp/imdelltra"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -23979,6 +24324,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Health Alliance"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761344",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761344"
         }
       ],
       "confidence": "high",
@@ -24212,7 +24563,7 @@
       "generic": "imatinib",
       "manufacturer": "Shorla Pharma",
       "approval_date": "2020-07-23",
-      "indication": null,
+      "indication": "IMKELDI is a kinase inhibitor indicated for the treatment of: Newly diagnosed adult and pediatric patients with Philadelphia chromosome positive chronic myeloid leukemia (Ph+ CML) in chronic phase.",
       "dosage_forms": [
         "tablet oral"
       ],
@@ -24245,7 +24596,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -24364,9 +24715,11 @@
       "brand": "IMPAVIDO",
       "generic": "miltefosine",
       "manufacturer": "Profounda, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2014-03-19",
+      "indication": "IMPAVIDO (miltefosine) capsules are indicated in adults and pediatric patients 12 years of age and older weighing greater than or equal to 30 kg (66 lbs) for the treatment of: \u2022 Visceral leishmaniasis caused by Leishmania donovani [see Clinical Trials (14.1)].",
+      "dosage_forms": [
+        "capsule oral"
+      ],
       "ndcs": [
         "69051-300-01",
         "71863-135-28"
@@ -24387,7 +24740,7 @@
         "url": null
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -24401,6 +24754,12 @@
           "type": "press_release",
           "date_checked": "2026-10-31",
           "note": "verification: AnovoRx"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=204684",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA204684"
         }
       ],
       "confidence": "low",
@@ -24761,9 +25120,11 @@
       "brand": "Ingrezza Sprinkle Caps",
       "generic": "valbenazine",
       "manufacturer": "Neurocrine Biosciences",
-      "approval_date": null,
+      "approval_date": "2017-04-11",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "capsule oral"
+      ],
       "ndcs": [],
       "distribution_type": "limited_network",
       "pharmacies": [
@@ -24836,6 +25197,12 @@
           "type": "manufacturer",
           "date_checked": "2026-10-31",
           "note": "verification: CVS Specialty"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209241",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA209241"
         }
       ],
       "confidence": "high",
@@ -24852,9 +25219,11 @@
       "brand": "Inluriyo",
       "generic": "imlunestrant",
       "manufacturer": "Eli Lilly",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2025-09-25",
+      "indication": "INLURIYO is indicated: as monotherapy, for the treatment of adults with estrogen receptor (ER)-positive, human epidermal growth factor receptor 2 (HER2)-negative, estrogen receptor-1 (ESR1 )-mutated advanced or metastatic breast cancer, as detected by an FDA-authorized test, with disease progression following at least one line of endocrine therapy [see Dosage and Administration ( 2.1 )] .",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "0002-1717-28",
         "0002-1717-56",
@@ -24879,7 +25248,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -24929,6 +25298,12 @@
           "type": "other",
           "date_checked": "2026-10-30",
           "note": "cross-reference: Biologics by McKesson"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218881",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA218881"
         }
       ],
       "confidence": "medium",
@@ -25845,7 +26220,7 @@
       "generic": "romidepsin",
       "manufacturer": "Amneal",
       "approval_date": "2026-06-02",
-      "indication": null,
+      "indication": "ISTODAX is indicated for the treatment of cutaneous T-cell lymphoma (CTCL) in adult patients who have received at least one prior systemic therapy.",
       "dosage_forms": [
         "solution intravenous"
       ],
@@ -25860,7 +26235,7 @@
         "url": null
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -25902,9 +26277,11 @@
       "brand": "Istodax OVR",
       "generic": "romidepsin",
       "manufacturer": "Celgene Corporation (Bristol Myers Squibb)",
-      "approval_date": null,
+      "approval_date": "2026-06-02",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "solution intravenous"
+      ],
       "ndcs": [],
       "distribution_type": "open",
       "pharmacies": [],
@@ -25918,6 +26295,12 @@
           "type": "pharmacy",
           "date_checked": "2026-10-29",
           "note": "Optum Specialty"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219099",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA ANDA219099"
         }
       ],
       "confidence": "medium",
@@ -26360,9 +26743,11 @@
       "brand": "IZERVAY",
       "generic": "avacincaptad pegol",
       "manufacturer": "Astellas Pharma US, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2023-08-04",
+      "indication": "IZERVAY \u00ae is indicated for the treatment of geographic atrophy (GA) secondary to age-related macular degeneration (AMD).",
+      "dosage_forms": [
+        "solution intravitreal"
+      ],
       "ndcs": [
         "82829-002-01",
         "82829-002-99"
@@ -26371,7 +26756,7 @@
       "pharmacies": [],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -26385,6 +26770,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Health Alliance"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217225",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA217225"
         }
       ],
       "confidence": "high",
@@ -26900,9 +27291,11 @@
       "brand": "Jaypirca",
       "generic": "pirtobrutinib",
       "manufacturer": "Eli Lilly",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2023-01-27",
+      "indication": "JAYPIRCA \u00ae is a kinase inhibitor indicated for the treatment of: Adult patients with relapsed or refractory mantle cell lymphoma (MCL) after at least two lines of systemic therapy, including a BTK inhibitor.",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "0002-6902-30",
         "0002-7026-60",
@@ -26927,7 +27320,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -26983,6 +27376,12 @@
           "type": "pbm",
           "date_checked": "2026-10-30",
           "note": "cross-reference: Onco360"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216059",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA216059"
         }
       ],
       "confidence": "medium",
@@ -27182,9 +27581,11 @@
       "brand": "Joenja",
       "generic": "leniolisib",
       "manufacturer": "Pharming Healthcare Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2023-03-24",
+      "indication": "JOENJA is indicated for the treatment of activated phosphoinositide 3-kinase delta (PI3K\u03b4) syndrome (APDS) in adult and pediatric patients 4 years of age and older who weigh 27 kg or greater.",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "71274-140-60",
         "71274-150-60",
@@ -27206,7 +27607,7 @@
         "url": "https://joenja.com/apds-assist"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -27250,6 +27651,12 @@
           "type": "other",
           "date_checked": "2026-10-31",
           "note": "verification: PANTHERx Rare"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217759",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA217759"
         }
       ],
       "confidence": "high",
@@ -27413,9 +27820,11 @@
       "brand": "Jylamvo",
       "generic": "methotrexate (oral solution)",
       "manufacturer": "Shorla Pharma",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2022-11-29",
+      "indication": "JYLAMVO is a folate analog metabolic inhibitor indicated for the: Treatment of adults and pediatric patients with acute lymphoblastic leukemia (ALL) as part of a combination chemotherapy maintenance regimen ( 1.1 ) Treatment of adults with mycosis fungoides ( 1.1 ) Treatment of adults with relapsed or refractory non-Hodgkin lymphoma as part of a metronomic combination regimen ( 1.1 ) Treatment of",
+      "dosage_forms": [
+        "solution oral"
+      ],
       "ndcs": [
         "81927-204-01"
       ],
@@ -27431,7 +27840,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -27445,6 +27854,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Onco360 (BrightSpring)"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212479",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA212479"
         }
       ],
       "confidence": "medium",
@@ -27461,9 +27876,11 @@
       "brand": "Jynarque",
       "generic": "tolvaptan",
       "manufacturer": "Otsuka America Pharmaceutical, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2018-04-23",
+      "indication": "JYNARQUE is indicated to slow kidney function decline in adults at risk of rapidly progressing autosomal dominant polycystic kidney disease (ADPKD).",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "59148-079-28",
         "59148-080-28",
@@ -27510,7 +27927,7 @@
         "url": "https://PatientExperienceProgram.com"
       },
       "rems": true,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -27554,6 +27971,12 @@
           "type": "other",
           "date_checked": "2026-10-31",
           "note": "verification: AllianceRx Walgreens Pharmacy"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=204441",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA204441"
         }
       ],
       "confidence": "medium",
@@ -27893,10 +28316,14 @@
       "brand": "Kanuma",
       "generic": "sebelipase alfa",
       "manufacturer": "Alexion Pharmaceuticals, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
-      "ndcs": [],
+      "approval_date": "2015-12-08",
+      "indication": "KANUMA \u00ae is indicated for the treatment of patients with a diagnosis of Lysosomal Acid Lipase (LAL) deficiency.",
+      "dosage_forms": [
+        "injectable injection"
+      ],
+      "ndcs": [
+        "25682-007-01"
+      ],
       "distribution_type": "limited_network",
       "pharmacies": [
         {
@@ -27923,7 +28350,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -27955,6 +28382,12 @@
           "type": "other",
           "date_checked": "2026-10-31",
           "note": "verification: Orsini Specialty Pharmacy"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125561",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA125561"
         }
       ],
       "confidence": "high",
@@ -29167,9 +29600,11 @@
       "brand": "Krazati",
       "generic": "adagrasib",
       "manufacturer": "BMS",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2022-12-12",
+      "indication": "KRAZATI, as a single-agent, is indicated for the treatment of adult patients with KRAS G12C-mutated locally advanced or metastatic non-small cell lung cancer (NSCLC), as determined by an FDA-approved test [see Dosage and Administration (2.1) ] , who have received at least one prior systemic therapy.",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "80739-812-12",
         "80739-812-18"
@@ -29193,7 +29628,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -29267,6 +29702,12 @@
           "type": "other",
           "date_checked": "2026-10-30",
           "note": "cross-reference: Biologics by McKesson"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216340",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA216340"
         }
       ],
       "confidence": "medium",
@@ -29454,9 +29895,11 @@
       "brand": "Kygevvi",
       "generic": "doxecitine and doxribtimine",
       "manufacturer": "UCB",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2025-11-03",
+      "indication": "KYGEVVI is indicated for the treatment of thymidine kinase 2 deficiency (TK2d) in adults and pediatric patients with an age of symptom onset on or before 12 years.",
+      "dosage_forms": [
+        "for solution oral"
+      ],
       "ndcs": [
         "50474-350-30"
       ],
@@ -29472,7 +29915,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -29504,6 +29947,12 @@
           "type": "press_release",
           "date_checked": "2026-10-31",
           "note": "verification: PANTHERx Rare (exclusive)"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219792",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA219792"
         }
       ],
       "confidence": "medium",
@@ -30207,9 +30656,11 @@
       "brand": "Lenvima",
       "generic": "lenvatinib",
       "manufacturer": "Eisai",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2015-02-13",
+      "indication": "LENVIMA is a kinase inhibitor that is indicated: Differentiated Thyroid Cancer For the treatment of adult patients with locally recurrent or metastatic, progressive, radioactive iodine-refractory differentiated thyroid cancer (DTC).",
+      "dosage_forms": [
+        "capsule oral"
+      ],
       "ndcs": [
         "62856-704-30",
         "62856-708-30",
@@ -30316,7 +30767,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -30372,6 +30823,12 @@
           "type": "press_release",
           "date_checked": "2026-10-30",
           "note": "cross-reference: Amber Specialty Pharmacy"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=206947",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA206947"
         }
       ],
       "confidence": "medium",
@@ -31974,7 +32431,7 @@
       "generic": "sodium oxybate",
       "manufacturer": "Ascent Pharms Inc",
       "approval_date": "2025-11-05",
-      "indication": null,
+      "indication": "LUMRYZ is indicated for the treatment of cataplexy or excessive daytime sleepiness (EDS) in patients 7 years of age and older with narcolepsy.",
       "dosage_forms": [
         "solution oral"
       ],
@@ -32026,7 +32483,7 @@
         "url": "ryzupsupport.com"
       },
       "rems": true,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": true,
       "sources": [
         {
@@ -32918,9 +33375,11 @@
       "brand": "Matulane",
       "generic": "procarbazine hydrochloride",
       "manufacturer": "Leadiant Biosciences, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "1969-07-22",
+      "indication": "MATULANE is indicated for use in combination with other anticancer drugs for the treatment of Stage III or Stage IV Hodgkin Lymphoma.",
+      "dosage_forms": [
+        "capsule oral"
+      ],
       "ndcs": [
         "54482-054-01"
       ],
@@ -32947,7 +33406,7 @@
         "url": null
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -32991,6 +33450,12 @@
           "type": "press_release",
           "date_checked": "2026-10-31",
           "note": "verification: Walgreens Specialty Pharmacy (exclusive)"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=016785",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA016785"
         }
       ],
       "confidence": "high",
@@ -36013,9 +36478,11 @@
       "brand": "Nityr",
       "generic": "nitisinone",
       "manufacturer": "Cycle Pharmaceuticals Ltd.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2017-07-26",
+      "indication": "NITYR \u00ae is indicated for the treatment of adult and pediatric patients with hereditary tyrosinemia type 1 (HT-1) in combination with dietary restriction of tyrosine and phenylalanine.",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "70709-000-60",
         "70709-002-60",
@@ -36044,7 +36511,7 @@
         "url": "https://cyclepharma.com/cycle-vita/"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -36094,6 +36561,12 @@
           "type": "press_release",
           "date_checked": "2026-10-31",
           "note": "verification: Optum Specialty Pharmacy (exclusive)"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209449",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA209449"
         }
       ],
       "confidence": "high",
@@ -36310,7 +36783,7 @@
       "generic": "coagulation factor VIIa (recombinant), eptacog alfa",
       "manufacturer": "Novo Nordisk",
       "approval_date": null,
-      "indication": null,
+      "indication": "NOVOSEVEN RT, Coagulation Factor VIIa (Recombinant), is indicated for: \u2022 Treatment of bleeding episodes and peri-operative management in adults and children with hemophilia A or B with inhibitors, congenital Factor VII (FVII) deficiency, and Glanzmann\u2019s thrombasthenia with refractoriness to platelet transfusions, with or without antibodies to platelets.",
       "dosage_forms": [],
       "ndcs": [
         "0169-7010-01",
@@ -36345,7 +36818,7 @@
         "url": null
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -36452,9 +36925,11 @@
       "brand": "Nubeqa",
       "generic": "darolutamide",
       "manufacturer": "Bayer",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2019-07-30",
+      "indication": "NUBEQA is an androgen receptor inhibitor indicated for the treatment of adult patients with: non-metastatic castration-resistant prostate cancer (nmCRPC).",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "50419-395-01",
         "50419-395-72"
@@ -36492,7 +36967,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -36542,6 +37017,12 @@
           "type": "other",
           "date_checked": "2026-10-30",
           "note": "cross-reference: Biologics by McKesson"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212099",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA212099"
         }
       ],
       "confidence": "medium",
@@ -36558,9 +37039,11 @@
       "brand": "Nucala",
       "generic": "mepolizumab",
       "manufacturer": "GlaxoSmithKline LLC",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2019-06-06",
+      "indication": "NUCALA is an interleukin-5 (IL-5) antagonist monoclonal antibody (IgG1 kappa) indicated for: \u2022 Add-on maintenance treatment of adult and pediatric patients aged 6 years and older with severe asthma and with an eosinophilic phenotype.",
+      "dosage_forms": [
+        "injectable subcutaneous"
+      ],
       "ndcs": [
         "0173-0881-01",
         "0173-0881-61",
@@ -36593,7 +37076,7 @@
         "url": null
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -36619,6 +37102,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Health Alliance"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761122",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761122"
         }
       ],
       "confidence": "high",
@@ -37041,7 +37530,7 @@
       "generic": "antihemophilic factor (recombinant), porcine sequence (susoctocog alfa)",
       "manufacturer": "Takeda Pharmaceuticals America, Inc.",
       "approval_date": null,
-      "indication": null,
+      "indication": "OBIZUR \u00ae , Antihemophilic Factor (Recombinant), Porcine Sequence, is a recombinant DNA derived, antihemophilic factor indicated for the on-demand treatment and control of bleeding episodes in adults with acquired hemophilia A.",
       "dosage_forms": [],
       "ndcs": [
         "0944-5001-01"
@@ -37050,7 +37539,7 @@
       "pharmacies": [],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -37236,9 +37725,11 @@
       "brand": "OCREVUS ZUNOVO",
       "generic": "ocrelizumab and hyaluronidase-ocsq",
       "manufacturer": "Genentech, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2024-09-13",
+      "indication": "OCREVUS ZUNOVO is indicated for the treatment of: Relapsing forms of multiple sclerosis (MS), to include clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease, in adults Primary progressive MS, in adults OCREVUS ZUNOVO is a CD20-directed cytolytic antibody indicated for the treatment of: Relapsing forms of multiple sclerosis (MS), to include clinically",
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [
         "50242-554-01",
         "50242-554-86"
@@ -37251,7 +37742,7 @@
         "url": "http://www.Genentech-Access.com"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -37271,6 +37762,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Health Alliance"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761371",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761371"
         }
       ],
       "confidence": "high",
@@ -37606,9 +38103,11 @@
       "brand": "Ohtuvayre",
       "generic": "ensifentrine",
       "manufacturer": "MERCK SHARP & DOHME LLC",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2024-06-26",
+      "indication": "OHTUVAYRE is indicated for the maintenance treatment of chronic obstructive pulmonary disease (COPD) in adult patients.",
+      "dosage_forms": [
+        "suspension inhalation"
+      ],
       "ndcs": [
         "83034-003-60",
         "83034-003-65"
@@ -37657,7 +38156,7 @@
         "url": "ohtuvayrehcp.com/access-patient-support/"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -37683,6 +38182,12 @@
           "type": "manufacturer",
           "date_checked": "2026-10-31",
           "note": "verification: Phyz Healthcare Solutions"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=217389",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA217389"
         }
       ],
       "confidence": "high",
@@ -38109,9 +38614,11 @@
       "brand": "Olumiant",
       "generic": "baricitinib",
       "manufacturer": "Eli Lilly and Company",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2018-05-31",
+      "indication": "OLUMIANT \u00ae is a Janus kinase (JAK) inhibitor indicated for the treatment of: Moderately to severely active rheumatoid arthritis (RA) in adults who have had an inadequate response to one or more TNF blockers.",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "0002-4182-30",
         "0002-4182-61",
@@ -38170,7 +38677,7 @@
         "url": "https://olumiant.lilly.com/hcp/support-resources"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -38202,6 +38709,12 @@
           "type": "manufacturer",
           "date_checked": "2026-10-31",
           "note": "verification: Elixir Specialty Pharmacy"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=207924",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA207924"
         }
       ],
       "confidence": "high",
@@ -38433,9 +38946,11 @@
       "brand": "ONAPGO",
       "generic": "apomorphine hydrochloride",
       "manufacturer": "MDD US Operations, LLC, a subsidiary of Supernus Pharmaceuticals, Inc",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2025-02-03",
+      "indication": "ONAPGO is indicated for the treatment of motor fluctuations in adults with advanced Parkinson's disease.",
+      "dosage_forms": [
+        "solution subcutaneous"
+      ],
       "ndcs": [
         "27505-006-05"
       ],
@@ -38451,7 +38966,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -38477,6 +38992,12 @@
           "type": "pharmacy",
           "date_checked": "2026-10-29",
           "note": "CVS Specialty"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214056",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA214056"
         }
       ],
       "confidence": "medium",
@@ -39537,7 +40058,7 @@
       "generic": "relugolix",
       "manufacturer": "Sumitomo",
       "approval_date": "2021-05-26",
-      "indication": null,
+      "indication": "ORGOVYX is indicated for the treatment of adult patients with advanced prostate cancer.",
       "dosage_forms": [
         "tablet oral"
       ],
@@ -39565,7 +40086,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -39799,9 +40320,11 @@
       "brand": "Orladeyo",
       "generic": "berotralstat",
       "manufacturer": "BioCryst Pharmaceuticals",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2020-12-03",
+      "indication": "ORLADEYO \u00ae is indicated for prophylaxis to prevent attacks of hereditary angioedema (HAE) in adults and pediatric patients 2 years of age and older.",
+      "dosage_forms": [
+        "capsule oral"
+      ],
       "ndcs": [
         "72769-101-01",
         "72769-102-01",
@@ -39830,7 +40353,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -39892,6 +40415,12 @@
           "type": "pbm",
           "date_checked": "2026-10-30",
           "note": "cross-reference: Onco360"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=214094",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA214094"
         }
       ],
       "confidence": "medium",
@@ -40328,9 +40857,11 @@
       "brand": "OTULFI",
       "generic": "ustekinumab-aauz (biosimilar to Stelara)",
       "manufacturer": "Fresenius Kabi USA, LLC",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2024-09-27",
+      "indication": "OTULFI is a human interleukin-12 and -23 antagonist indicated for the treatment of: Adult patients with: \u2022 moderate to severe plaque psoriasis (PsO) who are candidates for phototherapy or systemic therapy.",
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [
         "65219-822-05",
         "65219-824-01",
@@ -40360,7 +40891,7 @@
         "url": "https://KabiCare.us"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -40380,6 +40911,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Health Alliance"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761379",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761379"
         }
       ],
       "confidence": "high",
@@ -40396,9 +40933,11 @@
       "brand": "Oxervate",
       "generic": "cenegermin-bkbj",
       "manufacturer": "Domp farmaceutici S.p.A.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2018-08-22",
+      "indication": "OXERVATE \u00ae (cenegermin-bkbj) ophthalmic solution 0.002% is indicated for the treatment of neurotrophic keratitis.",
+      "dosage_forms": [
+        "solution ophthalmic"
+      ],
       "ndcs": [
         "71981-001-01",
         "71981-020-07"
@@ -40426,7 +40965,7 @@
         "url": null
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -40470,6 +41009,12 @@
           "type": "manufacturer",
           "date_checked": "2026-10-31",
           "note": "verification: Accredo"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761094",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761094"
         }
       ],
       "confidence": "high",
@@ -41058,7 +41603,7 @@
       "generic": "Immune Globulin Intravenous (Human)-ifas",
       "manufacturer": "Pfizer Laboratories Div Pfizer Inc",
       "approval_date": null,
-      "indication": null,
+      "indication": "PANZYGA is an immune globulin intravenous (human) - ifas 10% liquid preparation indicated for the treatment of: Primary humoral immunodeficiency (PI) in patients 2 years of age and older ( 1.1 ).",
       "dosage_forms": [],
       "ndcs": [
         "0069-1011-02",
@@ -41078,7 +41623,7 @@
       "pharmacies": [],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -41248,7 +41793,7 @@
       "brand": "PEGASYS",
       "generic": "peginterferon alfa-2a",
       "manufacturer": "pharmaand GmbH",
-      "approval_date": null,
+      "approval_date": "2002-10-16",
       "indication": null,
       "dosage_forms": [],
       "ndcs": [
@@ -41622,9 +42167,11 @@
       "brand": "Phesgo",
       "generic": "pertuzumab, trastuzumab, and hyaluronidase-zzxf",
       "manufacturer": "Genentech, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2020-06-29",
+      "indication": "PHESGO is a combination of pertuzumab and trastuzumab, HER2/neu receptor antagonists, and hyaluronidase, an endoglycosidase, indicated for: Use in combination with chemotherapy as: neoadjuvant treatment of patients with HER2-positive, locally advanced, inflammatory, or early stage breast cancer (either greater than 2 cm in diameter or node positive) as part of a complete treatment regimen for earl",
+      "dosage_forms": [
+        "injectable subcutaneous"
+      ],
       "ndcs": [
         "50242-245-01",
         "50242-245-86",
@@ -41639,7 +42186,7 @@
         "url": "https://www.genentech-pro.com/our-products/oncology/phesgo.html"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -41665,6 +42212,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Health Alliance"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761170",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761170"
         }
       ],
       "confidence": "high",
@@ -41800,7 +42353,7 @@
       "generic": "dasatinib",
       "manufacturer": "Cycle Pharmaceuticals",
       "approval_date": "2025-08-25",
-      "indication": null,
+      "indication": "1. INDICATIONS AND USAGE PHYRAGO is indicated for the treatment of adult patients with newly diagnosed Philadelphia chromosome-positive (Ph+) chronic myeloid leukemia (CML) in chronic phase.",
       "dosage_forms": [
         "tablet oral"
       ],
@@ -41831,7 +42384,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -42204,9 +42757,11 @@
       "brand": "Plegridy",
       "generic": "peginterferon beta-1a",
       "manufacturer": "Biogen Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2014-08-15",
+      "indication": "PLEGRIDY is indicated for the treatment of relapsing forms of multiple sclerosis (MS), to include clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease, in adults.",
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [
         "64406-011-01",
         "64406-012-01",
@@ -42244,7 +42799,7 @@
         "url": "https://www.plegridy.com/en_us/home/support/biogen-support-services.html"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -42276,6 +42831,12 @@
           "type": "pharmacy",
           "date_checked": "2026-10-31",
           "note": "verification: Amber Specialty Pharmacy"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125499",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA125499"
         }
       ],
       "confidence": "high",
@@ -42778,9 +43339,11 @@
       "brand": "POTELIGEO",
       "generic": "mogamulizumab-kpkc",
       "manufacturer": "Kyowa Kirin, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2018-08-08",
+      "indication": "POTELIGEO is indicated for the treatment of adult patients with relapsed or refractory mycosis fungoides (MF) or S\u00e9zary syndrome (SS) after at least one prior systemic therapy.",
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [
         "42747-761-01"
       ],
@@ -42792,7 +43355,7 @@
         "url": "https://www.kyowakirincares.com/poteligeo-healthcare-providers/"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -42812,6 +43375,12 @@
           "type": "pharmacy",
           "date_checked": "2026-10-31",
           "note": "verification: Option Care Health"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761051",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761051"
         }
       ],
       "confidence": "high",
@@ -43013,7 +43582,7 @@
       "generic": "PROLASTIN-C",
       "manufacturer": "GRIFOLS USA, LLC",
       "approval_date": null,
-      "indication": null,
+      "indication": "PROLASTIN \u00ae -C LIQUID is an Alpha 1 -Proteinase Inhibitor (Human) (Alpha 1 -PI) indicated for chronic augmentation and maintenance therapy in adults with clinical evidence of emphysema due to severe hereditary deficiency of Alpha 1 -PI (alpha 1 -antitrypsin deficiency).",
       "dosage_forms": [],
       "ndcs": [
         "13533-700-02",
@@ -43027,7 +43596,7 @@
       "pharmacies": [],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -43586,11 +44155,13 @@
     {
       "id": "qalsody",
       "brand": "QALSODY",
-      "generic": "QALSODY",
+      "generic": "tofersen",
       "manufacturer": "Biogen Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2023-04-25",
+      "indication": "QALSODY is indicated for the treatment of amyotrophic lateral sclerosis (ALS) in adults who have a mutation in the superoxide dismutase 1 ( SOD1 ) gene.",
+      "dosage_forms": [
+        "solution intrathecal"
+      ],
       "ndcs": [
         "64406-109-01"
       ],
@@ -43598,7 +44169,7 @@
       "pharmacies": [],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -43606,6 +44177,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Florida Blue"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215887",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA215887"
         }
       ],
       "confidence": "medium",
@@ -44963,9 +45540,11 @@
       "brand": "Retevmo",
       "generic": "selpercatinib",
       "manufacturer": "Eli Lilly",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2020-05-08",
+      "indication": "RETEVMO \u00ae is a kinase inhibitor indicated for the treatment of: Adult patients with locally advanced or metastatic non-small cell lung cancer (NSCLC) with a rearranged during transfection (RET) gene fusion, as detected by an FDA-approved test ( 1.1 ) Adult and pediatric patients 2 years of age and older with advanced or metastatic medullary thyroid cancer (MTC) with a RET mutation, as detected by",
+      "dosage_forms": [
+        "capsule oral"
+      ],
       "ndcs": [
         "0002-2980-26",
         "0002-2980-60",
@@ -45008,7 +45587,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -45058,6 +45637,12 @@
           "type": "other",
           "date_checked": "2026-10-30",
           "note": "cross-reference: Biologics by McKesson"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213246",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA213246"
         }
       ],
       "confidence": "medium",
@@ -45864,9 +46449,11 @@
       "brand": "Rhapsido",
       "generic": "remibrutinib",
       "manufacturer": "Novartis Pharmaceuticals Corporation",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2025-09-30",
+      "indication": "RHAPSIDO \u00ae is indicated for adult patients who remain symptomatic despite use of H1 antihistamine for the treatment of: chronic spontaneous urticaria.",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "0078-1483-20",
         "0078-1483-92",
@@ -45937,7 +46524,7 @@
         "url": "https://www.rhapsido-hcp.com"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -45963,6 +46550,12 @@
           "type": "manufacturer",
           "date_checked": "2026-10-31",
           "note": "verification: Walgreens Specialty Pharmacy"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218436",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA218436"
         }
       ],
       "confidence": "high",
@@ -45980,7 +46573,7 @@
       "generic": "fibrinogen concentrate (human)",
       "manufacturer": "CSL Behring GmbH",
       "approval_date": null,
-      "indication": null,
+      "indication": "RIASTAP \u00ae , Fibrinogen Concentrate (Human) is a human blood coagulation factor indicated for the treatment of acute bleeding episodes in pediatric and adult patients with congenital fibrinogen deficiency, including afibrinogenemia and hypofibrinogenemia.",
       "dosage_forms": [],
       "ndcs": [
         "63833-891-51",
@@ -45990,7 +46583,7 @@
       "pharmacies": [],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -46274,9 +46867,11 @@
       "brand": "RITUXAN HYCELA",
       "generic": "rituximab and hyaluronidase human",
       "manufacturer": "Genentech, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2017-06-22",
+      "indication": "RITUXAN HYCELA is a combination of rituximab, a CD20-directed cytolytic antibody, and hyaluronidase human, an endoglycosidase, indicated for the treatment of adult patients with: Follicular Lymphoma (FL) ( 1.1 ) Relapsed or refractory, follicular lymphoma as a single agent Previously untreated follicular lymphoma in combination with first line chemotherapy and, in patients achieving a complete or",
+      "dosage_forms": [
+        "solution subcutaneous"
+      ],
       "ndcs": [
         "50242-108-01",
         "50242-108-86",
@@ -46312,7 +46907,7 @@
         "url": "https://www.gene.com/patients/patient-foundation/learn-how-to-get-our-medicines"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -46338,6 +46933,12 @@
           "type": "manufacturer",
           "date_checked": "2026-10-31",
           "note": "verification: MedVantx Pharmacy"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761064",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761064"
         }
       ],
       "confidence": "high",
@@ -46677,9 +47278,11 @@
       "brand": "Rozlytrek",
       "generic": "entrectinib",
       "manufacturer": "Genentech",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2019-08-15",
+      "indication": "ROZLYTREK is a kinase inhibitor indicated for the treatment of: Adult patients with ROS1- positive metastatic non-small cell lung cancer (NSCLC) as detected by an FDA-approved test.",
+      "dosage_forms": [
+        "capsule oral"
+      ],
       "ndcs": [
         "50242-091-30",
         "50242-091-86",
@@ -46713,7 +47316,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -46757,6 +47360,12 @@
           "type": "press_release",
           "date_checked": "2026-10-30",
           "note": "cross-reference: Biologics by McKesson"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212725",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA212725"
         }
       ],
       "confidence": "medium",
@@ -46773,9 +47382,11 @@
       "brand": "Rubraca",
       "generic": "rucaparib",
       "manufacturer": "pharmaand GmbH",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2016-12-19",
+      "indication": "RUBRACA is a poly (ADP-ribose) polymerase (PARP) inhibitor indicated: Ovarian cancer for the maintenance treatment of adult patients with a deleterious BRCA mutation (germline and/or somatic)-associated recurrent epithelial ovarian, fallopian tube, or primary peritoneal cancer who are in a complete or partial response to platinum-based chemotherapy.",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "82154-0783-1",
         "82154-0784-1",
@@ -46825,7 +47436,7 @@
         "url": "https://pharmaand.iassist.com/"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -46881,6 +47492,12 @@
           "type": "press_release",
           "date_checked": "2026-10-31",
           "note": "verification: Biologics by McKesson"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=209115",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA209115"
         }
       ],
       "confidence": "high",
@@ -47465,9 +48082,11 @@
       "brand": "Rystiggo",
       "generic": "rozanolixizumab",
       "manufacturer": "UCB",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2023-06-26",
+      "indication": "RYSTIGGO is indicated for the treatment of generalized myasthenia gravis (gMG) in adult patients who are anti-acetylcholine receptor (AChR) or anti-muscle-specific tyrosine kinase (MuSK) antibody positive.",
+      "dosage_forms": [
+        "injectable subcutaneous"
+      ],
       "ndcs": [
         "50474-980-79",
         "50474-981-83",
@@ -47518,7 +48137,7 @@
         "url": "https://www.UCBONWARD.com"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -47556,6 +48175,12 @@
           "type": "pharmacy",
           "date_checked": "2026-10-31",
           "note": "verification: Soleo Health"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761286",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761286"
         }
       ],
       "confidence": "medium",
@@ -47932,9 +48557,11 @@
       "brand": "SAPHNELO",
       "generic": "anifrolumab-fnia",
       "manufacturer": "AstraZeneca Pharmaceuticals LP",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2021-07-30",
+      "indication": "SAPHNELO is indicated for the treatment of adult patients with moderate to severe systemic lupus erythematosus (SLE), who are receiving standard therapy.",
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [
         "0310-3040-00",
         "0310-3080-01",
@@ -48006,7 +48633,7 @@
         "url": "https://www.MyAccess360.com"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -48026,6 +48653,12 @@
           "type": "manufacturer",
           "date_checked": "2026-10-31",
           "note": "verification: Accredo"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761123",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761123"
         }
       ],
       "confidence": "high",
@@ -48042,9 +48675,11 @@
       "brand": "SAPHNELO SC",
       "generic": "anifrolumab-fnia",
       "manufacturer": "AstraZeneca",
-      "approval_date": null,
+      "approval_date": "2021-07-30",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [],
       "distribution_type": "limited_network",
       "pharmacies": [
@@ -48125,6 +48760,12 @@
           "type": "manufacturer",
           "date_checked": "2026-10-31",
           "note": "verification: Accredo"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761123",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761123"
         }
       ],
       "confidence": "high",
@@ -48352,9 +48993,11 @@
       "brand": "Scemblix",
       "generic": "asciminib",
       "manufacturer": "Novartis",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2021-10-29",
+      "indication": "SCEMBLIX is indicated for the treatment of adult patients with: Newly diagnosed Philadelphia chromosome-positive chronic myeloid leukemia (Ph+ CML) in chronic phase (CP).",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "0078-1091-20",
         "0078-1091-94",
@@ -48381,7 +49024,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -48437,6 +49080,12 @@
           "type": "pbm",
           "date_checked": "2026-10-30",
           "note": "cross-reference: Biologics by McKesson"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215358",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA215358"
         }
       ],
       "confidence": "medium",
@@ -48453,9 +49102,11 @@
       "brand": "SELARSDI",
       "generic": "ustekinumab-aekn",
       "manufacturer": "Teva Pharmaceuticals USA, Inc.",
-      "approval_date": null,
+      "approval_date": "2024-04-16",
       "indication": "SELARSDI is a human interleukin-12 and -23 antagonist indicated for the treatment of: Adult patients with: moderate to severe plaque psoriasis (PsO) who are candidates for phototherapy or systemic therapy.",
-      "dosage_forms": [],
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [
         "50090-7769-0",
         "51759-505-13",
@@ -48502,6 +49153,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Health Alliance"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761343",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761343"
         }
       ],
       "confidence": "high",
@@ -48625,9 +49282,12 @@
       "brand": "Serostim",
       "generic": "somatropin for injection",
       "manufacturer": "EMD Serono, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "1996-08-23",
+      "indication": "SEROSTIM (somatropin) is indicated for the treatment of adults with HIV and wasting or cachexia to increase lean body mass and body weight, and improve physical endurance.",
+      "dosage_forms": [
+        "injectable injection",
+        "injectable subcutaneous"
+      ],
       "ndcs": [
         "44087-0004-7",
         "44087-0005-7",
@@ -48754,7 +49414,7 @@
         "url": "https://www.serostim.com/en/hcp/access-and-support.html"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -48786,6 +49446,12 @@
           "type": "manufacturer",
           "date_checked": "2026-10-31",
           "note": "verification: CVS Specialty"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020604",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA020604"
         }
       ],
       "confidence": "high",
@@ -48803,7 +49469,7 @@
       "generic": "coagulation factor VIIa (recombinant)-jncw",
       "manufacturer": "Laboratoire Franais du Fractionnement et des Biotechnologies Socit Anonyme (LFB S.A.)",
       "approval_date": null,
-      "indication": null,
+      "indication": "SEVENFACT is indicated for the treatment and control of bleeding episodes occurring in adults and adolescents 12 years of age and older with hemophilia A or B with inhibitors.",
       "dosage_forms": [],
       "ndcs": [
         "71127-1000-1",
@@ -48836,7 +49502,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -49473,9 +50139,11 @@
       "brand": "SKYTROFA",
       "generic": "lonapegsomatropin-tcgd",
       "manufacturer": "Ascendis Pharma Endocrinology, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2021-08-25",
+      "indication": "SKYTROFA (lonapegsomatropin-tcgd) is a human growth hormone indicated for the: Treatment of pediatric patients 1 year and older who weigh at least 11.5 kg and have growth failure due to inadequate secretion of endogenous growth hormone (GH).",
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [
         "73362-003-01",
         "73362-004-01",
@@ -49508,7 +50176,7 @@
         "url": null
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -49522,6 +50190,12 @@
           "type": "pharmacy",
           "date_checked": "2026-10-29",
           "note": "CVS Specialty"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761177",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761177"
         }
       ],
       "confidence": "high",
@@ -49623,9 +50297,11 @@
       "brand": "Sohonos",
       "generic": "palovarotene",
       "manufacturer": "Ipsen Biopharmaceuticals, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2023-08-16",
+      "indication": "SOHONOS is indicated for the reduction in volume of new heterotopic ossification in adults and pediatric patients aged 8 years and older for females and 10 years and older for males with fibrodysplasia ossificans progressiva (FOP).",
+      "dosage_forms": [
+        "capsule oral"
+      ],
       "ndcs": [
         "15054-0010-1",
         "15054-0015-1",
@@ -49649,7 +50325,7 @@
         "url": "https://www.ipsencares.com/sohonos-hcp-overview"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -49681,6 +50357,12 @@
           "type": "pharmacy",
           "date_checked": "2026-10-29",
           "note": "CVS Specialty"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215559",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA215559"
         }
       ],
       "confidence": "high",
@@ -50202,9 +50884,11 @@
       "brand": "SPRAVATO",
       "generic": "esketamine",
       "manufacturer": "Janssen Pharmaceuticals, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2019-03-05",
+      "indication": "SPRAVATO is indicated for the treatment of: Treatment-resistant depression (TRD) in adults as monotherapy or in conjunction with an oral antidepressant Depressive symptoms in adults with major depressive disorder (MDD) with acute suicidal ideation or behavior in conjunction with an oral antidepressant SPRAVATO is a non-competitive N -methyl D -aspartate (NMDA) receptor antagonist indicated for the",
+      "dosage_forms": [
+        "spray nasal"
+      ],
       "ndcs": [
         "50458-028-02",
         "50458-028-03"
@@ -50246,7 +50930,7 @@
         "url": "Spravatohcp.com/spravato-with-me"
       },
       "rems": true,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": true,
       "sources": [
         {
@@ -50272,6 +50956,12 @@
           "type": "manufacturer",
           "date_checked": "2026-10-31",
           "note": "verification: Accredo"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211243",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA211243"
         }
       ],
       "confidence": "high",
@@ -50288,9 +50978,11 @@
       "brand": "SPRAVATO 56MG OR 84MG",
       "generic": "esketamine",
       "manufacturer": "Johnson & Johnson Neuroscience, Inc. (Janssen)",
-      "approval_date": null,
+      "approval_date": "2019-03-05",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "spray nasal"
+      ],
       "ndcs": [],
       "distribution_type": "limited_network",
       "pharmacies": [
@@ -50343,6 +51035,12 @@
           "type": "manufacturer",
           "date_checked": "2026-10-31",
           "note": "verification: Accredo"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211243",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA211243"
         }
       ],
       "confidence": "high",
@@ -50360,7 +51058,7 @@
       "generic": "dasatinib",
       "manufacturer": "BMS",
       "approval_date": "2025-08-25",
-      "indication": null,
+      "indication": "SPRYCEL (dasatinib) is indicated for the treatment of adult patients with \u2022 newly diagnosed Philadelphia chromosome-positive (Ph+) chronic myeloid leukemia (CML) in chronic phase.",
       "dosage_forms": [
         "tablet oral"
       ],
@@ -50433,7 +51131,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -50798,9 +51496,12 @@
       "brand": "STEQEYMA IV",
       "generic": "ustekinumab-stba",
       "manufacturer": "Celltrion USA (Celltrion, Inc.)",
-      "approval_date": null,
+      "approval_date": "2024-12-17",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "injectable intravenous",
+        "injectable subcutaneous"
+      ],
       "ndcs": [],
       "distribution_type": "limited_network",
       "pharmacies": [
@@ -50845,6 +51546,12 @@
           "type": "other",
           "date_checked": "2026-10-31",
           "note": "verification: Costco Specialty Pharmacies"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761338",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761338"
         }
       ],
       "confidence": "high",
@@ -50861,9 +51568,12 @@
       "brand": "STEQEYMA SQ",
       "generic": "ustekinumab-stba",
       "manufacturer": "Celltrion USA (Celltrion, Inc.)",
-      "approval_date": null,
+      "approval_date": "2024-12-17",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "injectable intravenous",
+        "injectable subcutaneous"
+      ],
       "ndcs": [],
       "distribution_type": "unknown",
       "pharmacies": [
@@ -50895,6 +51605,12 @@
           "type": "other",
           "date_checked": "2026-10-31",
           "note": "verification: Costco Specialty Pharmacies"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761338",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761338"
         }
       ],
       "confidence": "high",
@@ -51490,9 +52206,11 @@
       "brand": "SUNLENCA tablets",
       "generic": "lenacapavir",
       "manufacturer": "Gilead Sciences, Inc.",
-      "approval_date": null,
+      "approval_date": "2025-06-18",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "solution subcutaneous"
+      ],
       "ndcs": [],
       "distribution_type": "unknown",
       "pharmacies": [
@@ -51530,6 +52248,12 @@
           "type": "other",
           "date_checked": "2026-10-31",
           "note": "verification: CVS Specialty"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220018",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA220018"
         }
       ],
       "confidence": "high",
@@ -52305,9 +53029,11 @@
       "brand": "Tabrecta",
       "generic": "capmatinib",
       "manufacturer": "Novartis",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2020-05-06",
+      "indication": "TABRECTA is indicated for the treatment of adult patients with metastatic non-small cell lung cancer (NSCLC) whose tumors have a mutation that leads to mesenchymal-epithelial transition (MET) exon 14 skipping as detected by an FDA-approved test.",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "0078-0709-56",
         "0078-0709-94",
@@ -52333,7 +53059,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -52353,6 +53079,12 @@
           "type": "pharmacy",
           "date_checked": "2026-10-29",
           "note": "CVS Specialty"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213591",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA213591"
         }
       ],
       "confidence": "medium",
@@ -52486,9 +53218,11 @@
       "brand": "Tagrisso",
       "generic": "osimertinib",
       "manufacturer": "AstraZeneca Pharmaceuticals LP",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2015-11-13",
+      "indication": "TAGRISSO is a kinase inhibitor indicated for: \u2022 adjuvant therapy after tumor resection in adult patients with non-small cell lung cancer (NSCLC) whose tumors have epidermal growth factor receptor (EGFR) exon 19 deletions or exon 21 L858R mutations, as detected by an FDA-approved test.",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "0310-1248-30",
         "0310-1251-30",
@@ -52547,7 +53281,7 @@
         "url": "www.MyAccess360.com"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -52597,6 +53331,12 @@
           "type": "press_release",
           "date_checked": "2026-10-31",
           "note": "verification: US Bioservices"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208065",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA208065"
         }
       ],
       "confidence": "high",
@@ -52613,9 +53353,11 @@
       "brand": "Takhzyro",
       "generic": "lanadelumab-flyo",
       "manufacturer": "Takeda Pharmaceuticals America, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2018-08-23",
+      "indication": "TAKHZYRO \u00ae is indicated for prophylaxis to prevent attacks of hereditary angioedema (HAE) in adult and pediatric patients aged 2 years and older.",
+      "dosage_forms": [
+        "solution subcutaneous"
+      ],
       "ndcs": [
         "47783-645-01",
         "47783-646-01"
@@ -52657,7 +53399,7 @@
         "url": null
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -52695,6 +53437,12 @@
           "type": "pharmacy",
           "date_checked": "2026-10-29",
           "note": "CVS Specialty"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761090",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761090"
         }
       ],
       "confidence": "high",
@@ -52811,9 +53559,11 @@
       "brand": "Talvey",
       "generic": "talquetamab-tgvs",
       "manufacturer": "Johnson & Johnson",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2023-08-09",
+      "indication": "TALVEY is indicated for the treatment of adult patients with relapsed or refractory multiple myeloma who have received at least four prior lines of therapy, including a proteasome inhibitor, an immunomodulatory agent and an anti-CD38 monoclonal antibody.",
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [
         "57894-469-01",
         "57894-470-01"
@@ -52829,8 +53579,8 @@
         }
       ],
       "hub_program": null,
-      "rems": false,
-      "cold_chain": null,
+      "rems": true,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -52850,6 +53600,12 @@
           "type": "manufacturer",
           "date_checked": "2026-10-30",
           "note": "cross-reference: Onco360"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761342",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761342"
         }
       ],
       "confidence": "medium",
@@ -53722,9 +54478,11 @@
       "brand": "Tecentriq",
       "generic": "atezolizumab",
       "manufacturer": "Genentech",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2024-09-12",
+      "indication": "TECENTRIQ is a programmed death-ligand 1 (PD-L1) blocking antibody indicated: Non-Small Cell Lung Cancer (NSCLC) as adjuvant treatment following resection and platinum-based chemotherapy for adult patients with Stage II to IIIA NSCLC whose tumors have PD-L1 expression on \u2265 1% of tumor cells, as determined by an FDA-authorized test.",
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [
         "50242-917-01",
         "50242-917-86",
@@ -53765,7 +54523,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -53809,6 +54567,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Health Alliance"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761347",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761347"
         }
       ],
       "confidence": "medium",
@@ -53826,7 +54590,7 @@
       "generic": "dimethyl fumarate",
       "manufacturer": "Amneal",
       "approval_date": "2020-09-24",
-      "indication": null,
+      "indication": "TECFIDERA is indicated for the treatment of relapsing forms of multiple sclerosis (MS), to include clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease, in adults.",
       "dosage_forms": [
         "capsule, delayed release oral"
       ],
@@ -53865,7 +54629,7 @@
         "url": "TECFIDERA.com"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -54098,9 +54862,11 @@
       "brand": "TEPEZZA",
       "generic": "teprotumumab-trbw",
       "manufacturer": "Horizon Therapeutics USA, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2020-01-21",
+      "indication": "TEPEZZA is indicated for the treatment of Thyroid Eye Disease regardless of Thyroid Eye Disease activity or duration.",
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [
         "75987-130-15"
       ],
@@ -54127,7 +54893,7 @@
         "url": "https://www.amgenbyyourside.com/tepezza/hcp"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -54153,6 +54919,12 @@
           "type": "manufacturer",
           "date_checked": "2026-10-31",
           "note": "verification: Accredo (exclusive)"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761143",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761143"
         }
       ],
       "confidence": "high",
@@ -54285,9 +55057,11 @@
       "brand": "Tevimbra",
       "generic": "tislelizumab-jsgr",
       "manufacturer": "BeOne",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2024-03-13",
+      "indication": "TEVIMBRA is a programmed death receptor-1 (PD-1)-blocking antibody indicated for: Esophageal Cancer in combination with platinum-containing chemotherapy for the first-line treatment of adults with unresectable or metastatic esophageal squamous cell carcinoma (ESCC) whose tumors express PD-L1 (\u22651).",
+      "dosage_forms": [
+        "injection solution"
+      ],
       "ndcs": [
         "72579-121-01",
         "72579-125-00"
@@ -54304,7 +55078,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -54330,6 +55104,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Health Alliance"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761232",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761232"
         }
       ],
       "confidence": "medium",
@@ -54476,9 +55256,11 @@
       "brand": "Thalomid",
       "generic": "thalidomide",
       "manufacturer": "BMS",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "1998-07-16",
+      "indication": "\u2022 THALOMID in combination with dexamethasone is indicated for the treatment of patients with newly diagnosed multiple myeloma (MM).",
+      "dosage_forms": [
+        "capsule oral"
+      ],
       "ndcs": [
         "59572-205-94",
         "59572-205-97",
@@ -54525,8 +55307,8 @@
         }
       ],
       "hub_program": null,
-      "rems": false,
-      "cold_chain": null,
+      "rems": true,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -54582,6 +55364,12 @@
           "type": "pharmacy",
           "date_checked": "2026-10-29",
           "note": "CVS Specialty"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020785",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA020785"
         }
       ],
       "confidence": "medium",
@@ -55219,9 +56007,11 @@
       "brand": "TIVDAK",
       "generic": "tisotumab vedotin-tftv",
       "manufacturer": "SEAGEN INC.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2021-09-20",
+      "indication": "TIVDAK \u00ae is indicated for the treatment of adult patients with recurrent or metastatic cervical cancer with disease progression on or after chemotherapy.",
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [
         "51144-003-01"
       ],
@@ -55233,7 +56023,7 @@
         "url": "https://www.pfizeroncologytogether.com/hcp/codes-and-coverage"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -55247,6 +56037,12 @@
           "type": "pharmacy",
           "date_checked": "2026-10-29",
           "note": "CVS Specialty"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761208",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761208"
         }
       ],
       "confidence": "high",
@@ -55326,10 +56122,12 @@
       "id": "tobi-neb",
       "brand": "TOBI NEB",
       "generic": "tobramycin inhalation solution",
-      "manufacturer": "unknown",
-      "approval_date": null,
+      "manufacturer": "Dr Reddys Labs Sa",
+      "approval_date": "2018-07-09",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "solution inhalation"
+      ],
       "ndcs": [],
       "distribution_type": "unknown",
       "pharmacies": [],
@@ -55343,6 +56141,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Florida Blue"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=207080",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA ANDA207080"
         }
       ],
       "confidence": "low",
@@ -55479,9 +56283,11 @@
       "brand": "Tolvapatan",
       "generic": "tolvaptan",
       "manufacturer": "Otsuka America Pharmaceutical",
-      "approval_date": null,
+      "approval_date": "2022-02-15",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [],
       "distribution_type": "limited_network",
       "pharmacies": [
@@ -55528,6 +56334,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Express Scripts (TRICARE Pharmacy Program)"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=206119",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA ANDA206119"
         }
       ],
       "confidence": "medium",
@@ -55968,7 +56780,7 @@
       "generic": "coagulation factor XIII A-subunit (recombinant)",
       "manufacturer": "Novo Nordisk",
       "approval_date": null,
-      "indication": null,
+      "indication": "TRETTEN, Coagulation Factor XIII A-Subunit (Recombinant), is indicated for routine prophylaxis for bleeding in patients with congenital factor XIII A-subunit deficiency.",
       "dosage_forms": [],
       "ndcs": [
         "0169-7013-01"
@@ -56003,7 +56815,7 @@
         "url": "NovoCare.com"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -56368,9 +57180,11 @@
       "brand": "Truqap",
       "generic": "capivasertib",
       "manufacturer": "AstraZeneca",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2023-11-16",
+      "indication": "TRUQAP is a kinase inhibitor indicated: HR-Positive, HER2-Megative Locally Advanced or Metastatic Breast Cancer \u2022 in combination with fulvestrant for the treatment of adult patients with hormone receptor (HR)-positive, human epidermal growth factor receptor 2 (HER2)-negative, locally advanced or metastatic breast cancer with one or more PIK3CA/AKT1/PTEN-alterations as detected by an FDA-authorized",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "0310-9500-01",
         "0310-9500-02",
@@ -56398,7 +57212,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -56454,6 +57268,12 @@
           "type": "pbm",
           "date_checked": "2026-10-30",
           "note": "cross-reference: Biologics by McKesson"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218197",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA218197"
         }
       ],
       "confidence": "medium",
@@ -56805,9 +57625,11 @@
       "brand": "Tukysa",
       "generic": "tucatinib",
       "manufacturer": "Pfizer",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2020-04-17",
+      "indication": "TUKYSA is a kinase inhibitor indicated: \u2022 in combination with trastuzumab and pertuzumab for the maintenance treatment of adult patients with unresectable locally advanced or metastatic HER2-positive breast cancer following induction treatment.",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "51144-001-60",
         "51144-002-12",
@@ -56832,7 +57654,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -56894,6 +57716,12 @@
           "type": "pbm",
           "date_checked": "2026-10-30",
           "note": "cross-reference: Biologics by McKesson"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213411",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA213411"
         }
       ],
       "confidence": "medium",
@@ -57227,9 +58055,11 @@
       "brand": "Tysabri",
       "generic": "natalizumab",
       "manufacturer": "Biogen Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2004-11-23",
+      "indication": "TYSABRI is an integrin receptor antagonist indicated for treatment of: Multiple Sclerosis (MS) TYSABRI is indicated as monotherapy for the treatment of relapsing forms of multiple sclerosis, to include clinically isolated syndrome, relapsing-remitting disease, and active secondary progressive disease, in adults.",
+      "dosage_forms": [
+        "vial single-use"
+      ],
       "ndcs": [
         "64406-008-01"
       ],
@@ -57237,7 +58067,7 @@
       "pharmacies": [],
       "hub_program": null,
       "rems": true,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -57263,6 +58093,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Health Alliance"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125104",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA125104"
         }
       ],
       "confidence": "high",
@@ -57511,9 +58347,11 @@
       "brand": "TYVASO INHALATION",
       "generic": "treprostinil",
       "manufacturer": "United Therapeutics",
-      "approval_date": null,
+      "approval_date": "2021-02-11",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "injectable intravenous, subcutaneous"
+      ],
       "ndcs": [],
       "distribution_type": "unknown",
       "pharmacies": [
@@ -57558,6 +58396,12 @@
           "type": "pbm",
           "date_checked": "2026-10-31",
           "note": "verification: Accredo"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211574",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA ANDA211574"
         }
       ],
       "confidence": "low",
@@ -57574,9 +58418,11 @@
       "brand": "TYVASO REFILL",
       "generic": "treprostinil",
       "manufacturer": "United Therapeutics",
-      "approval_date": null,
+      "approval_date": "2021-02-11",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "injectable intravenous, subcutaneous"
+      ],
       "ndcs": [],
       "distribution_type": "unknown",
       "pharmacies": [
@@ -57621,6 +58467,12 @@
           "type": "pbm",
           "date_checked": "2026-10-31",
           "note": "verification: Accredo"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211574",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA ANDA211574"
         }
       ],
       "confidence": "low",
@@ -57637,9 +58489,11 @@
       "brand": "TYVASO STARTER",
       "generic": "treprostinil",
       "manufacturer": "United Therapeutics",
-      "approval_date": null,
+      "approval_date": "2021-02-11",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "injectable intravenous, subcutaneous"
+      ],
       "ndcs": [],
       "distribution_type": "unknown",
       "pharmacies": [
@@ -57684,6 +58538,12 @@
           "type": "pbm",
           "date_checked": "2026-10-31",
           "note": "verification: Accredo"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211574",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA ANDA211574"
         }
       ],
       "confidence": "low",
@@ -57922,9 +58782,11 @@
       "brand": "Unloxcyt",
       "generic": "cosibelimab-ipdl",
       "manufacturer": "Sun Pharmaceuticals",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2024-12-13",
+      "indication": "1. INDICATIONS AND USAGE UNLOXCYT \u00ae is indicated for the treatment of adults with metastatic cutaneous squamous cell carcinoma (mCSCC) or locally advanced CSCC (laCSCC) who are not candidates for curative surgery or curative radiation.",
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [
         "70095-130-01"
       ],
@@ -57940,7 +58802,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -57954,6 +58816,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Onco360 (BrightSpring)"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761297",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761297"
         }
       ],
       "confidence": "medium",
@@ -57970,9 +58838,11 @@
       "brand": "UPLIZNA",
       "generic": "inebilizumab-cdon",
       "manufacturer": "Horizon Therapeutics USA, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2020-06-11",
+      "indication": "UPLIZNA is a CD19-directed cytolytic antibody indicated for the treatment of: Neuromyelitis optica spectrum disorder (NMOSD) in adult patients who are anti-aquaporin-4 (AQP4) antibody positive.",
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [
         "75987-150-03"
       ],
@@ -57999,7 +58869,7 @@
         "url": null
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -58019,6 +58889,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Health Alliance"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761142",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761142"
         }
       ],
       "confidence": "medium",
@@ -58225,9 +59101,11 @@
       "brand": "UZEDY",
       "generic": "risperidone extended-release injectable suspension",
       "manufacturer": "Teva Pharmaceuticals USA, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2023-04-28",
+      "indication": "UZEDY is an atypical antipsychotic indicated: for the treatment of schizophrenia in adults.",
+      "dosage_forms": [
+        "suspension, extended release subcutaneous"
+      ],
       "ndcs": [
         "51759-305-10",
         "51759-305-11",
@@ -58256,7 +59134,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -58264,6 +59142,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Florida Blue"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213586",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA213586"
         }
       ],
       "confidence": "medium",
@@ -58870,9 +59754,11 @@
       "brand": "VARUBI TAB",
       "generic": "rolapitant",
       "manufacturer": "TerSera Therapeutics",
-      "approval_date": null,
+      "approval_date": "2015-09-01",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [],
       "distribution_type": "exclusive",
       "pharmacies": [
@@ -58900,6 +59786,12 @@
           "type": "press_release",
           "date_checked": "2026-10-31",
           "note": "verification: Biologics by McKesson (exclusive)"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=206500",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA206500"
         }
       ],
       "confidence": "medium",
@@ -59577,9 +60469,11 @@
       "brand": "Verzenio",
       "generic": "abemaciclib",
       "manufacturer": "Eli Lilly",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2017-09-28",
+      "indication": "VERZENIO \u00ae is a kinase inhibitor indicated: in combination with endocrine therapy (tamoxifen or an aromatase inhibitor) for the adjuvant treatment of adults with hormone receptor (HR)-positive, human epidermal growth factor receptor 2 (HER2)-negative, node-positive, early breast cancer at high risk of recurrence.",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "0002-4483-54",
         "0002-4483-62",
@@ -59622,7 +60516,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -59672,6 +60566,12 @@
           "type": "other",
           "date_checked": "2026-10-30",
           "note": "cross-reference: Biologics by McKesson"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=208716",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA208716"
         }
       ],
       "confidence": "medium",
@@ -60047,9 +60947,11 @@
       "brand": "Vigpoder",
       "generic": "vigabatrin",
       "manufacturer": "Pyros Pharmaceuticals, Inc.",
-      "approval_date": null,
+      "approval_date": "2021-01-29",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [],
       "distribution_type": "limited_network",
       "pharmacies": [
@@ -60071,6 +60973,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Express Scripts (TRICARE Pharmacy Program)"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211539",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA ANDA211539"
         }
       ],
       "confidence": "medium",
@@ -60087,9 +60995,11 @@
       "brand": "Vijoice",
       "generic": "alpelisib",
       "manufacturer": "Novartis Pharmaceuticals Corporation",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2022-04-05",
+      "indication": "VIJOICE is indicated for the treatment of adult and pediatric patients 2 years of age and older with severe manifestations of PIK3CA-Related Overgrowth Spectrum (PROS) who require systemic therapy.",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "0078-1021-84",
         "0078-1021-91",
@@ -60111,7 +61021,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -60143,6 +61053,12 @@
           "type": "press_release",
           "date_checked": "2026-10-31",
           "note": "verification: Biologics by McKesson (exclusive)"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215039",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA215039"
         }
       ],
       "confidence": "medium",
@@ -61006,7 +61922,7 @@
       "generic": "von Willebrand factor (recombinant)",
       "manufacturer": "Takeda Pharmaceuticals America, Inc.",
       "approval_date": null,
-      "indication": null,
+      "indication": "VONVENDI \u00ae is indicated in adult and pediatric patients with von Willebrand disease (VWD) for: On-demand treatment and control of bleeding episodes.",
       "dosage_forms": [],
       "ndcs": [
         "0944-7551-02",
@@ -61073,7 +61989,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -61133,9 +62049,11 @@
       "brand": "Voranigo",
       "generic": "vorasidenib",
       "manufacturer": "Servier Pharmaceuticals",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2024-08-06",
+      "indication": "VORANIGO is indicated for the treatment of adult and pediatric patients 12 years and older with Grade 2 astrocytoma or oligodendroglioma with a susceptible isocitrate dehydrogenase-1 (IDH1) or isocitrate dehydrogenase-2 (IDH2) mutation, as detected by an FDA-approved test, following surgery including biopsy, sub-total resection, or gross total resection [see Dosage and Administration (2.1) , Clini",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "72694-728-40",
         "72694-879-10"
@@ -61159,7 +62077,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -61209,6 +62127,12 @@
           "type": "pbm",
           "date_checked": "2026-10-30",
           "note": "cross-reference: Biologics by McKesson"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218784",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA218784"
         }
       ],
       "confidence": "medium",
@@ -63534,9 +64458,11 @@
       "brand": "Winrevair",
       "generic": "sotatercept-csrk",
       "manufacturer": "Merck Sharp & Dohme LLC",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2024-03-26",
+      "indication": "WINREVAIR\u2122 is indicated for the treatment of adults with pulmonary arterial hypertension (PAH, Group 1 pulmonary hypertension) to improve exercise capacity and World Health Organization (WHO) functional class (FC), and reduce the risk of clinical worsening events including hospitalization for PAH, lung transplantation and death [see Clinical Studies (14.1) ] .",
+      "dosage_forms": [
+        "injectable injection"
+      ],
       "ndcs": [
         "0006-5087-01",
         "0006-5088-01",
@@ -63566,7 +64492,7 @@
         "url": "merckaccessprogram.com"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -63604,6 +64530,12 @@
           "type": "other",
           "date_checked": "2026-10-31",
           "note": "verification: CVS Specialty"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761363",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA761363"
         }
       ],
       "confidence": "high",
@@ -64010,9 +64942,11 @@
       "brand": "XENLETA INJECTION",
       "generic": "lefamulin",
       "manufacturer": "Nabriva Therapeutics",
-      "approval_date": null,
+      "approval_date": "2019-08-19",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "solution intravenous"
+      ],
       "ndcs": [],
       "distribution_type": "open",
       "pharmacies": [],
@@ -64026,6 +64960,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Florida Blue"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211673",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA211673"
         }
       ],
       "confidence": "medium",
@@ -64042,9 +64982,11 @@
       "brand": "XENLETA TABLET",
       "generic": "lefamulin",
       "manufacturer": "Nabriva Therapeutics",
-      "approval_date": null,
+      "approval_date": "2019-08-19",
       "indication": null,
-      "dosage_forms": [],
+      "dosage_forms": [
+        "solution intravenous"
+      ],
       "ndcs": [],
       "distribution_type": "unknown",
       "pharmacies": [],
@@ -64058,6 +65000,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Florida Blue"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211673",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA211673"
         }
       ],
       "confidence": "low",
@@ -64315,9 +65263,11 @@
       "brand": "XIAFLEX",
       "generic": "collagenase clostridium histolyticum",
       "manufacturer": "Endo USA, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2010-02-02",
+      "indication": "XIAFLEX is indicated for the treatment of adult patients with Dupuytren\u2019s contracture with a palpable cord.",
+      "dosage_forms": [
+        "solution injection"
+      ],
       "ndcs": [
         "66887-003-01",
         "66887-003-02"
@@ -64345,7 +65295,7 @@
         "url": "https://peyronies-disease.xiaflex.com/office-staff/endo-advantage/"
       },
       "rems": true,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -64371,6 +65321,12 @@
           "type": "manufacturer",
           "date_checked": "2026-10-31",
           "note": "verification: CVS Specialty"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125338",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA BLA125338"
         }
       ],
       "confidence": "high",
@@ -64591,9 +65547,11 @@
       "brand": "Xospata",
       "generic": "gilteritinib",
       "manufacturer": "Astellas",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2018-11-28",
+      "indication": "XOSPATA is a kinase inhibitor indicated for the treatment of adult patients who have relapsed or refractory acute myeloid leukemia (AML) with a FLT3 mutation as detected by an FDA-approved test.",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "0469-1425-21",
         "0469-1425-90"
@@ -64624,7 +65582,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -64686,6 +65644,12 @@
           "type": "pbm",
           "date_checked": "2026-10-30",
           "note": "cross-reference: Onco360"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211349",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA211349"
         }
       ],
       "confidence": "medium",
@@ -65640,7 +66604,7 @@
       "generic": "immune globulin intravenous (human)-dira 10% liquid",
       "manufacturer": "Biotest AG",
       "approval_date": null,
-      "indication": null,
+      "indication": "YIMMUGO (immune globulin intravenous, human \u2013 dira), is a 10% immune globulin liquid, indicated for the treatment of primary humoral immunodeficiency (PI) including but not limited to the humoral immune defect in congenital agammaglobulinemia, common variable immunodeficiency (CVID), X-linked agammaglobulinemia (XLA), Wiskott-Aldrich syndrome, and severe combined immunodeficiencies (SCID) in patie",
       "dosage_forms": [],
       "ndcs": [
         "70573-605-01",
@@ -65683,7 +66647,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -65785,9 +66749,11 @@
       "brand": "Yonsa",
       "generic": "abiraterone acetate (micronized)",
       "manufacturer": "Sun",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2018-05-22",
+      "indication": "YONSA is indicated in combination with methylprednisolone for the treatment of patients with metastatic castration-resistant prostate cancer.",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "47335-401-81"
       ],
@@ -65817,7 +66783,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -65849,6 +66815,12 @@
           "type": "pharmacy",
           "date_checked": "2026-10-29",
           "note": "CVS Specialty"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=210308",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA210308"
         }
       ],
       "confidence": "medium",
@@ -65865,9 +66837,11 @@
       "brand": "Yorvipath",
       "generic": "palopegteriparatide",
       "manufacturer": "Ascendis Pharma, Endocrinology, Inc.",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2024-08-09",
+      "indication": "YORVIPATH is indicated for the treatment of hypoparathyroidism in adults.",
+      "dosage_forms": [
+        "solution subcutaneous"
+      ],
       "ndcs": [
         "73362-100-01",
         "73362-101-01",
@@ -65896,7 +66870,7 @@
         "url": "https://yorvipath.com/your-treatment-journey-and-support-with-asap/"
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -65940,6 +66914,12 @@
           "type": "manufacturer",
           "date_checked": "2026-10-31",
           "note": "verification: Orsini Specialty Pharmacy"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=216490",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA216490"
         }
       ],
       "confidence": "high",
@@ -66505,9 +67485,11 @@
       "brand": "Zegfrovy",
       "generic": "sunvozertinib",
       "manufacturer": "AstraZeneca",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2025-07-02",
+      "indication": "1. INDICATIONS AND USAGE ZEGFROVY is indicated for the treatment of adult patients with locally advanced or metastatic non-small cell lung cancer (NSCLC) with epidermal growth factor receptor (EGFR) exon 20 insertion mutations, as detected by an FDA-approved test [see Dosage and Administration (2.1) ] , whose disease has progressed on or after platinum-based chemotherapy.",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "84694-101-01",
         "84694-102-01"
@@ -66524,7 +67506,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -66538,6 +67520,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Onco360 (BrightSpring)"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219839",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA219839"
         }
       ],
       "confidence": "medium",
@@ -66877,7 +67865,7 @@
       "generic": "alpha1-proteinase inhibitor (human)",
       "manufacturer": "CSL Behring LLC",
       "approval_date": null,
-      "indication": null,
+      "indication": "ZEMAIRA is an alpha 1 -proteinase inhibitor (A 1 -PI) indicated for chronic augmentation and maintenance therapy in adults with A 1 -PI deficiency and clinical evidence of emphysema.",
       "dosage_forms": [],
       "ndcs": [
         "0053-7201-02",
@@ -66910,7 +67898,7 @@
         "url": null
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -67229,9 +68217,11 @@
       "brand": "Zepzelca",
       "generic": "lurbinectedin",
       "manufacturer": "Jazz",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2020-06-15",
+      "indication": "ZEPZELCA is an alkylating drug indicated: \u2022 in combination with atezolizumab or atezolizumab and hyaluronidase-tqjs, for the maintenance treatment of adult patients with extensive-stage small cell lung cancer whose disease has not progressed after first-line induction therapy with atezolizumab or atezolizumab and hyaluronidase-tqjs, carboplatin and etoposide.",
+      "dosage_forms": [
+        "powder intravenous"
+      ],
       "ndcs": [
         "68727-712-01"
       ],
@@ -67254,7 +68244,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": true,
       "controlled_substance": false,
       "sources": [
         {
@@ -67280,6 +68270,12 @@
           "type": "pbm",
           "date_checked": "2026-10-29",
           "note": "Health Alliance"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=213702",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA213702"
         }
       ],
       "confidence": "medium",
@@ -67930,9 +68926,11 @@
       "brand": "Ztalmy",
       "generic": "ganaxolone",
       "manufacturer": "Immedica Pharma US Inc",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2022-03-18",
+      "indication": "ZTALMY is indicated for the treatment of seizures associated with cyclin-dependent kinase-like 5 (CDKL5) deficiency disorder (CDD) in patients 2 years of age and older.",
+      "dosage_forms": [
+        "suspension oral"
+      ],
       "ndcs": [
         "81583-100-01"
       ],
@@ -67952,7 +68950,7 @@
         "url": null
       },
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": true,
       "sources": [
         {
@@ -67996,6 +68994,12 @@
           "type": "press_release",
           "date_checked": "2026-10-31",
           "note": "verification: Orsini Specialty Pharmacy (exclusive)"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215904",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA215904"
         }
       ],
       "confidence": "medium",
@@ -68180,9 +69184,11 @@
       "brand": "Zydelig",
       "generic": "idelalisib",
       "manufacturer": "Gilead Sciences",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2014-07-23",
+      "indication": "Zydelig is indicated, in combination with rituximab, for the treatment of patients with relapsed chronic lymphocytic leukemia (CLL) for whom rituximab alone would be considered appropriate therapy due to other co-morbidities.",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "61958-1701-1",
         "61958-1702-1"
@@ -68255,7 +69261,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -68317,6 +69323,12 @@
           "type": "other",
           "date_checked": "2026-10-30",
           "note": "cross-reference: Avella Specialty Pharmacy"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=205858",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA205858"
         }
       ],
       "confidence": "medium",
@@ -68333,9 +69345,11 @@
       "brand": "Zykadia",
       "generic": "ceritinib",
       "manufacturer": "Novartis",
-      "approval_date": null,
-      "indication": null,
-      "dosage_forms": [],
+      "approval_date": "2019-03-18",
+      "indication": "ZYKADIA \u00ae is indicated for the treatment of adult patients with metastatic non-small cell lung cancer (NSCLC) whose tumors are anaplastic lymphoma kinase (ALK)-positive as detected by an FDA-approved test [see Dosage and Administration (2.1)] .",
+      "dosage_forms": [
+        "tablet oral"
+      ],
       "ndcs": [
         "0078-0694-48",
         "0078-0694-84"
@@ -68373,7 +69387,7 @@
       ],
       "hub_program": null,
       "rems": false,
-      "cold_chain": null,
+      "cold_chain": false,
       "controlled_substance": false,
       "sources": [
         {
@@ -68417,6 +69431,12 @@
           "type": "pharmacy",
           "date_checked": "2026-10-29",
           "note": "CVS Specialty"
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211225",
+          "type": "fda",
+          "date_checked": "2026-12-02",
+          "note": "Drugs@FDA NDA211225"
         }
       ],
       "confidence": "medium",
