@@ -2,7 +2,7 @@
   "meta": {
     "name": "LDD Watch",
     "description": "Limited-distribution drug directory: which specialty pharmacies can dispense each drug.",
-    "last_updated": "2026-10-31",
+    "last_updated": "2026-12-07",
     "disclaimer": "Public information compiled from manufacturer, pharmacy, and FDA sources. Verify with the manufacturer or pharmacy before relying on it for a patient."
   },
   "drugs": [
@@ -68904,6 +68904,151 @@
       "verified_date": null,
       "next_review_date": "2027-01-27",
       "notes": "Bulk-loaded from 7 public LDD list row(s) on 2026-10-29. Pharmacy list = union of lists that carry it; confirm exclusivity and current network on the manufacturer HCP page. Cross-ref 2026-10-30: TRICARE Mar 2024 list names seven pharmacies; not on the Oct 2026 list. Broad network (generic abiraterone available).",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "pimicotinib",
+      "brand": "Pimjetmi",
+      "generic": "pimicotinib",
+      "manufacturer": "EMD Serono (Merck KGaA, Darmstadt, Germany)",
+      "approval_date": "2026-11-10",
+      "indication": "Treatment of adult patients with symptomatic tenosynovial giant cell tumor (TGCT) for which surgical resection may cause worsening functional limitations or severe morbidity.",
+      "dosage_forms": [
+        "capsule oral 25 mg"
+      ],
+      "ndcs": [],
+      "distribution_type": "limited_network",
+      "pharmacies": [
+        {
+          "name": "Onco360",
+          "phone": null,
+          "fax": null,
+          "enrollment_url": "https://onco360.com",
+          "notes": "Onco360 press release 2026-11-18: 'selected by EMD Serono' as a national pharmacy partner; no exclusivity language."
+        },
+        {
+          "name": "Biologics by McKesson",
+          "phone": null,
+          "fax": null,
+          "enrollment_url": "https://biologics.mckesson.com",
+          "notes": "Biologics announcement page titled 'PIMJETMI ... Available at Biologics by McKesson'; page body could not be read in this run (client error), so wording is from the title only."
+        }
+      ],
+      "hub_program": null,
+      "rems": false,
+      "cold_chain": false,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://www.globenewswire.com/news-release/2026/11/18/3406182/0/en/onco360-has-been-selected-as-a-national-pharmacy-partner-for-pimjetmi-pimicotinib.html",
+          "type": "press_release",
+          "date_checked": "2026-12-07",
+          "note": "Onco360 'selected by EMD Serono for PIMJETMI' as a national pharmacy partner; no 'exclusive' or 'limited distribution' wording; no other pharmacy named."
+        },
+        {
+          "url": "https://biologics.mckesson.com/pimjetmi-pimicotinib-fda-approved-for-tenosynovial-giant-cell-tumor-tgct-available-at-biologics-by-mckesson/",
+          "type": "pharmacy",
+          "date_checked": "2026-12-07",
+          "note": "Title: 'PIMJETMI (pimicotinib), FDA-Approved for TGCT, Available at Biologics by McKesson'. Body not readable this run."
+        },
+        {
+          "url": "https://www.emdserono.com/us-en/pi/pimjetmi-pi.pdf",
+          "type": "manufacturer",
+          "date_checked": "2026-12-07",
+          "note": "PI rev 11/2026: 25 mg capsules, 50 mg once daily; carton NDC 44087-6100-6 (2 x 30 capsules); room temperature; no REMS, no boxed warning; 'Manufactured for EMD Serono, Inc.' No pharmacy or distributor named."
+        },
+        {
+          "url": "https://www.pimjetmi.com/us-en/home",
+          "type": "manufacturer",
+          "date_checked": "2026-12-07",
+          "note": "Product site states 'No REMS program is required'; no access, specialty pharmacy, hub or ordering content found on the page."
+        },
+        {
+          "url": "https://www.emdgroup.com/en/news/pimicotinib-fda-approval-11-10-2026.html",
+          "type": "press_release",
+          "date_checked": "2026-12-07",
+          "note": "Merck KGaA / EMD Serono approval release 2026-11-10; no distribution or pharmacy language."
+        }
+      ],
+      "confidence": "medium",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-03-07",
+      "notes": "Drafted 2026-12-07 from issue #18. Two pharmacy announcements (Onco360 press release; Biologics by McKesson page title) -> limited_network, medium. Neither claims exclusivity. No manufacturer HCP access page found naming the network; the pimjetmi.com nav/HCP components were not rendered in this run, so an HCP access page may exist - check before verifying. Sister CSF-1R products: Turalio is Biologics-exclusive, Romvimza is Biologics + Onco360 (existing records). Pharmacy phone/fax left null (not printed on cited pages); the existing Romvimza/Turalio records carry Onco360 and Biologics contact numbers. NDC 44087-6100-6 printed in PI section 16 - confirm in NDC directory before adding (openFDA not queried). Approval date 2026-11-10 from the Merck release; issue lists 2026-11-10 for NDA220414.",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "phenylephrine-in-sodium-chloride-inforlife",
+      "brand": "Phenylephrine Hydrochloride in Sodium Chloride",
+      "generic": "phenylephrine hydrochloride in sodium chloride injection",
+      "manufacturer": "Inforlife",
+      "approval_date": "2026-11-16",
+      "indication": "Phenylephrine premixed IV solution (vasopressor); indication text not read this run - see Drugs@FDA NDA215783.",
+      "dosage_forms": [
+        "solution injection intravenous 100 mg/250 mL (400 mcg/mL)"
+      ],
+      "ndcs": [],
+      "distribution_type": "open",
+      "pharmacies": [],
+      "hub_program": null,
+      "rems": false,
+      "cold_chain": null,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?ApplNo=215783&event=overview.process",
+          "type": "fda",
+          "date_checked": "2026-12-07",
+          "note": "Drugs@FDA NDA215783: PHENYLEPHRINE HYDROCHLORIDE IN SODIUM CHLORIDE, Inforlife, solution/injection, 100MG/250ML (400MCG/ML), approved 11/16/2026, Type 5 new formulation/new manufacturer, prescription, RLD: No."
+        }
+      ],
+      "confidence": "medium",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-06-05",
+      "notes": "Drafted 2026-12-07 from issue #18. Hospital-administered ready-to-use IV vasopressor premix (505(b)(2), Type 5) sold through wholesalers; not a specialty-pharmacy product. Classified open per the non-specialty rule from the FDA source alone. No label or NDCs read; openFDA not queried.",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "rivaroxaban-auson",
+      "brand": "Aususvar",
+      "generic": "rivaroxaban",
+      "manufacturer": "Auson Pharmaceuticals Inc",
+      "approval_date": "2026-11-18",
+      "indication": "Rivaroxaban (factor Xa inhibitor anticoagulant); new dosage form 505(b)(2) NDA - indication text not read this run.",
+      "dosage_forms": [],
+      "ndcs": [],
+      "distribution_type": "open",
+      "pharmacies": [],
+      "hub_program": null,
+      "rems": false,
+      "cold_chain": false,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://www.fda.gov/media/191370/download",
+          "type": "fda",
+          "date_checked": "2026-12-07",
+          "note": "FDA CY2025 CDER approvals list: 'NDA 217062 (1) AUSUSVAR RIVAROXABAN AUSON PHARMACEUTICALS INC S 5/20/2025 Y' - (1) = tentative approval; 505(b)(2) = Y."
+        },
+        {
+          "url": "https://www.value.today/drug-approvals",
+          "type": "other",
+          "date_checked": "2026-12-07",
+          "note": "Lists NDA217062, held by AUSON PHARM, as an NDA approval dated 2026-11-18 (no drug name given)."
+        }
+      ],
+      "confidence": "medium",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-06-05",
+      "notes": "Drafted 2026-12-07 from issue #18, which listed brand/generic as (unknown) for NDA217062. FDA's CY2025 approvals list ties NDA217062 to AUSUSVAR (rivaroxaban), Auson Pharmaceuticals, TENTATIVELY approved 2025-05-20; the 2026-11-18 action in the issue is presumably the full approval after tentative status, but the Drugs@FDA page for 217062 was blocked this run, so confirm the action type, dosage form and date there before merging. Oral anticoagulant in a new dosage form (505(b)(2)) -> ordinary retail product, open, medium. Existing record rivaroxaban-oral-suspension (YULZETY) is a different sponsor's product.",
       "inactive": false,
       "inactive_reason": null
     }
