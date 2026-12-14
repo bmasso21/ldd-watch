@@ -2,7 +2,7 @@
   "meta": {
     "name": "LDD Watch",
     "description": "Limited-distribution drug directory: which specialty pharmacies can dispense each drug.",
-    "last_updated": "2026-10-31",
+    "last_updated": "2026-12-14",
     "disclaimer": "Public information compiled from manufacturer, pharmacy, and FDA sources. Verify with the manufacturer or pharmacy before relying on it for a patient."
   },
   "drugs": [
@@ -68904,6 +68904,116 @@
       "verified_date": null,
       "next_review_date": "2027-01-27",
       "notes": "Bulk-loaded from 7 public LDD list row(s) on 2026-10-29. Pharmacy list = union of lists that carry it; confirm exclusivity and current network on the manufacturer HCP page. Cross-ref 2026-10-30: TRICARE Mar 2024 list names seven pharmacies; not on the Oct 2026 list. Broad network (generic abiraterone available).",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "ribitol",
+      "brand": "Welgemda",
+      "generic": "ribitol",
+      "manufacturer": "ML Bio Solutions Inc (BridgeBio Pharma)",
+      "approval_date": "2026-11-23",
+      "indication": "Treatment of limb-girdle muscular dystrophy type 2I/R9 (LGMD2I/R9, FKRP-related) in adult and pediatric patients weighing at least 30 kg.",
+      "dosage_forms": [
+        "for oral solution (granules in single-dose packets, 9 g and 12 g)"
+      ],
+      "ndcs": [],
+      "distribution_type": "exclusive",
+      "pharmacies": [
+        {
+          "name": "PANTHERx Rare",
+          "phone": "1-866-893-5436",
+          "fax": "1-866-707-0025",
+          "enrollment_url": "https://welgemda.forgingbridges.com/hcp/start",
+          "notes": "Dedicated Welgemda line 1-866-8WELGEM (1-866-893-5436), Mon-Fri 8 AM-8 PM ET. Fax Start Form to 1-866-707-0025 or ePrescribe to PANTHERx NPI 1750843314 (1120 Stevenson Mill Rd, Ste 400, Coraopolis, PA 15108). Ships to patient home within 48 h of coverage confirmation."
+        }
+      ],
+      "hub_program": {
+        "name": "ForgingBridges",
+        "phone": null,
+        "url": "https://welgemda.forgingbridges.com"
+      },
+      "rems": false,
+      "cold_chain": false,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://welgemda.forgingbridges.com/hcp/frequently-asked-questions",
+          "type": "manufacturer",
+          "date_checked": "2026-12-14",
+          "note": "BridgeBio HCP FAQ: 'PANTHERx is the exclusive specialty pharmacy for Welgemda (ribitol), meaning it is the only specialty pharmacy through which patients can obtain the medication.'"
+        },
+        {
+          "url": "https://welgemda.forgingbridges.com/hcp/start",
+          "type": "manufacturer",
+          "date_checked": "2026-12-14",
+          "note": "BridgeBio HCP start page: 'PANTHERx is the exclusive specialty pharmacy for Welgemda (ribitol)'; fax/ePrescribe instructions, phone, fax, NPI, address."
+        },
+        {
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+          "type": "fda",
+          "date_checked": "2026-12-14",
+          "note": "FDA press release 2026-11-23: oral solution twice daily; manufactured by ML Bio Solutions Inc, distributed by BridgeBio Pharma."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1743881/000174388126000050/bbiowelgemdapdufa-ex991.htm",
+          "type": "press_release",
+          "date_checked": "2026-12-14",
+          "note": "BridgeBio approval release 2026-11-23: immediate U.S. launch; ForgingBridges patient support program."
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-03-14",
+      "notes": "Drafted 2026-12-14 from issue #20 (NDA220905). Manufacturer HCP site names PANTHERx Rare as the exclusive SP with 'only specialty pharmacy' language. No REMS mentioned on manufacturer or FDA pages. Copay, QuickStart, Bridge and PAP programs offered via ForgingBridges (enrollment in ForgingBridges not required to prescribe). Room-temperature storage per drugs.com label summary. ndcs empty: openFDA unreachable (proxy 403); Drugs@FDA blocked this run. Weight-based dosing 9 g BID (30-50 kg) / 12 g BID (>50 kg).",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "doxycycline-hyclate-er-paste",
+      "brand": "Bacfenssi",
+      "generic": "doxycycline hyclate extended-release paste (D-PLEX100)",
+      "manufacturer": "PolyPid Ltd (U.S. commercialization: Azurity Pharmaceuticals)",
+      "approval_date": "2026-11-24",
+      "indication": "To reduce the occurrence of surgical site infections (SSIs) in adults and pediatric patients weighing 45 kg or more undergoing colorectal surgery with incision lengths greater than 20 cm.",
+      "dosage_forms": [
+        "extended-release paste, 63 mg doxycycline hyclate per vial, applied into the surgical site at wound closure"
+      ],
+      "ndcs": [],
+      "distribution_type": "open",
+      "pharmacies": [],
+      "hub_program": null,
+      "rems": false,
+      "cold_chain": null,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://investors.polypid.com/news-releases/news-release-details/polypid-announces-fda-approval-bacfenssir-d-plex100-reduce",
+          "type": "manufacturer",
+          "date_checked": "2026-12-14",
+          "note": "PolyPid approval release 2026-11-24: applied into the surgical site at wound closure; U.S. launch by partner Azurity expected early 2027 via a footprint of 1,700+ hospitals; no pharmacy, hub or REMS language."
+        },
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1611842/000121390026123719/ea031349501ex99-1.htm",
+          "type": "press_release",
+          "date_checked": "2026-12-14",
+          "note": "Same release filed as 6-K exhibit 99.1."
+        },
+        {
+          "url": "https://www.biospace.com/press-releases/polypid-announces-exclusive-partnership-with-azurity-pharmaceuticals-for-the-commercialization-of-d-plex%E2%82%81%E2%82%80%E2%82%80-in-the-u-s-and-canada",
+          "type": "press_release",
+          "date_checked": "2026-12-14",
+          "note": "2026-07-21: Azurity holds exclusive U.S./Canada commercialization rights; no distribution channel detail."
+        }
+      ],
+      "confidence": "medium",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-06-12",
+      "notes": "Drafted 2026-12-14 from issue #20 (NDA220740). Intraoperative, surgeon-applied hospital product (not dispensed by a pharmacy to a patient); treated as hospital-administered/open per RESEARCH_PROMPT non-specialty rule. Not yet launched: Azurity launch expected early 2027 - re-check distributor/wholesaler details at launch. ndcs empty: openFDA unreachable (proxy 403); Drugs@FDA blocked this run, so NDA number carried from the issue. Storage not read (cold_chain null).",
       "inactive": false,
       "inactive_reason": null
     }
