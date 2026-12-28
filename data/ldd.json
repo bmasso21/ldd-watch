@@ -2,7 +2,7 @@
   "meta": {
     "name": "LDD Watch",
     "description": "Limited-distribution drug directory: which specialty pharmacies can dispense each drug.",
-    "last_updated": "2026-10-31",
+    "last_updated": "2026-12-28",
     "disclaimer": "Public information compiled from manufacturer, pharmacy, and FDA sources. Verify with the manufacturer or pharmacy before relying on it for a patient."
   },
   "drugs": [
@@ -68904,6 +68904,330 @@
       "verified_date": null,
       "next_review_date": "2027-01-27",
       "notes": "Bulk-loaded from 7 public LDD list row(s) on 2026-10-29. Pharmacy list = union of lists that carry it; confirm exclusivity and current network on the manufacturer HCP page. Cross-ref 2026-10-30: TRICARE Mar 2024 list names seven pharmacies; not on the Oct 2026 list. Broad network (generic abiraterone available).",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "pegfilgrastim-ynes",
+      "brand": "Nylaspeg",
+      "generic": "pegfilgrastim-ynes",
+      "manufacturer": "Qilu Pharmaceutical Co., Ltd.",
+      "approval_date": "2026-12-15",
+      "indication": "Biosimilar to Neulasta (pegfilgrastim): decrease the incidence of infection, as manifested by febrile neutropenia, in patients with non-myeloid malignancies receiving myelosuppressive anti-cancer drugs (BLA761518).",
+      "dosage_forms": [
+        "injection, solution (single-dose prefilled syringe)"
+      ],
+      "ndcs": [],
+      "distribution_type": "open",
+      "pharmacies": [],
+      "hub_program": null,
+      "rems": false,
+      "cold_chain": true,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://www.fda.gov/drugs/biosimilars/biosimilar-product-information",
+          "type": "fda",
+          "date_checked": "2026-12-28",
+          "note": "FDA Biosimilar Product Information table (content current 12/16/2026): 'Nylaspeg (pegfilgrastim-ynes)', approved December 2026, reference product Neulasta (pegfilgrastim). Only source found for the -ynes suffix."
+        },
+        {
+          "url": "https://flcube.com/qilu-pharmaceuticals-nylaspeg-prefilled-syringe-wins-fda-approval-pegfilgrastim-to-reduce-infection-risk-in-chemotherapy-induced-neutropenia/",
+          "type": "other",
+          "date_checked": "2026-12-28",
+          "note": "Trade report of Qilu's announcement (2026-12-21): prefilled syringe; prior approvals in China, EU, UK; no US partner, launch date or distribution details disclosed."
+        },
+        {
+          "url": "https://www.karmactive.com/december-2026-biosimilar-approvals-eylea-prolia-simponi-neulasta/",
+          "type": "other",
+          "date_checked": "2026-12-28",
+          "note": "Secondary roundup: Nylaspeg approved December 15; 'no timing has been announced' for US launch; no US partner named."
+        }
+      ],
+      "confidence": "medium",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-06-26",
+      "notes": "Neulasta biosimilar (ninth US pegfilgrastim biosimilar). Classified open like the pegfilgrastim biosimilars already on file (e.g. Fylnetra): clinic/hospital-administered G-CSF sold through wholesalers and widely stocked specialty pharmacies, no LDD list or press release names a specialty pharmacy network. Not yet launched in the US; no US commercialization partner disclosed as of 2026-12-28. Drugs@FDA and the FDA label were unreachable this run (fetch blocked), so dosage strength and NDCs are unconfirmed; ndcs left empty (openFDA 403). Re-check at US launch for distributor/partner details.",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "ianalumab",
+      "brand": "Khondaya",
+      "generic": "ianalumab-bdux",
+      "manufacturer": "Novartis Pharmaceuticals Corporation",
+      "approval_date": "2026-12-14",
+      "indication": "Treatment of severe Sj\u00f6gren's disease in adults (BLA761479). First targeted/approved therapy for Sj\u00f6gren's disease.",
+      "dosage_forms": [
+        "injection, solution: 300 mg/2 mL single-dose prefilled pen",
+        "injection, solution: 300 mg/2 mL (150 mg/mL) single-dose prefilled syringe"
+      ],
+      "ndcs": [],
+      "distribution_type": "unknown",
+      "pharmacies": [],
+      "hub_program": {
+        "name": "Novartis Patient Support (KHONDAYA)",
+        "phone": "833-546-6321",
+        "url": "https://support.khondaya.com"
+      },
+      "rems": false,
+      "cold_chain": true,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://www.cdn.fuse.novartis.com/FA-11601647_NPS_KDA_HCP_Start_Form_Digital_10-26/FA-11601647.PDF",
+          "type": "manufacturer",
+          "date_checked": "2026-12-28",
+          "note": "Novartis Patient Support KHONDAYA HCP Start Form (10/26): blank 'Preferred Specialty Pharmacy' / fax / phone fields, no pharmacy named; 'Please note: A patient's health plan may dictate a specific specialty pharmacy.' No 'available only through' or limited-network language. Fax to Novartis Patient Support 800-794-1420; questions 833-KHONDA1 (833-546-6321). Co-Pay Plus and Bridge Program (free drug up to 12 months) described. Sig: 300 mg SC every 4 weeks."
+        },
+        {
+          "url": "https://www.khondaya-hcp.com/",
+          "type": "manufacturer",
+          "date_checked": "2026-12-28",
+          "note": "HCP site: indication, safety, links to Start Form and support.khondaya.com; no specialty pharmacy, distribution or 'how to obtain' statement."
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/761479Orig1s000ltr.pdf",
+          "type": "fda",
+          "date_checked": "2026-12-28",
+          "note": "FDA approval letter BLA761479: Khondaya (ianalumab-bdux) 300 mg/2.0 mL prefilled syringe and prefilled pen; e-signed 12/15/2026; 2-8 C storage, 18-month dating; no REMS language in the extracted pages (page 1 and page 4 not captured)."
+        },
+        {
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b91656b2-3cbd-4b69-a716-80afd2095495",
+          "type": "fda",
+          "date_checked": "2026-12-28",
+          "note": "DailyMed label (updated 2026-12-14): Novartis Pharmaceuticals Corporation; 300 mg/2 mL prefilled pen and prefilled syringe; 300 mg SC every 4 weeks; patient or caregiver may self-inject after training, first dose under HCP supervision; refrigerate 2-8 C; NDCs in header 0078-1553-68, 0078-1553-69, 0078-1553-96, 0078-1553-97; no boxed warning, no REMS."
+        },
+        {
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+          "type": "fda",
+          "date_checked": "2026-12-28",
+          "note": "FDA press release 2026-12-15: approval granted to Novartis Pharmaceuticals Corporation; no availability statement."
+        },
+        {
+          "url": "https://finance.yahoo.com/healthcare/articles/novartis-receives-fda-approval-khondaya-060000016.html",
+          "type": "press_release",
+          "date_checked": "2026-12-28",
+          "note": "Novartis approval release (Basel, 2026-12-15): NEPTUNUS-1/-2 basis; no launch date, pharmacy or distribution statement."
+        }
+      ],
+      "confidence": "low",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-03-28",
+      "notes": "Self-administered subcutaneous biologic dispensed through specialty pharmacy, but no manufacturer, pharmacy or press-release source names a specialty pharmacy network as of 2026-12-28 -> unknown / low. The Novartis start form's free-text 'Preferred Specialty Pharmacy' field and 'health plan may dictate a specific specialty pharmacy' wording suggest an open specialty network (like other Novartis self-injectables) rather than an LDD, but that is an inference; no LDD list (Onco360, Biologics, Optum, CVS, Accredo, Walgreens) carries it yet. Approval date: Drugs@FDA/issue feed 2026-12-14; FDA approval letter e-signed and FDA/Novartis press releases dated 2026-12-15. NDCs from the DailyMed header are noted in sources but ndcs left empty pending openFDA (403 this run). Re-check in 90 days for a Novartis specialty pharmacy network flashcard (Novartis publishes these for Kisqali etc.) and payer LDD lists.",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "sodium-dichloroacetate",
+      "brand": "Kindosys",
+      "generic": "sodium dichloroacetate",
+      "manufacturer": "Saol Therapeutics Inc. (Saol International Development Limited)",
+      "approval_date": "2026-12-11",
+      "indication": "Treatment of primary pyruvate dehydrogenase complex deficiency (PDCD) in adult and pediatric patients (NDA218679). First FDA-approved treatment for PDCD.",
+      "dosage_forms": [
+        "oral solution 50 mg/mL (120 mL bottle); oral or via enteral tube"
+      ],
+      "ndcs": [],
+      "distribution_type": "exclusive",
+      "pharmacies": [
+        {
+          "name": "AnovoRx",
+          "phone": "1-844-288-5007",
+          "fax": "1-855-813-2039",
+          "enrollment_url": "https://anovorx.com/prescribers/",
+          "notes": "Named by Saol as the specialty pharmacy through which Kindosys 'is expected to be available ... beginning in the spring of 2027'. Phone/fax/enrollment URL are AnovoRx's general intake numbers from the repository pharmacy directory (anovorx.com/contact-us), not from a Kindosys-specific page."
+        }
+      ],
+      "hub_program": {
+        "name": "Kindosys CONNECT",
+        "phone": "1-833-510-6523",
+        "url": null
+      },
+      "rems": false,
+      "cold_chain": true,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://saolrx.com/saol-therapeutics-announces-kindosys/",
+          "type": "press_release",
+          "date_checked": "2026-12-28",
+          "note": "Saol approval release (2026-12-14), verbatim: 'Kindosys is expected to be available through AnovoRx, a specialty pharmacy, beginning in the spring of 2027.' Kindosys CONNECT (1-833-510-6523) supports the required GSTZ1 dose-determining genetic test, insurance and home delivery; 'Saol is committed to uninterrupted access for every patient currently living with PDCD'; OLE/expanded-access patients continue without interruption. Product site: Kindosys.com (no HCP access page found yet)."
+        },
+        {
+          "url": "https://www.prnewswire.com/news-releases/saol-therapeutics-announces-fda-approval-of-kindosys-sodium-dichloroacetate-oral-solution-the-first-and-only-fda-approved-treatment-for-primary-pyruvate-dehydrogenase-complex-deficiency-pdcd-302966603.html",
+          "type": "press_release",
+          "date_checked": "2026-12-28",
+          "note": "Same release on PR Newswire (2026-12-14)."
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218679Orig1s000lbl.pdf",
+          "type": "fda",
+          "date_checked": "2026-12-28",
+          "note": "FDA label (Revised 12/2026): oral solution 50 mg/mL, strawberry-flavored, 120 mL PET bottle NDC 70257-605-12; store refrigerated 2-8 C, do not freeze, discard 35 days after opening; dosing individualized by weight and GSTZ1 haplotype ('An FDA-authorized GSTZ1 haplotype test is not currently available'); no boxed warning, no REMS; Manufactured for Saol Therapeutics Inc., Roswell, GA."
+        },
+        {
+          "url": "https://jbiznews.com/saol-expects-first-approved-treatment-for-primary-pdcd-to-be-available-in-spring-2027/",
+          "type": "other",
+          "date_checked": "2026-12-28",
+          "note": "Secondary report: FDA approved 2026-12-11; available through AnovoRx in spring 2027; no launch date or price disclosed."
+        }
+      ],
+      "confidence": "medium",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-03-28",
+      "notes": "Manufacturer press release names exactly one specialty pharmacy (AnovoRx, rare-disease exclusive SP) with no second pharmacy and no wholesaler/any-pharmacy language -> exclusive. Confidence medium because the only distribution source is the press release; no kindosys.com HCP access page exists yet (launch expected spring 2027). Ultra-rare (about 1,000 known US patients per secondary coverage). Approval date 2026-12-11 per issue feed and JBizNews; the release is dated 2026-12-14 and the label prints only 12/2026. NDC 70257-605-12 is printed in the label; ndcs left empty pending openFDA (403 this run). Re-check at launch for the AnovoRx Kindosys referral form and any Kindosys CONNECT URL.",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "golimumab-akft",
+      "brand": "Gomosdi",
+      "generic": "golimumab-akft",
+      "manufacturer": "Alvotech USA Inc. (US commercialization: Teva Pharmaceuticals)",
+      "approval_date": "2026-12-04",
+      "indication": "Biosimilar to Simponi (golimumab), subcutaneous: rheumatoid arthritis, psoriatic arthritis, ankylosing spondylitis, ulcerative colitis per the reference product (BLA761462).",
+      "dosage_forms": [
+        "injection, solution for subcutaneous use: 50 mg/0.5 mL single-dose prefilled syringe and autoinjector",
+        "injection, solution for subcutaneous use: 100 mg/mL single-dose prefilled syringe and autoinjector"
+      ],
+      "ndcs": [],
+      "distribution_type": "unknown",
+      "pharmacies": [],
+      "hub_program": null,
+      "rems": false,
+      "cold_chain": true,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://www.alvotech.com/newsroom/alvotech-receives-u-s-fda-approval-for-avt05-its-biosimilar-to-simponi-and-simponi-aria",
+          "type": "press_release",
+          "date_checked": "2026-12-28",
+          "note": "Alvotech approval release 2026-12-04: 'GOMOSDI is approved for subcutaneous use as a 50 mg/0.5 mL and a 100 mg/mL solution in a single-dose pre-filled syringe and a single dose autoinjector'; 'Teva Pharmaceuticals has exclusive commercialization rights to AVT05 in the U.S.'; no launch date, no pharmacy or distribution statement."
+        },
+        {
+          "url": "https://www.morningstar.com/news/globe-newswire/1001315591/alvotech-to-appeal-us-preliminary-injunction-decision-relating-to-avt05",
+          "type": "press_release",
+          "date_checked": "2026-12-28",
+          "note": "Alvotech release 2026-11-26: US District Court for the Eastern District of Virginia granted Janssen's preliminary injunction relating to AVT05 (US Patent 10,421,986, a filtration-process patent); Alvotech appealing to the Federal Circuit."
+        },
+        {
+          "url": "https://www.fda.gov/drugs/biosimilars/biosimilar-product-information",
+          "type": "fda",
+          "date_checked": "2026-12-28",
+          "note": "FDA Biosimilar Product Information table: 'Gomosdi and Gomosdi VICI (golimumab-afkt)', December 2026, reference Simponi and Simponi Aria. Note: FDA table prints the suffix as -afkt; Drugs@FDA feed (issue), Alvotech and Drugs.com use -akft."
+        },
+        {
+          "url": "https://www.drugs.com/history/gomosdi.html",
+          "type": "other",
+          "date_checked": "2026-12-28",
+          "note": "Drugs.com: first approved 2026-12-04; Alvotech and Teva; golimumab-akft; four SC presentations listed as biosimilar (not interchangeable); second Simponi biosimilar after Immgolis (golimumab-sldi, 2026-05-15)."
+        }
+      ],
+      "confidence": "low",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-03-28",
+      "notes": "Self-injected anti-TNF biosimilar; not launched. A preliminary injunction (E.D. Va., Nov 2026, under appeal) currently blocks US entry per secondary coverage; Alvotech's own release does not state what the injunction bars. Teva holds exclusive US commercialization rights; Teva/Alvotech biosimilars on file (e.g. Selarsdi) are open-network specialty, but no Teva distribution statement exists for Gomosdi yet -> unknown / low. The reference product Simponi is open. Dosage strengths from the Alvotech release; NDCs unavailable (openFDA 403). Companion IV product Gomosdi Vici recorded separately (BLA761461). Re-check at launch or when the injunction is lifted.",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "golimumab-akft-iv",
+      "brand": "Gomosdi Vici",
+      "generic": "golimumab-akft",
+      "manufacturer": "Alvotech USA Inc. (US commercialization: Teva Pharmaceuticals)",
+      "approval_date": "2026-12-04",
+      "indication": "Biosimilar to Simponi Aria (golimumab), intravenous: rheumatoid arthritis, psoriatic arthritis, ankylosing spondylitis, polyarticular JIA per the reference product (BLA761461).",
+      "dosage_forms": [
+        "injection, solution for intravenous infusion: 50 mg/4 mL single-dose vial"
+      ],
+      "ndcs": [],
+      "distribution_type": "open",
+      "pharmacies": [],
+      "hub_program": null,
+      "rems": false,
+      "cold_chain": true,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://www.alvotech.com/newsroom/alvotech-receives-u-s-fda-approval-for-avt05-its-biosimilar-to-simponi-and-simponi-aria",
+          "type": "press_release",
+          "date_checked": "2026-12-28",
+          "note": "Alvotech approval release 2026-12-04: 'GOMOSDI VICI is approved as a 50 mg/4 mL solution in a single-use vial'; Teva has exclusive US commercialization rights; no launch date or distribution statement."
+        },
+        {
+          "url": "https://www.fda.gov/drugs/biosimilars/biosimilar-product-information",
+          "type": "fda",
+          "date_checked": "2026-12-28",
+          "note": "FDA Biosimilar Product Information table: 'Gomosdi and Gomosdi VICI (golimumab-afkt)', December 2026, reference Simponi and Simponi Aria (suffix printed -afkt on this page; -akft elsewhere)."
+        },
+        {
+          "url": "https://www.morningstar.com/news/globe-newswire/1001315591/alvotech-to-appeal-us-preliminary-injunction-decision-relating-to-avt05",
+          "type": "press_release",
+          "date_checked": "2026-12-28",
+          "note": "Alvotech 2026-11-26: E.D. Va. preliminary injunction relating to AVT05 (covers both presentations per secondary coverage); appeal filed."
+        }
+      ],
+      "confidence": "medium",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-06-26",
+      "notes": "HCP-administered IV infusion (buy-and-bill) biosimilar to Simponi Aria, which is on file as open/high; classified open like other physician-administered biosimilars pre-launch (cf. Eydenzelt). Not launched; subject to the same preliminary injunction as Gomosdi. Re-check at launch for Teva distributor/specialty-distributor details.",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "denosumab-bcfi",
+      "brand": "Sybdensi",
+      "generic": "denosumab-bcfi",
+      "manufacturer": "Dr. Reddy's Laboratories SA (developed and manufactured by Alvotech)",
+      "approval_date": "2026-12-04",
+      "indication": "Biosimilar to Prolia (denosumab) 60 mg: osteoporosis and bone-loss indications per the reference product (BLA761471).",
+      "dosage_forms": [
+        "injection, solution for subcutaneous use: 60 mg/1 mL single-dose prefilled syringe"
+      ],
+      "ndcs": [],
+      "distribution_type": "open",
+      "pharmacies": [],
+      "hub_program": null,
+      "rems": false,
+      "cold_chain": true,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://www.biospace.com/press-releases/dr-reddys-receives-u-s-fda-approval-for-denosumab-biosimilars-sybdensi-and-fidoncy",
+          "type": "press_release",
+          "date_checked": "2026-12-28",
+          "note": "Dr. Reddy's approval release (Business Wire 2026-12-04, posted 2026-12-07): SYBDENSI (denosumab-bcfi) 60 mg/1 mL single-dose prefilled syringe referencing Prolia; FIDONCY (denosumab-bcfi) 120 mg/1.7 mL vial referencing Xgeva; 'will be the first biosimilars commercialized directly by Dr. Reddy's through its own commercial infrastructure in the U.S.'; 'commercialized exclusively by Dr. Reddy's in the U.S.'; Alvotech develops/manufactures (May 2024 license); no launch date, pharmacy or distribution statement."
+        },
+        {
+          "url": "https://www.fda.gov/drugs/biosimilars/biosimilar-product-information",
+          "type": "fda",
+          "date_checked": "2026-12-28",
+          "note": "FDA Biosimilar Product Information table: 'Fidoncy and Sybdensi (denosumab-drld)', December 2026, reference Prolia and Xgeva. Note: FDA table prints the suffix as -drld; Drugs@FDA feed (issue) and Dr. Reddy's release use -bcfi."
+        },
+        {
+          "url": "https://www.karmactive.com/december-2026-biosimilar-approvals-eylea-prolia-simponi-neulasta/",
+          "type": "other",
+          "date_checked": "2026-12-28",
+          "note": "Secondary roundup: Dr. Reddy's holds US rights to Sybdensi and Fidoncy; no launch date or price given."
+        }
+      ],
+      "confidence": "medium",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-06-26",
+      "notes": "HCP-administered SC denosumab (Prolia) biosimilar, typically buy-and-bill via wholesalers; classified open like the Prolia biosimilar Jubereq already on file (Osvyrti is the exception, CVS-listed). Not launched; Dr. Reddy's commercializing directly in the US, no distributor or specialty pharmacy named. Suffix discrepancy (-bcfi vs FDA table -drld) should be confirmed on Drugs@FDA/label, which were unreachable this run. Companion Xgeva biosimilar Fidoncy (120 mg/1.7 mL vial) was not in the issue and has no record. NDCs unavailable (openFDA 403).",
       "inactive": false,
       "inactive_reason": null
     }
