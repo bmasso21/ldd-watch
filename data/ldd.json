@@ -2,7 +2,7 @@
   "meta": {
     "name": "LDD Watch",
     "description": "Limited-distribution drug directory: which specialty pharmacies can dispense each drug.",
-    "last_updated": "2026-10-31",
+    "last_updated": "2026-12-21",
     "disclaimer": "Public information compiled from manufacturer, pharmacy, and FDA sources. Verify with the manufacturer or pharmacy before relying on it for a patient."
   },
   "drugs": [
@@ -68904,6 +68904,269 @@
       "verified_date": null,
       "next_review_date": "2027-01-27",
       "notes": "Bulk-loaded from 7 public LDD list row(s) on 2026-10-29. Pharmacy list = union of lists that carry it; confirm exclusivity and current network on the manufacturer HCP page. Cross-ref 2026-10-30: TRICARE Mar 2024 list names seven pharmacies; not on the Oct 2026 list. Broad network (generic abiraterone available).",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "tirabrutinib",
+      "brand": "Velexbru",
+      "generic": "tirabrutinib",
+      "manufacturer": "Deciphera Pharmaceuticals, LLC (Ono Pharmaceutical)",
+      "approval_date": "2026-12-03",
+      "indication": "Primary central nervous system lymphoma (PCNSL); accelerated approval (NDA219758).",
+      "dosage_forms": [
+        "tablet oral (80 mg)"
+      ],
+      "ndcs": [],
+      "distribution_type": "limited_network",
+      "pharmacies": [
+        {
+          "name": "Biologics by McKesson",
+          "phone": "800-850-4306",
+          "fax": "800-823-4506",
+          "enrollment_url": "https://biologics.mckesson.com",
+          "notes": "Listed as a specialty pharmacy on the Deciphera VELEXBRU Product Fact Sheet & Ordering Information (Dec 2026)."
+        },
+        {
+          "name": "Onco360",
+          "phone": "877-662-6633",
+          "fax": "877-662-6355",
+          "enrollment_url": "https://onco360.com",
+          "notes": "Listed as a specialty pharmacy on the Deciphera VELEXBRU Product Fact Sheet & Ordering Information (Dec 2026)."
+        }
+      ],
+      "hub_program": {
+        "name": "Deciphera AccessPoint",
+        "phone": "1-833-432-2237",
+        "url": "https://decipheraaccesspoint.com/hcp"
+      },
+      "rems": false,
+      "cold_chain": false,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://www.velexbruhcp.com/sites/default/files/2026-12/VELEXBRU_Product_Fact_Sheet_and_Ordering_Information-Digital.pdf",
+          "type": "manufacturer",
+          "date_checked": "2026-12-21",
+          "note": "Deciphera ordering sheet: 'VELEXBRU is available through a limited specialty distribution network'; names Biologics by McKesson and Onco360 as specialty pharmacies, plus specialty distributors Cencora ASD Healthcare, Cencora Oncology Supply, Cardinal Health Specialty Pharmacy Distribution, McKesson Plasma and Biologics, McKesson Specialty Health. Hub: Deciphera AccessPoint 1-833-432-2237, fax 1-833-327-4329. NDC 73207-501-30 (60 tablets)."
+        },
+        {
+          "url": "https://www.velexbruhcp.com/deciphera-access-point",
+          "type": "manufacturer",
+          "date_checked": "2026-12-21",
+          "note": "Deciphera AccessPoint HCP page: case management, copay, PAP; no pharmacy named on the page itself."
+        },
+        {
+          "url": "https://www.deciphera.com/news/us-fda-approves-deciphera-and-ono-pharmas-velexbrutm-tirabrutinib-treatment-primary-central",
+          "type": "press_release",
+          "date_checked": "2026-12-21",
+          "note": "Deciphera/Ono approval release 2026-12-03; 'commercially available in the U.S. in the next few business days'."
+        },
+        {
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=619b658a-c202-48d7-9b4c-0c0891e52cca",
+          "type": "fda",
+          "date_checked": "2026-12-21",
+          "note": "DailyMed label: labeler Deciphera Pharmaceuticals, LLC; 80 mg film-coated tablets; NDC 73207-501-30; room temperature; no REMS."
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-03-21",
+      "notes": "Manufacturer ordering sheet names exactly two specialty pharmacies (Biologics by McKesson, Onco360) with no exclusivity language -> limited_network. Direct purchase also available to eligible customers (in-office/MIP) through five contracted specialty distributors. A Biologics by McKesson 'available at Biologics' announcement exists (biologics.mckesson.com) but the page could not be read this run. NDC 73207-501-30 printed on manufacturer sheet and DailyMed; ndcs left empty pending openFDA confirmation (openFDA unreachable this run). Dosing 480 mg/day = 6 x 80 mg tablets; 3 bottles per 30 days.",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "bezuclastinib",
+      "brand": "Ekitna",
+      "generic": "bezuclastinib",
+      "manufacturer": "Cogent Biosciences, Inc.",
+      "approval_date": "2026-11-24",
+      "indication": "In combination with sunitinib for gastrointestinal stromal tumors (GIST) after prior treatment with imatinib (NDA221283).",
+      "dosage_forms": [
+        "tablet oral (75 mg)"
+      ],
+      "ndcs": [],
+      "distribution_type": "limited_network",
+      "pharmacies": [
+        {
+          "name": "Biologics by McKesson",
+          "phone": "800-850-4306",
+          "fax": "800-823-4506",
+          "enrollment_url": "https://biologics.mckesson.com",
+          "notes": "'Authorized Specialty Pharmacy' on the Cogent EKITNA Product Acquisition Factsheet; selectable on the Cogent Connect enrollment form."
+        },
+        {
+          "name": "Onco360",
+          "phone": "877-662-6633",
+          "fax": "877-662-6355",
+          "enrollment_url": "https://onco360.com",
+          "notes": "'Authorized Specialty Pharmacy' on the Cogent EKITNA Product Acquisition Factsheet; selectable on the Cogent Connect enrollment form."
+        }
+      ],
+      "hub_program": {
+        "name": "Cogent Connect",
+        "phone": "1-844-264-3686",
+        "url": "https://www.cogent-connect.com/"
+      },
+      "rems": false,
+      "cold_chain": false,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://www.ekitnahcp.com/pdfs/C-US-EKT-0002-EKITNA-Product-Acquisition-Factsheet.pdf",
+          "type": "manufacturer",
+          "date_checked": "2026-12-21",
+          "note": "Cogent Product Acquisition Factsheet: 'EKITNA is available through in-practice Medically Integrated Pharmacy (MIP) and through a limited network of specialty pharmacies and distributors.' Authorized specialty pharmacies: Biologics by McKesson, Onco360. Authorized specialty distributors: ASD Healthcare, Cardinal Health Specialty Pharmaceutical Distribution, McKesson Plasma and Biologics, McKesson Specialty Health, Oncology Supply. 'Cogent Biosciences does not recommend the use of one specialty distributor or pharmacy over another.' NDCs 84825-0102-60 (2x120 ct), 84825-0102-61 (2x90 ct)."
+        },
+        {
+          "url": "https://www.ekitnahcp.com/pdfs/C-US-EKT-0005-EKITNA-Cogent-Connect-HCP-Program-Overview-Brochure.pdf",
+          "type": "manufacturer",
+          "date_checked": "2026-12-21",
+          "note": "Cogent Connect brochure: phone 1-844-COGENT6 (1-844-264-3686) option 2, enrollment fax 866-329-2644; enrollment form SP choices: Onco360, Biologics by McKesson, No Preference, MIP/IOD pharmacy."
+        },
+        {
+          "url": "https://www.ekitnahcp.com/cogent-connect",
+          "type": "manufacturer",
+          "date_checked": "2026-12-21",
+          "note": "HCP hub page: copay, PAP, Fast Start (up to 60-day free supply), Patient Access Navigator; no pharmacy named on the page."
+        },
+        {
+          "url": "https://www.cogentbio.com/wp-content/uploads/ekitna-label.pdf",
+          "type": "fda",
+          "date_checked": "2026-12-21",
+          "note": "PI section 16: 75 mg tablets, NDC 84825-102-60 (2 x 120-count), 84825-102-61 (2 x 90-count); room temperature; no REMS."
+        }
+      ],
+      "confidence": "high",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-03-21",
+      "notes": "Manufacturer acquisition factsheet names exactly two authorized specialty pharmacies (Biologics by McKesson, Onco360) and explicitly declines to prefer one -> limited_network. Also dispensable by in-practice MIPs via five authorized specialty distributors; manufacturer cites NCODA OOLD (excludes PBM-affiliated mail-order pharmacies). Sunitinib component is open distribution. NDCs printed on manufacturer docs/PI (84825-102-60, 84825-102-61); ndcs left empty pending openFDA confirmation (openFDA unreachable this run). Added to NCCN GIST guidelines 2026-12-16 per Cogent release.",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "atomoxetine-arayhu",
+      "brand": "Arayhu",
+      "generic": "atomoxetine",
+      "manufacturer": "Rosemont Pharmaceuticals (licensed from Hyloris Pharmaceuticals)",
+      "approval_date": "2026-12-04",
+      "indication": "Attention-deficit/hyperactivity disorder (ADHD) in adults and pediatric patients 6 years and older (NDA221259).",
+      "dosage_forms": [
+        "solution oral (4 mg/mL, 8 mg/mL)"
+      ],
+      "ndcs": [],
+      "distribution_type": "open",
+      "pharmacies": [],
+      "hub_program": null,
+      "rems": false,
+      "cold_chain": false,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://www.morningstar.com/news/pr-newswire/20261207ph13251/rosemont-secures-fda-approval-for-arayhu-oral-solution-to-treat-adhd",
+          "type": "press_release",
+          "date_checked": "2026-12-21",
+          "note": "Rosemont approval release 2026-12-07: 4 mg/mL and 8 mg/mL oral solution; 8 mg/mL expected available Q1 2027, 4 mg/mL Q2 2027; exclusive US license from Hyloris; no specialty pharmacy, hub or REMS language."
+        }
+      ],
+      "confidence": "medium",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-06-19",
+      "notes": "Ordinary non-controlled oral ADHD medication (atomoxetine; second liquid atomoxetine after Atoncy). Not specialty; classified open per the non-specialty rule. Not yet launched (Q1-Q2 2027). Drugs@FDA page and FDA approval letter were blocked this run; NDA number and 2026-12-04 date carried from the issue. Only source is the manufacturer press release (press_release type).",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "aflibercept-boav",
+      "brand": "Eydenzelt",
+      "generic": "aflibercept-boav",
+      "manufacturer": "Celltrion, Inc.",
+      "approval_date": "2025-10-02",
+      "indication": "Biosimilar to Eylea (aflibercept): neovascular (wet) AMD, macular edema following RVO, diabetic macular edema, diabetic retinopathy (BLA761377).",
+      "dosage_forms": [
+        "injection intravitreal (2 mg/0.05 mL single-dose vial kit)",
+        "injection intravitreal (2 mg/0.05 mL prefilled syringe)"
+      ],
+      "ndcs": [],
+      "distribution_type": "open",
+      "pharmacies": [],
+      "hub_program": null,
+      "rems": false,
+      "cold_chain": true,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/761377Orig1s000Approv.pdf",
+          "type": "fda",
+          "date_checked": "2026-12-21",
+          "note": "FDA approval package: BLA 761377/Original 1 approval letter dated October 2, 2025; vial kit and prefilled syringe; REMS not included. Package posted in the 2026 Drugs@FDA folder, which is why the weekly check surfaced it as a 2026-12-03 action."
+        },
+        {
+          "url": "https://www.celltrion.com/en-us/company/media-center/press-release/4201",
+          "type": "press_release",
+          "date_checked": "2026-12-21",
+          "note": "Celltrion approval release (Oct 9, 2025); no distribution or specialty pharmacy language."
+        },
+        {
+          "url": "https://www.pearceip.law/2025/10/20/celltrions-us-launch-of-biosimilar-aflibercept-set-for-december-2026-following-regeneron-settlement/",
+          "type": "other",
+          "date_checked": "2026-12-21",
+          "note": "Regeneron-Celltrion BPCIA settlement: 'Celltrion is permitted to launch Eydenzelt in the US on 31 December 2026.'"
+        }
+      ],
+      "confidence": "medium",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-06-19",
+      "notes": "Physician-administered intravitreal anti-VEGF biosimilar, buy-and-bill like Eylea and the other aflibercept biosimilars on file (Pavblu, Ahzantive, Enzeevu all open). Issue listed approval as 2026-12-03 but the FDA letter is dated 2025-10-02; the Dec 2026 date reflects FDA posting the approval package. US launch permitted 2026-12-31 under the Regeneron settlement; re-check at launch for distributor/hub details. Storage 2-8 C per FDA review.",
+      "inactive": false,
+      "inactive_reason": null
+    },
+    {
+      "id": "pemetrexed-drreddys",
+      "brand": "Pemetrexed for Injection (Dr. Reddy's)",
+      "generic": "pemetrexed (pemetrexed ditromethamine)",
+      "manufacturer": "Dr. Reddy's Laboratories Inc.",
+      "approval_date": "2026-11-30",
+      "indication": "Non-squamous non-small cell lung cancer and malignant pleural mesothelioma (pemetrexed; NDA208297, new formulation).",
+      "dosage_forms": [
+        "injectable powder intravenous (100 mg, 500 mg, 1 g vials)"
+      ],
+      "ndcs": [],
+      "distribution_type": "open",
+      "pharmacies": [],
+      "hub_program": null,
+      "rems": false,
+      "cold_chain": null,
+      "controlled_substance": false,
+      "sources": [
+        {
+          "url": "https://www.quantisnow.com/insight/fda-approval-for-pemetrexed-issued-to-dr-reddys-6826605",
+          "type": "other",
+          "date_checked": "2026-12-21",
+          "note": "Secondary summary of the Drugs@FDA entry: NDA 208297, pemetrexed ditromethamine, approved 11/30/2026, Type 5 new formulation; 100 mg, 500 mg, 1 g vials; no launch or distribution details."
+        },
+        {
+          "url": "https://www.biospace.com/dr-reddy-s-laboratories-announces-the-launch-of-pemetrexed-for-injection-usp-in-the-u-s-market",
+          "type": "press_release",
+          "date_checked": "2026-12-21",
+          "note": "Dr. Reddy's May 2022 launch of its generic pemetrexed for injection (100 mg/500 mg single-dose vials) - context only; that is a different (ANDA) product."
+        }
+      ],
+      "confidence": "medium",
+      "status": "draft",
+      "verified_by": null,
+      "verified_date": null,
+      "next_review_date": "2027-06-19",
+      "notes": "Hospital/clinic-administered IV chemotherapy sold through wholesalers; multiple pemetrexed products already on the open market. Classified open per the hospital-administered rule. Drugs@FDA page and Dr. Reddy's PI were blocked this run, so the 2026-11-30 date, Type 5 designation and vial sizes rest on a secondary summary of the FDA entry; confirm on Drugs@FDA before verifying. No NDCs read.",
       "inactive": false,
       "inactive_reason": null
     }
